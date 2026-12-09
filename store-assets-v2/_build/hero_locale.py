@@ -3,6 +3,8 @@ from watch2 import watch2
 import os
 from marketing_copy import HERO
 from fonts_locale import marketing_font
+from text_mixed import draw_line, line_width
+from bidi_layout import RTL_LOCALES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(ROOT, "store-screenshots")
@@ -79,14 +81,19 @@ def make(locale: str):
     d = ImageDraw.Draw(img)
     meta = HERO[locale]
     t1, t2, sub = meta["line1"], meta["line2"], meta["subtitle"]
-    fh = marketing_font("head", locale, 78, "ExtraBold")
-    while max(d.textlength(t1, font=fh), d.textlength(t2, font=fh)) > 620:
-        fh = marketing_font("head", locale, fh.size - 2, "ExtraBold")
-    d.text((L, 270), t1, font=fh, fill=(255, 255, 255))
-    lay = gradient_text(img.size, (L, 270 + int(fh.size * 1.1)), t2, fh, hx("FFB7DA"), hx("B68DFF"), angle=0)
-    img.alpha_composite(lay)
-    fs = marketing_font("body", locale, 25, "Medium")
-    while d.textlength(sub, font=fs) > 620:
-        fs = marketing_font("body", locale, fs.size - 1, "Medium")
-    d.text((L, 290 + int(fh.size * 2.2) + 16), sub, font=fs, fill=(200, 198, 225))
+    hsize = 78
+    while max(line_width(d, t1, locale, hsize, "ExtraBold", "inter_tight"), line_width(d, t2, locale, hsize, "ExtraBold", "inter_tight")) > 620:
+        hsize -= 2
+    draw_line(d, t1, locale, (L, 270), size=hsize, weight="ExtraBold", family="inter_tight", fill=(255, 255, 255))
+    y2 = 270 + int(hsize * 1.1)
+    if locale in RTL_LOCALES or any(ord(c) > 0x0590 for c in t2):
+        draw_line(d, t2, locale, (L, y2), size=hsize, weight="ExtraBold", family="inter_tight", fill=(255, 183, 218))
+    else:
+        fh = marketing_font("head", locale, hsize, "ExtraBold")
+        lay = gradient_text(img.size, (L, y2), t2, fh, hx("FFB7DA"), hx("B68DFF"), angle=0)
+        img.alpha_composite(lay)
+    bsize = 25
+    while line_width(d, sub, locale, bsize, "Medium", "inter") > 620:
+        bsize -= 1
+    draw_line(d, sub, locale, (L, 290 + int(hsize * 2.2) + 16), size=bsize, weight="Medium", family="inter", fill=(200, 198, 225))
     return img.convert("RGB")

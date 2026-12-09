@@ -3,13 +3,12 @@
 from __future__ import annotations
 
 import os
-import re
 import sys
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(__file__))
-from fonts_locale import RTL_LOCALES, watch_font_paths
+from text_mixed import draw_line, line_width
 from watch_text import REGIONS, SCREEN_IDS
 from watch_text_locales import LOCALES, merged_watch_text
 
@@ -24,111 +23,40 @@ def screen_filename(screen_id: str) -> str:
     return screen_id
 
 
-LATIN = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
-LATIN_BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
-
-
-def load_font(locale: str, size: int, bold: bool = False, script: str = "auto"):
-    if script == "latin":
-        return ImageFont.truetype(LATIN_BOLD if bold else LATIN, size)
-    reg, bld = watch_font_paths(locale)
-    path = bld if bold else reg
-    return ImageFont.truetype(path, size)
-
-
-def is_hebrew(ch: str) -> bool:
-    o = ord(ch)
-    return 0x0590 <= o <= 0x05FF or o == 0x05F4
-
-
-def tokenize_mixed(text: str):
-    tokens = []
-    i = 0
-    while i < len(text):
-        c = text[i]
-        if c.isspace():
-            tokens.append(c)
-            i += 1
-            continue
-        if is_hebrew(c):
-            j = i
-            while j < len(text) and (is_hebrew(text[j]) or text[j] == "־"):
-                j += 1
-            tokens.append(text[i:j])
-            i = j
-            continue
-        j = i
-        while j < len(text) and not text[j].isspace() and not is_hebrew(text[j]):
-            j += 1
-        tokens.append(text[i:j])
-        i = j
-    return tokens
-
-
-def font_for_token(tok: str, locale: str, size: int, bold: bool):
-    if any(is_hebrew(c) for c in tok):
-        return load_font(locale, size, bold=bold)
-    return load_font(locale, size, bold=bold, script="latin")
-
-
-def fit_font(draw, text: str, locale: str, box_w: int, box_h: int, bold: bool, multiline: bool):
+def fit_size(draw, text: str, locale: str, box_w: int, box_h: int, bold: bool, multiline: bool):
+    weight = "SemiBold" if bold else "Medium"
     size = min(32, max(14, int(box_h * 0.42)))
     if multiline:
         size = min(size, 26)
     for _ in range(24):
-        f = load_font(locale, size, bold=bold)
-        if multiline:
-            lines = text.split("\n")
-            lh = size + 2
-            total_h = lh * len(lines)
-            max_w = max(draw.textlength(ln, font=f) for ln in lines) if lines else 0
-        else:
-            total_h, max_w = size + 4, draw.textlength(text, font=f)
+        lines = text.split("\n") if multiline else [text]
+        lh = size + 2
+        total_h = lh * len(lines)
+        max_w = max(line_width(draw, ln, locale, size, weight, "inter") for ln in lines) if lines else 0
         if max_w <= box_w and total_h <= box_h:
-            return f, size
+            return size, weight
         size -= 1
         if size < 9:
-            return load_font(locale, 9, bold=bold), 9
-    return f, size
+            return 9, weight
+    return size, weight
 
 
 def draw_block(draw, text: str, box, locale: str, bold: bool = False, color=(245, 245, 250)):
     x0, y0, x1, y1 = box
     w, h = x1 - x0, y1 - y0
     multiline = "\n" in text
-    if locale in RTL_LOCALES:
-        lines = text.split("\n") if multiline else [text]
-        size = min(28, max(12, int(h * 0.38 / max(1, len(lines)))))
-        lh = size + 2
-        y = y0 + max(0, (h - lh * len(lines)) // 2)
-        for line in lines:
-            tokens = tokenize_mixed(line)
-            visual = list(reversed([t for t in tokens if t != " "]))
-            x = x1 - 2
-            for tok in visual:
-                if tok == " ":
-                    x -= max(3, size // 4)
-                    continue
-                f = font_for_token(tok, locale, size, bold)
-                tw = draw.textlength(tok, font=f)
-                x -= tw
-                draw.text((x, y), tok, font=f, fill=color)
-                x -= max(2, size // 5)
-            y += lh
-        return
-
-    f, size = fit_font(draw, text, locale, w, h, bold, multiline)
+    size, weight = fit_size(draw, text, locale, w, h, bold, multiline)
     lines = text.split("\n") if multiline else [text]
     lh = size + 2
     total_h = lh * len(lines)
     y = y0 + max(0, (h - total_h) // 2)
-
+    cx = (x0 + x1) / 2
     for line in lines:
-        tw = draw.textlength(line, font=f)
-        x = x0 + max(0, (w - tw) // 2)
-        draw.text((x, y), line, font=f, fill=color)
+        lw = line_width(draw, line, locale, size, weight, "inter")
+        x = cx - lw / 2
+        draw_line(draw, line, locale, (x, y), size=size, weight=weight, family="inter", fill=color)
         if bold and size >= 12:
-            draw.text((x + 1, y), line, font=f, fill=color)
+            draw_line(draw, line, locale, (x + 1, y), size=size, weight=weight, family="inter", fill=color)
         y += lh
 
 
@@ -169,7 +97,6 @@ def write_locale(locale: str):
 
 
 def write_followup(locale: str):
-    """Composite slide uses ask-4-answer styled as follow-up context."""
     src = localize_screen(locale, "ask-4-answer")
     build = os.path.dirname(__file__)
     out = os.path.join(build, f"scr-followup-{locale}.png")

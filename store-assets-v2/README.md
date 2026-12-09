@@ -11,10 +11,13 @@ Upload mapping (apps-developer.garmin.com → app → Edit):
 Regenerate localized assets:
 
 ```bash
-cd store-assets-v2/_build && python3 export_locales.py
+cd store-assets-v2/_build
+python3 fetch_fonts.py   # once: Inter Tight, Inter, Sora, Noto Sans CJK (SC/TC/JP/KR)
+pip install -r requirements.txt
+python3 export_locales.py
 ```
 
-Watch PNG text overlays: `localize_watch.py` (strings in `watch_text.py` + `watch_text_locales.py`).
+Watch PNG text overlays: `localize_watch.py` (strings in `watch_text.py` + `watch_text_locales.py`). Hebrew uses `python-bidi`; script glyphs (Hebrew, Thai, CJK) use Noto fallbacks with Inter/Sora for Latin.
 
 Palette: Aurore #5536E8 / #FF74B8 / #B68DFF, Lagon #0A5BD0 / #40F0D2 / #74E4FF, Braise #D42F55 / #FFB648 / #FF8E5E, ink #16112E.
 Fonts: Inter Tight ExtraBold (headlines), Inter (body), Sora SemiBold (wordmark). All are OFL.

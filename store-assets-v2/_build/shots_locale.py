@@ -3,6 +3,7 @@ from watch2 import watch2
 import os, io
 from marketing_copy import SHOTS, ORB_LABELS
 from fonts_locale import marketing_font, RTL_LOCALES
+from text_mixed import text_center as text_center_locale, line_width, draw_line
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(ROOT, "store-screenshots")
@@ -74,24 +75,22 @@ def halo(img, cx, cy, r, pal, amt=0.8):
 def header(img, locale, eyebrow, head, sub, pal, top=64):
     d = ImageDraw.Draw(img)
     p = PAL[pal]
-    fe = marketing_font("body", locale, 22, "SemiBold")
     acc = tuple(int(v * 255) for v in (p[1] * 0.6 + np.array([1, 1, 1]) * 0.4))
-    text_center(d, W / 2, top, eyebrow, fe, acc, tracking=3 if locale not in (*RTL_LOCALES, "ja", "ko", "zh-CN", "zh-TW", "th") else 0)
-    fh = marketing_font("head", locale, 70, "ExtraBold")
+    track = 3 if locale not in (*RTL_LOCALES, "ja", "ko", "zh-CN", "zh-TW", "th") else 0
+    text_center_locale(d, W / 2, top, eyebrow, locale, 22, "SemiBold", acc, family="inter", tracking=track)
+    hsize = 70
+    for line in head.split("\n"):
+        while line_width(d, line, locale, hsize, "ExtraBold", "inter_tight") > W - 90:
+            hsize -= 2
     y = top + 44
     for line in head.split("\n"):
-        tw = d.textlength(line, font=fh)
-        while tw > W - 90:
-            fh = marketing_font("head", locale, fh.size - 2, "ExtraBold")
-            tw = d.textlength(line, font=fh)
-    for line in head.split("\n"):
-        text_center(d, W / 2, y, line, fh, (255, 255, 255))
-        y += int(fh.size * 1.08)
-    fs = marketing_font("body", locale, 29, "Medium")
-    while d.textlength(sub, font=fs) > W - 110:
-        fs = marketing_font("body", locale, fs.size - 1, "Medium")
-    text_center(d, W / 2, y + 16, sub, fs, (206, 204, 228))
-    return y + 16 + fs.size
+        text_center_locale(d, W / 2, y, line, locale, hsize, "ExtraBold", (255, 255, 255), family="inter_tight")
+        y += int(hsize * 1.08)
+    bsize = 29
+    while line_width(d, sub, locale, bsize, "Medium", "inter") > W - 110:
+        bsize -= 1
+    text_center_locale(d, W / 2, y + 16, sub, locale, bsize, "Medium", (206, 204, 228), family="inter")
+    return y + 16 + bsize
 
 
 def save_small(img, path, limit=148000):
@@ -107,8 +106,7 @@ def save_small(img, path, limit=148000):
 
 def pill(img, cx, cy, txt, locale, pal):
     d = ImageDraw.Draw(img)
-    f = marketing_font("body", locale, 24, "SemiBold")
-    tw = d.textlength(txt, font=f)
+    tw = line_width(d, txt, locale, 24, "SemiBold", "inter")
     w = tw + 56
     h = 44
     lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -117,7 +115,7 @@ def pill(img, cx, cy, txt, locale, pal):
     c = tuple(int(v * 255) for v in PAL[pal][1])
     ld.ellipse((cx - w / 2 + 18, cy - 5, cx - w / 2 + 28, cy + 5), fill=c + (255,))
     img.alpha_composite(lay)
-    d.text((cx - w / 2 + 38, cy - h / 2 + 8), txt, font=f, fill=(240, 240, 250))
+    draw_line(d, txt, locale, (cx - w / 2 + 38, cy - h / 2 + 8), size=24, weight="SemiBold", family="inter", fill=(240, 240, 250))
 
 
 def make(locale: str, i: int):
