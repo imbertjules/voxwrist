@@ -1,12 +1,37 @@
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 
-G='/usr/share/fonts/truetype/sand-box/google/'
-FONTS={'head':G+'Inter Tight/InterTight-VariableFont_wght.ttf','body':G+'Inter/Inter-VariableFont_opsz,wght.ttf','word':G+'Sora/Sora-VariableFont_wght.ttf'}
-def font(kind,size,weight='Bold'):
-    f=ImageFont.truetype(FONTS[kind],size)
-    try: f.set_variation_by_name(weight)
-    except Exception: pass
+import os
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+G = os.path.join(_HERE, "fonts") + os.sep
+FONTS = {
+    "head": G + "InterTight-VariableFont_wght.ttf",
+    "body": G + "Inter-VariableFont_opsz,wght.ttf",
+    "word": G + "Sora-VariableFont_wght.ttf",
+}
+_WEIGHT_AXIS = {
+    ("head", "ExtraBold"): 800,
+    ("head", "Bold"): 700,
+    ("head", "SemiBold"): 600,
+    ("body", "Bold"): 700,
+    ("body", "SemiBold"): 600,
+    ("body", "Medium"): 500,
+    ("word", "SemiBold"): 600,
+    ("word", "Bold"): 700,
+}
+
+
+def font(kind, size, weight="Bold"):
+    f = ImageFont.truetype(FONTS[kind], size)
+    axis = _WEIGHT_AXIS.get((kind, weight), 500)
+    try:
+        f.set_variation_by_axes([axis])
+    except Exception:
+        try:
+            f.set_variation_by_name(weight)
+        except Exception:
+            pass
     return f
 
 def hx(h): h=h.lstrip('#'); return np.array([int(h[i:i+2],16) for i in (0,2,4)],float)/255
