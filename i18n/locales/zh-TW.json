@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — 你的聲音，你的 AI 助理，就在手腕上（Garmin）",
+    "meta_description": "Voxwrist Notes：開口口述，筆記就會透過電子郵件、Notion 或 Todoist 送到你手上。Voxwrist Ask：手腕上的 AI 助理，以語音回答，並提供每日簡報與提醒。免費，使用你自己的 AI 金鑰。",
+    "lang_switch": "Français",
+    "hero_tagline": "兩款適用於具備麥克風之 Garmin 手錶的免費應用程式。只需按兩下，不用鍵盤。使用你自己的 AI 金鑰。",
+    "ask_title": "Voxwrist Ask — 你的 AI 助理，就在手腕上",
+    "ask_img1_alt": "AI 助理",
+    "ask_img2_alt": "每日簡報",
+    "ask_img3_alt": "回答",
+    "ask_bullets": [
+      "START，提出問題，再按 START：AI 助理會<strong>語音朗讀並顯示在螢幕上</strong>。還能接著問：「那明天呢？」。",
+      "<strong>每日簡報</strong>：天氣、即將到來的行程（來自你行事曆的私人 iCal 連結）、未讀郵件（你的電子郵件地址 + 選用的信箱存取碼，僅供讀取）。",
+      "<strong>語音提醒</strong>：「下午 6 點提醒我打電話給 Paul」——僅在手錶上提醒、手錶提醒 + 行事曆郵件，或僅寄送郵件。",
+      "一顆會聆聽、思考與說話的動態光球；可自訂名稱與顏色。AI 金鑰由你自行選擇：使用 OpenAI（或 Google Gemini）金鑰時，回答會以語音朗讀；使用其他金鑰（免費的 Groq、Anthropic Claude）時，回答則顯示在螢幕上。"
+    ],
+    "ask_guide_prefix": "<strong>提醒使用指南</strong>",
+    "ask_guide_suffix": "——以語音建立、修改與取消提醒，以及提醒為什麼可能延遲幾分鐘送達。",
+    "notes_title": "Voxwrist Notes — 開口口述，筆記就進了你的收件匣",
+    "notes_img1_alt": "就緒",
+    "notes_img2_alt": "錄音中",
+    "notes_img3_alt": "已傳送",
+    "notes_bullets": [
+      "START，開口說話（最長 2 分鐘），再按 START。文字會顯示出來，並傳送到<strong>你的電子郵件</strong>（預設）、<strong>Notion</strong> 或 <strong>Todoist</strong>。",
+      "離線時，筆記會暫存在手錶上（最多 5 則），待手機重新連線後自動傳送。"
+    ],
+    "install_title": "安裝",
+    "install_steps": [
+      "從 Connect IQ Store 安裝應用程式。",
+      "建立 AI 金鑰：<a href=\"https://platform.openai.com/api-keys\">OpenAI</a>（語音回答；直接向 OpenAI 付費：幾美分），或向 <a href=\"https://console.groq.com/keys\">Groq</a> 或 <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a> 申請免費金鑰。",
+      "Garmin Connect 應用程式 › 你的手錶 › Connect IQ 應用程式 › 該應用程式 › 設定：貼上金鑰；使用 Notes 時，請填入你的電子郵件地址（或 Notion / Todoist）。手錶上不需要輸入任何內容，也不必安裝伺服器。"
+    ],
+    "compat": "相容性：fēnix 8 / 8 Pro / 9、Forerunner 570 / 970、Venu 4 / X1、MARQ 3、D2 Mach 2、Approach S72（Connect IQ 6.0.3+）。",
+    "privacy_link": "隱私權政策",
+    "privacy_suffix": "——音訊、文字與你的金鑰都不會被儲存。",
+    "contact": "聯絡方式",
+    "footer": "Voxwrist 與 Garmin、OpenAI、Anthropic 或 Meta 沒有任何關聯。Garmin、fēnix、Forerunner、Venu 與 Connect IQ 為 Garmin Ltd. 的商標。"
+  },
+  "guide": {
+    "title": "Voxwrist Ask — 提醒使用指南",
+    "meta_description": "Voxwrist Ask 提醒使用指南：在 Garmin 手錶上以語音建立、修改與取消提醒、三種提醒去向（手錶、電子郵件、兩者並用）、5 分鐘限制，以及郵件沒有送達時會發生什麼事。",
+    "h1": "提醒使用指南",
+    "subtitle": "Voxwrist Ask · 在 Garmin 手錶上以語音建立、修改與取消提醒。",
+    "sections": [
+      {
+        "h2": "1. 以語音建立提醒",
+        "paragraphs": [
+          "在手錶上開啟 Voxwrist Ask。按下 <strong>START</strong>，說出你的提醒內容，再按一次 <strong>START</strong>。只要按兩下，就這麼簡單——不用鍵盤。",
+          "範例：「<em>下午 6&nbsp;點提醒我打電話給 Paul</em>」。",
+          "手錶會立即顯示確認訊息。提醒隨後會在你指定的時間響起。手錶最多可保留 8 則待處理的提醒，超過時會捨棄最舊的提醒。"
+        ]
+      },
+      {
+        "h2": "2. 三種提醒去向",
+        "paragraphs": [
+          "在設定中，<strong>語音提醒</strong>提供三種選擇：",
+          "所謂行事曆檔案，是附在郵件中的一個小檔案：你開啟它，行事曆就會開啟，確認後行程便會加入。由你在當下決定。沒有自動同步，也不會與任何特定行事曆建立永久連結：這個檔案可搭配你原本就在使用的行事曆。"
+        ],
+        "bullets": [
+          "<strong>僅手錶</strong>（預設）：提醒留在手錶上，並在你的手腕上響起。",
+          "<strong>手錶 + 行事曆郵件 (.ics)</strong>：提醒會在手錶上響起，<em>同時</em>你會收到一封附有行事曆檔案、可直接開啟的郵件。",
+          "<strong>僅行事曆郵件 (.ics)</strong>：手錶上不會響，一切都透過郵件進行。如果郵件無法寄出（沒有地址，或寄送遭拒），提醒會保留在手錶上：絕不會悄悄遺失。"
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. 提醒用的電子郵件地址",
+        "paragraphs": [
+          "<strong>提醒電子郵件地址</strong>設定指的是接收行事曆檔案的收件匣。留空即使用<strong>筆記電子郵件地址</strong>，也就是每日簡報所用的那一個：這是預設的備用做法。",
+          "接收提醒不需要信箱存取碼：只要有地址就夠了。存取碼僅用於在每日簡報中讀取你的未讀郵件。",
+          "某個地址第一次要接收提醒時，會先收到一封確認郵件：請開啟其中的連結，有效時間為 30&nbsp;分鐘。在你完成之前，不會有任何提醒寄到該地址，提醒會保留在手錶上；手錶隨後會提示你開啟收到的連結。變更地址後，需要重新確認。",
+          "建立提醒時，手錶會告訴你結果：郵件已寄出，或是沒有寄出的原因。你不必猜測。"
+        ]
+      },
+      {
+        "h2": "4. 為什麼提醒可能延遲幾分鐘",
+        "paragraphs": [
+          "這是 Garmin 的規則，不是助理的決定。為了節省電力，Garmin 手錶不允許應用程式隨時在背景喚醒：大約每 5&nbsp;分鐘才允許一次。",
+          "實際情況如下：",
+          "對於不到 5&nbsp;分鐘後的提醒，應用程式會提示：「<em>不到 5&nbsp;分鐘：最多可能延遲 5&nbsp;分鐘響起</em>」。若是重要的事，請預留一點餘裕。"
+        ],
+        "bullets": [
+          "應用程式仍開啟在螢幕上：提醒會在幾秒內送達。",
+          "應用程式已關閉：手錶依自己的排程喚醒，提醒最多可能延遲 5&nbsp;分鐘響起。"
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. 修改或取消提醒",
+        "paragraphs": [
+          "不需要先取消再重來。直接說出你現在想要的即可：「<em>改成晚上 7&nbsp;點提醒我打電話給 Paul</em>」。提醒會移到新的時間，絕不會重複；在郵件模式下，行事曆行程會被更新，而不是重新建立。",
+          "移除單一提醒：「<em>取消打電話給 Paul 的提醒</em>」。一次清除全部：「<em>取消我所有的提醒</em>」。取消功能需要手錶上的應用程式為最新版本：如果你的手錶尚未收到最新版應用程式，請先更新。",
+          "在<strong>僅郵件</strong>模式下，手錶不會保留任何內容：由 Voxwrist 服務記住提醒，以便透過語音取消。提醒響過之後，服務就不再提供它，這份清單最多保留 40 天即清除。接著你的行事曆會收到該行程的取消通知；如果你的行事曆不處理邀請取消，請手動刪除該行程。"
+        ]
+      },
+      {
+        "h2": "6. 如果郵件沒有送達",
+        "paragraphs": [
+          "郵件提醒可能會失敗：缺少地址、地址遭拒、已達每日寄送上限、郵件服務暫時無法使用，或無法產生行事曆檔案。",
+          "無論是哪一種情況，提醒都會保留在手錶上，手錶會顯示「<em>提醒已保留</em>」，並以白話說明原因。請到設定中修正地址：已儲存的提醒仍會在你的手腕上響起。"
+        ]
+      },
+      {
+        "h2": "7. 在哪裡找到設定",
+        "paragraphs": [
+          "在手機的 Garmin Connect 應用程式中：<strong>你的手錶</strong> › <strong>Connect IQ 應用程式</strong> › <strong>Voxwrist Ask</strong> › <strong>設定</strong>。",
+          "手錶上不需要輸入任何內容。"
+        ],
+        "bullets": [
+          "<strong>語音提醒</strong>與<strong>提醒電子郵件地址</strong>：見本指南。",
+          "<strong>你的電子郵件地址</strong>及其存取碼：用於每日簡報（僅供讀取），也是提醒的備用地址。",
+          "<strong>AI 金鑰</strong>：你自己的，OpenAI、Google Gemini 或 Groq（後兩者免費）。",
+          "<strong>回答音量</strong>：在這裡設定，或在助理說話時以 UP / DOWN 調整。"
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. 音量、AI 金鑰與本機伺服器",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "回答音量",
+    "s8_volume_bullets": [
+      "音量預設為最大：Garmin 手錶的喇叭很小。",
+      "助理說話時：在手錶上按 <strong>UP</strong> / <strong>DOWN</strong>，會在小聲、正常、大聲之間循環切換。",
+      "或在設定中調整：<strong>回答音量</strong>。"
+    ],
+    "s8_h3_keys": "AI 金鑰",
+    "s8_keys_bullets": [
+      "你至少需要一把能辨識語音的金鑰：Google Gemini、Groq 或 OpenAI。",
+      "若要聽到語音朗讀的回答，你需要 OpenAI 或 Google Gemini 金鑰。",
+      "金鑰在應用程式設定中填寫。它始終屬於你：本指南絕不會向你索取金鑰。"
+    ],
+    "s8_h3_url": "相容 OpenAI 的 URL（本機伺服器）",
+    "s8_url_bullets": [
+      "進階設定<strong>相容 OpenAI 的 URL</strong>：例如 Ollama 使用 <code>http://192.168.1.10:11434/v1</code>，或填入你的 LiteLLM / LocalAI 位址。",
+      "同時也要填寫 OpenAI 金鑰欄位：任何你的伺服器接受的值都可以。",
+      "中繼服務無法連到你網路中的私有位址。若要維持本機運作，請同樣在你的網路中執行中繼服務，或透過 HTTPS 通道對外公開你的伺服器。"
+    ],
+    "back_home": "← 回到首頁",
+    "privacy": "隱私權",
+    "footer": "Voxwrist 與 Garmin、OpenAI、Anthropic 或 Meta 沒有任何關聯。Garmin、fēnix、Forerunner、Venu 與 Connect IQ 為 Garmin Ltd. 的商標。",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — 隱私權",
+    "h1": "隱私權",
+    "version_line": "Voxwrist Notes 2.1 與 Voxwrist Ask 2.0 · 中繼 2.5 · 2026 年 11 月 10 日",
+    "h2_principles": "原則",
+    "principles_p": "AI 金鑰由你自備。Voxwrist 中繼只負責轉送：絕不會將音訊、文字、金鑰或憑證寫入磁碟，也不保留存取記錄（僅有短暫存在的匿名技術紀錄：時長、大小、所用模型；不含 IP、識別碼或內容）。沒有帳號、廣告、追蹤器、分析工具，也不轉售資料。",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>音訊</strong>：僅在你按下 START 時錄製，透過手機（Garmin Connect）以 HTTPS 傳送到中繼，再交給你提供金鑰的服務進行轉錄（OpenAI，否則 Groq，否則 Google Gemini），然後從記憶體中清除。中繼本身絕不會轉錄或儲存音訊。",
+      "<strong>文字</strong>：傳回手錶，並傳送到你選擇的去向：你的<strong>電子郵件地址</strong>（透過我們的郵件服務供應商 Brevo）、使用你的權杖的 <strong>Notion</strong> 或 <strong>Todoist</strong>，或你設定的連結。文字在記憶體中最多保留 10 分鐘，也就是手錶取回所需的時間。",
+      "<strong>電子郵件</strong>：僅寄送到你在手錶設定中填寫的地址，並設有每日上限。每封郵件都附有取消訂閱連結；如果你使用該連結，中繼只會保留該地址的 SHA-256 雜湊值，確保日後不再寄信給它。"
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>提問</strong>：音訊使用你的金鑰由 OpenAI 轉錄，否則由 Groq，否則由 Google Gemini 轉錄（若只有 Gemini 金鑰，音訊會傳給 Gemini，由其一次呼叫完成轉錄與回答）；文字使用你的金鑰傳送給負責回答的 AI：若你選擇了則為 Anthropic Claude，否則為 OpenAI、Google Gemini 或 Groq；若你擁有 OpenAI（或 Google Gemini）的金鑰，回答會由其朗讀，否則僅以文字顯示。",
+      "<strong>對話</strong>：最近 6 輪對話在記憶體中最多保留 10 分鐘，以便你接著追問，之後即刪除。語音回答在記憶體中最多保留 10 分鐘。",
+      "<strong>每日簡報</strong>：天氣來自手錶（Garmin），若你輸入了城市，則來自 Open-Meteo。若你提供私人 iCal 連結，中繼會在每次重新整理時讀取你當天的行事曆，但不會儲存。若你設定了 IMAP 信箱，中繼會以唯讀方式開啟，僅讀取未讀郵件數量以及最新 3 封的寄件者與主旨；絕不讀取內文，也不儲存任何內容。請使用可撤銷的應用程式專用密碼。",
+      "<strong>提醒</strong>：在「僅手錶」設定下，提醒的文字與時間會保留在手錶上。若選擇任一郵件去向（「手錶 + 行事曆郵件」或「僅行事曆郵件」），提醒的文字與時間會經過中繼（由其產生行事曆檔案），再經過我們的郵件服務供應商（Brevo），由其寄送到提醒電子郵件地址（若該地址為空，則寄送到筆記電子郵件地址）。中繼僅在僅郵件模式下保留提醒，且僅為了能透過語音取消：提醒響過之後即不再提供，這份清單最多保留 40 天即失效。除非你開啟檔案並確認，否則不會在你的行事曆中加入任何內容。"
+    ],
+    "h2_common": "兩款應用程式共通事項",
+    "common_bullets": [
+      "<strong>金鑰與憑證</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：在 Garmin Connect 中輸入，由 Garmin 儲存在手錶的應用程式設定中，每次請求時傳送到中繼，且僅用於代你呼叫相應的服務。",
+      "<strong>手錶識別碼</strong>：僅用於限制請求頻率（每小時／每日的請求數），以及讓你的回答只提供給你；記憶體中只保留雜湊值。",
+      "<strong>代管</strong>：Voxwrist Notes 以及 2.0.2 以前的 Voxwrist Ask 使用發行者架設在法國一部個人伺服器上的中繼，透過 Tailscale Funnel 對外提供。自 Voxwrist Ask 2.0.3 起，中繼執行於 Vercel Inc.（美國），本網站同樣由其代管，使用其巴黎（法國）區域：音訊在轉錄完成前保存在暫時快取中，之後刪除（最多 10 分鐘）；語音回答在其中最多保留 10 分鐘；該語音所需的金鑰以加密方式保存最多 3 分鐘，語音一準備好即刪除。Vercel 的技術記錄會保留中繼資料（請求路徑、狀態碼、時間、IP 位址），絕不包含音訊、文字或金鑰。",
+      "<strong>統計</strong>（Voxwrist Ask 2.0.3 及更新版本）：為了瞭解有多少支手錶在使用該應用程式，中繼每天最多記錄一次：某支手錶開啟了應用程式、已設定金鑰，以及某個問題已獲得回答，記錄形式為每月更新的加密指紋。無法識別特定手錶或個人；不保留任何內容、金鑰、IP 位址或精確時間。",
+      "<strong>第三方</strong>，依其自身條款，且僅在你使用時才涉及：Vercel（Ask 2.0.3 及更新版本）、OpenAI、Anthropic、Groq、Google（Gemini API）、Brevo（寄送郵件）、Notion、Todoist、ntfy.sh（若你選擇 ntfy）、Open-Meteo、你自己連結背後的服務，以及你的行事曆或郵件服務供應商。",
+      "<strong>免費方案</strong>：使用免費金鑰時，你的資料會經過你在該供應商開設的帳號，並依其條款處理。Google 表示，傳送到免費版 Gemini API 的內容可能被用來改進其產品，並可能由人工審查人員檢視，歐洲經濟區、瑞士與英國的使用者除外，這些地區適用付費服務的資料條款（<a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API 條款</a>）。Groq：<a href=\"https://groq.com/privacy-policy\">隱私權政策</a>。使用免費金鑰時，請避免口述敏感資訊。"
+    ],
+    "h2_choices": "你的選擇",
+    "choices_p": "在設定中刪除金鑰或解除安裝應用程式，即可停止一切；解除安裝時，待處理的筆記與提醒會被清除。聯絡方式：<a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>。",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "在手腕上按兩下就能口述筆記：START，說話，START。筆記會進到你的收件匣。",
+    "notes_long": "在手腕上按兩下就能口述筆記：START，說話，START。筆記會進到你的收件匣。\n\nVoxwrist Notes 以手錶麥克風錄下你的聲音，使用你自己的 API 金鑰（OpenAI，或免費的 Groq、Google Gemini 金鑰）進行轉錄，在手錶上顯示文字，並傳送到你想要的位置：\n• 電子郵件（預設）：只要填入你的地址；\n• Notion：新增頁面（或資料庫列）；\n• Todoist：新增任務；\n• 其他（連結）：適合進階使用者（Zapier、Make、n8n……）。\n\n專為手腕設計：一個大按鈕、清楚的狀態（就緒、錄音中、傳送中、已傳送、附有原因與解決方式的錯誤）、支援英文與法文、不用鍵盤、不必長按。\n離線嗎？筆記會保存在手錶上（最多 5 則），待手機重新連線後自動傳送。\n\n設定（Garmin Connect 應用程式 › Connect IQ 應用程式 › Voxwrist Notes › 設定）：一把轉錄金鑰：Groq（免費，console.groq.com）、Google Gemini（免費，aistudio.google.com）或 OpenAI（每分鐘音訊約 0.006 美元）、去向、你的電子郵件地址或 Notion 權杖 + 頁面連結或 Todoist 權杖、語言、最長時間。\n\n每封郵件都附有取消訂閱連結。Voxwrist 中繼絕不會儲存音訊、文字與金鑰。不需帳號、沒有廣告、沒有追蹤器。\n需要具備麥克風的 Garmin 手錶（Connect IQ 6.0.3+），並與 Garmin Connect 應用程式配對。",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "手腕上的 AI 語音助理：想問什麼都行，聽取回答，還能查看郵件、行事曆與天氣。",
+    "ask_long": "手腕上的 AI 語音助理：想問什麼都行，聽取回答，還能查看郵件、行事曆與天氣。\n\n按下 START，說話，再按 START：回答會顯示在螢幕上，並以語音朗讀（需 OpenAI 或 Gemini 金鑰）。\n\nVOXWRIST ASK 能做什麼\n• AI 語音助理：用語音提出任何問題，在螢幕上看到回答，也能聽到朗讀。\n• 啟動時的每日簡報：你所在城市的天氣、今天剩餘的行事曆行程、未讀郵件數量，以及最新的寄件者與主旨。\n• 語音提醒：「下午 6 點提醒我打電話給 Paul」。三種去向：僅手錶、手錶 + 行事曆郵件 (.ics)，或僅行事曆郵件。提醒電子郵件地址在 Garmin Connect 中設定（預設為筆記電子郵件地址），並透過郵件寄出的連結確認一次。可用語音改期或取消，郵件模式下同樣適用；如果郵件無法寄出，提醒會保留在手錶上。即將到時間的提醒可能最多延遲 5 分鐘響起：這是 Garmin 對背景應用程式的限制。\n• 連續追問：接著問下去（「那明天呢？」），不必重複。\n• 一顆會聆聽、思考與說話的動態光球；為它取個名字、選個顏色（Aurore、Lagon、Braise）。\n• 最多按 2 下，不用鍵盤，不必長按。\n\n可搭配你的郵件、行事曆與天氣\n選用設定（Garmin Connect 應用程式 › Connect IQ 應用程式 › Voxwrist Ask › 設定）：\n• 天氣：輸入你的城市（例如巴黎）。\n• 行事曆：貼上你的 Google 行事曆、iCloud 或 Outlook 行事曆的私人 iCal 連結。\n• 電子郵件：你的地址與應用程式專用密碼（唯讀 IMAP 存取）。支援 Gmail、iCloud、Yahoo、Orange 與 Free。不支援 Outlook/Hotmail 信箱。\n\n你的 AI 金鑰，免費或付費\n• Google Gemini：免費（aistudio.google.com），支援回答，並在可用時提供語音。\n• Groq：免費（console.groq.com），在螢幕上顯示回答。\n• OpenAI：語音效果最佳，每天幾美分。\n• Anthropic Claude：用於回答，需搭配 Gemini、Groq 或 OpenAI 金鑰來理解你的語音。\n沒有 OpenAI 或 Gemini 金鑰時，回答只會顯示，不會朗讀。\n\n隱私權\n• Voxwrist 中繼絕不會儲存音訊、文字與金鑰。\n• 信箱為唯讀。提醒：若你選擇任一郵件去向，只有提醒的文字與時間會經過中繼與我們的寄送服務；除非你開啟檔案並確認，否則不會在你的行事曆中加入任何內容。\n• 不需帳號，沒有廣告。\n\n需要具備麥克風的 Garmin 手錶，並與 Garmin Connect 應用程式配對。"
+  }
+}

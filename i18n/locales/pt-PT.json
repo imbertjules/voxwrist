@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — a tua voz, o teu assistente de IA, no teu pulso (Garmin)",
+    "meta_description": "Voxwrist Notes: dita e recebe a nota por e-mail, Notion ou Todoist. Voxwrist Ask: o teu assistente de IA no pulso, que responde em voz alta, com resumo diário e lembretes. Grátis, com a tua própria chave de IA.",
+    "lang_switch": "Français",
+    "hero_tagline": "Duas apps gratuitas para relógios Garmin com microfone. Duas pressões, sem teclado. Com a tua própria chave de IA.",
+    "ask_title": "Voxwrist Ask — o teu assistente de IA, no teu pulso",
+    "ask_img1_alt": "Assistente de IA",
+    "ask_img2_alt": "Resumo diário",
+    "ask_img3_alt": "Resposta",
+    "ask_bullets": [
+      "START, faz a tua pergunta, START: o assistente de IA responde <strong>em voz alta e no ecrã</strong>. Continua a conversa: “e amanhã?”.",
+      "<strong>Resumo diário</strong>: meteorologia, próximos eventos (ligação iCal privada do teu calendário), e-mails por ler (o teu endereço + um código de acesso ao e-mail opcional, só de leitura).",
+      "<strong>Lembretes por voz</strong>: “lembra-me às 18h de ligar ao Paul” — só no relógio, no relógio + um e-mail com o evento de calendário, ou só por e-mail.",
+      "Uma esfera animada que ouve, pensa e fala; escolhe o nome e a cor. Tu escolhes a tua chave de IA: com uma chave OpenAI (ou Google Gemini) a resposta é dita em voz alta; com outra chave (Groq gratuito, Anthropic Claude) é mostrada no ecrã."
+    ],
+    "ask_guide_prefix": "<strong>Guia de lembretes</strong>",
+    "ask_guide_suffix": "— criar, alterar e cancelar um lembrete por voz, e porque é que um lembrete pode chegar com alguns minutos de atraso.",
+    "notes_title": "Voxwrist Notes — dita, e a nota chega à tua caixa de entrada",
+    "notes_img1_alt": "Pronto",
+    "notes_img2_alt": "A gravar",
+    "notes_img3_alt": "Enviada",
+    "notes_bullets": [
+      "START, fala (até 2 minutos), START. O texto é mostrado e enviado para <strong>o teu e-mail</strong> (predefinição), para o <strong>Notion</strong> ou para o <strong>Todoist</strong>.",
+      "Sem ligação, a nota fica à espera no relógio (máximo de 5) e é enviada quando o telemóvel voltar a estar disponível."
+    ],
+    "install_title": "Instalação",
+    "install_steps": [
+      "Instala a app a partir da Connect IQ Store.",
+      "Cria uma chave de IA: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (respostas faladas; pagas diretamente à OpenAI: alguns cêntimos), ou uma gratuita da <a href=\"https://console.groq.com/keys\">Groq</a> ou do <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "App Garmin Connect › o teu relógio › Connect IQ Apps › a app › Definições: cola a chave; para o Notes, indica também o teu endereço de e-mail (ou Notion / Todoist). Não é preciso escrever nada no relógio nem instalar nenhum servidor."
+    ],
+    "compat": "Compatibilidade: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Política de privacidade",
+    "privacy_suffix": "— nem o áudio, nem os textos, nem as tuas chaves são guardados.",
+    "contact": "Contacto",
+    "footer": "A Voxwrist não é afiliada da Garmin, da OpenAI, da Anthropic nem da Meta. Garmin, fēnix, Forerunner, Venu e Connect IQ são marcas comerciais da Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Guia de lembretes",
+    "meta_description": "Guia de lembretes do Voxwrist Ask: criar, alterar e cancelar um lembrete por voz no teu relógio Garmin, os três destinos (relógio, e-mail, ambos), o limite de 5 minutos e o que acontece quando o e-mail não chega.",
+    "h1": "Guia de lembretes",
+    "subtitle": "Voxwrist Ask · criar, alterar e cancelar um lembrete por voz no teu relógio Garmin.",
+    "sections": [
+      {
+        "h2": "1. Criar um lembrete por voz",
+        "paragraphs": [
+          "Abre o Voxwrist Ask no teu relógio. Carrega em <strong>START</strong>, diz o teu lembrete e volta a carregar em <strong>START</strong>. Duas pressões, e mais nada — sem teclado.",
+          "Exemplo: “<em>Lembra-me às 18&nbsp;h de ligar ao Paul</em>”.",
+          "O relógio mostra logo uma confirmação. O lembrete toca depois à hora que pediste. Guarda até 8 lembretes pendentes; acima disso, os mais antigos são eliminados."
+        ]
+      },
+      {
+        "h2": "2. Os três destinos do lembrete",
+        "paragraphs": [
+          "Nas definições, <strong>Lembretes por voz</strong> oferece três opções:",
+          "Esse ficheiro de calendário é um pequeno ficheiro anexado ao e-mail: abres, o teu calendário abre-se, confirmas e o evento é adicionado. Decides tu, nesse momento. Não há sincronização automática nem ligação permanente a um calendário em particular: o ficheiro funciona com o calendário que já usas."
+        ],
+        "bullets": [
+          "<strong>Só relógio</strong> (predefinição): o lembrete fica no relógio e toca no teu pulso.",
+          "<strong>Relógio + e-mail de calendário (.ics)</strong>: toca no relógio <em>e</em> recebes um e-mail com um ficheiro de calendário para abrir.",
+          "<strong>Só e-mail de calendário (.ics)</strong>: nada toca no relógio, tudo passa pelo e-mail. Se a mensagem não puder ser enviada (sem endereço ou envio recusado), o lembrete fica no relógio: nunca se perde em silêncio."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. O endereço de e-mail dos lembretes",
+        "paragraphs": [
+          "A definição <strong>Endereço de e-mail dos lembretes</strong> é a caixa de entrada que recebe o ficheiro de calendário. Deixa-a vazia para usar o <strong>endereço de e-mail das notas</strong>, o mesmo do resumo diário: é a alternativa prevista.",
+          "Não é preciso um código de acesso ao e-mail para receber um lembrete: basta um endereço. O código só serve para ler os teus e-mails por ler no resumo diário.",
+          "Da primeira vez que um endereço tem de receber um lembrete, recebe primeiro um e-mail de confirmação: abre a ligação que contém, válida durante 30&nbsp;minutos. Até o fazeres, nenhum lembrete é enviado para esse endereço e o lembrete fica no relógio; o relógio indica-te então que abras a ligação que recebeste. Alterar o endereço obriga a nova confirmação.",
+          "Quando o lembrete é criado, o relógio diz-te o que aconteceu: o e-mail foi enviado, ou o motivo pelo qual não foi. Nunca tens de adivinhar."
+        ]
+      },
+      {
+        "h2": "4. Porque é que um lembrete pode chegar com alguns minutos de atraso",
+        "paragraphs": [
+          "Esta é uma regra da Garmin, não uma escolha do assistente. Para poupar bateria, um relógio Garmin não deixa uma app acordar em segundo plano quando quer: só o permite cerca de uma vez de 5 em 5&nbsp;minutos.",
+          "Na prática:",
+          "Para um lembrete que falte menos de 5&nbsp;minutos, a app avisa: “<em>Menos de 5&nbsp;min: pode tocar até 5&nbsp;min atrasado</em>”. Para algo importante, deixa uma pequena margem."
+        ],
+        "bullets": [
+          "App ainda aberta no ecrã: o lembrete chega em poucos segundos.",
+          "App fechada: o relógio acorda segundo o seu próprio calendário e o lembrete pode tocar até 5&nbsp;minutos atrasado."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Alterar ou cancelar um lembrete",
+        "paragraphs": [
+          "Não é preciso cancelar e recomeçar. Diz simplesmente o que queres agora: “<em>Lembra-me antes às 19&nbsp;h de ligar ao Paul</em>”. O lembrete é movido para a nova hora, nunca duplicado; no modo e-mail, o evento do calendário é atualizado em vez de ser criado de novo.",
+          "Para remover um lembrete: “<em>Cancela o lembrete de ligar ao Paul</em>”. Para apagar todos de uma vez: “<em>Cancela todos os meus lembretes</em>”. Cancelar exige um relógio atualizado: se o teu relógio ainda não recebeu a versão mais recente da app, atualiza-o primeiro.",
+          "No modo <strong>só e-mail</strong>, o relógio não guarda nada: o serviço Voxwrist memoriza o lembrete para que possa ser cancelado por voz. Deixa de o propor depois de ter tocado, e essa lista desaparece ao fim de 40 dias, no máximo. O teu calendário recebe então um cancelamento desse evento; se o teu calendário não tratar cancelamentos de convites, elimina o evento à mão."
+        ]
+      },
+      {
+        "h2": "6. Se o e-mail não chegar",
+        "paragraphs": [
+          "Um lembrete por e-mail pode falhar: endereço em falta, endereço recusado, limite diário de envios atingido, serviço de e-mail temporariamente indisponível ou ficheiro de calendário que não é possível gerar.",
+          "Em qualquer caso, o lembrete fica no relógio, e o relógio mostra “<em>Lembrete guardado</em>” com o motivo em palavras simples. Corrige o endereço nas definições: o lembrete já guardado tocará na mesma no teu pulso."
+        ]
+      },
+      {
+        "h2": "7. Onde encontrar as definições",
+        "paragraphs": [
+          "Na app Garmin Connect do teu telemóvel: <strong>o teu relógio</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Definições</strong>.",
+          "Não é preciso escrever nada no relógio."
+        ],
+        "bullets": [
+          "<strong>Lembretes por voz</strong> e <strong>Endereço de e-mail dos lembretes</strong>: este guia.",
+          "<strong>O teu endereço de e-mail</strong> e o respetivo código de acesso: o resumo diário (só de leitura) e a alternativa para os lembretes.",
+          "<strong>Chave de IA</strong>: a tua, OpenAI, Google Gemini ou Groq (as duas últimas são gratuitas).",
+          "<strong>Volume da resposta</strong>: aqui, ou com UP / DOWN enquanto o assistente fala."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Volume, chaves de IA e servidor local",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Volume da resposta",
+    "s8_volume_bullets": [
+      "O volume está no máximo por predefinição: o altifalante de um relógio Garmin é pequeno.",
+      "Enquanto o assistente fala: <strong>UP</strong> / <strong>DOWN</strong> no relógio, alternando entre Baixo, Normal e Alto.",
+      "Ou nas definições: <strong>Volume da resposta</strong>."
+    ],
+    "s8_h3_keys": "Chaves de IA",
+    "s8_keys_bullets": [
+      "Precisas de, pelo menos, uma chave que perceba a fala: Google Gemini, Groq ou OpenAI.",
+      "Para ouvires a resposta em voz alta, precisas de uma chave OpenAI ou Google Gemini.",
+      "A chave é introduzida nas definições da app. Continua a ser tua: este guia nunca te pede nenhuma."
+    ],
+    "s8_h3_url": "URL compatível com a OpenAI (servidor local)",
+    "s8_url_bullets": [
+      "Definição avançada <strong>URL compatível com a OpenAI</strong>: por exemplo <code>http://192.168.1.10:11434/v1</code> para o Ollama, ou o endereço do teu LiteLLM / LocalAI.",
+      "Preenche também o campo da chave OpenAI: qualquer valor aceite pelo teu servidor serve.",
+      "O relay não consegue aceder a um endereço privado da tua rede. Para manteres tudo local, executa também o relay na tua rede, ou expõe o teu servidor atrás de um túnel HTTPS."
+    ],
+    "back_home": "← Voltar ao início",
+    "privacy": "Privacidade",
+    "footer": "A Voxwrist não é afiliada da Garmin, da OpenAI, da Anthropic nem da Meta. Garmin, fēnix, Forerunner, Venu e Connect IQ são marcas comerciais da Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Privacidade",
+    "h1": "Privacidade",
+    "version_line": "Voxwrist Notes 2.1 e Voxwrist Ask 2.0 · relay 2.5 · 10 de novembro de 2026",
+    "h2_principles": "Princípios",
+    "principles_p": "Trazes as tuas próprias chaves de IA. O relay da Voxwrist limita-se a reencaminhar: nunca grava em disco áudio, textos, chaves ou credenciais e não guarda registos de acesso (apenas linhas técnicas anónimas e de curta duração: durações, tamanhos, modelo utilizado; sem IP, identificador nem conteúdo). Sem contas, anúncios, rastreadores, análises nem revenda.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Áudio</strong>: gravado apenas quando carregas em START, enviado através do teu telemóvel (Garmin Connect) para o relay por HTTPS, passado para transcrição ao serviço cuja chave indicaste (OpenAI, caso contrário Groq, caso contrário Google Gemini) e depois eliminado da memória. O relay nunca transcreve nem guarda áudio por si próprio.",
+      "<strong>Texto</strong>: devolvido ao relógio e ao destino que escolheste: o teu <strong>endereço de e-mail</strong> (através do nosso fornecedor de e-mail Brevo), o <strong>Notion</strong> ou o <strong>Todoist</strong> com o teu token, ou a ligação que definiste. Fica em memória no máximo 10 minutos, o tempo para o relógio o ir buscar.",
+      "<strong>E-mail</strong>: enviado apenas para o endereço definido nas definições do teu relógio, com um limite diário. Cada mensagem contém uma ligação para cancelar a subscrição; se a usares, o relay guarda apenas um hash SHA-256 do endereço, para nunca mais lhe escrever."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Pergunta</strong>: o áudio é transcrito com a tua chave pela OpenAI, caso contrário pela Groq, caso contrário pelo Google Gemini (com apenas uma chave Gemini, o áudio vai para o Gemini, que transcreve e responde numa única chamada); o texto é enviado, com a tua chave, para a IA que responde: Anthropic Claude se a tiveres escolhido, caso contrário OpenAI, Google Gemini ou Groq; a resposta é lida em voz alta pela OpenAI (ou pelo Google Gemini) se tiveres uma dessas chaves, caso contrário é mostrada apenas como texto.",
+      "<strong>Conversa</strong>: as últimas 6 interações ficam em memória no máximo 10 minutos para permitir perguntas de seguimento, sendo depois eliminadas. A resposta falada fica em memória no máximo 10 minutos.",
+      "<strong>Resumo diário</strong>: a meteorologia vem do relógio (Garmin) ou, se indicares uma cidade, do Open-Meteo. Se fornecares uma ligação iCal privada, o relay lê o teu calendário do dia a cada atualização, sem o guardar. Se configurares uma caixa de correio IMAP, o relay abre-a em modo só de leitura e lê apenas o número de mensagens por ler e o remetente e o assunto das últimas 3; nunca lê o corpo das mensagens e não guarda nada. Usa uma palavra-passe de aplicação revogável.",
+      "<strong>Lembretes</strong>: o texto e a hora do lembrete ficam no relógio com a definição “só relógio”. Com qualquer um dos destinos por e-mail (“relógio + e-mail de calendário” ou “só e-mail de calendário”), o texto e a hora do lembrete passam pelo relay, que gera o ficheiro de calendário, e depois pelo nosso fornecedor de e-mail (Brevo), que o envia para o endereço de e-mail dos lembretes (ou para o das notas, se este estiver vazio). O relay só guarda um lembrete no modo só e-mail, e apenas para que possa ser cancelado por voz: deixa de o propor depois de ter tocado, e a lista expira ao fim de 40 dias, no máximo. Nada é adicionado ao teu calendário a menos que abras o ficheiro e confirmes."
+    ],
+    "h2_common": "Comum às duas apps",
+    "common_bullets": [
+      "<strong>Chaves e credenciais</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): introduzidas no Garmin Connect, guardadas pela Garmin nas definições da app no teu relógio, enviadas para o relay a cada pedido e usadas apenas para chamar o serviço em causa por ti.",
+      "<strong>Identificador do relógio</strong>: usado apenas para limitar pedidos (por hora/dia) e para reservar as tuas respostas para ti; em memória só é guardado um hash.",
+      "<strong>Alojamento</strong>: o Voxwrist Notes e o Voxwrist Ask até à versão 2.0.2 usam o relay alojado pelo editor num servidor pessoal em França, exposto através do Tailscale Funnel. Desde o Voxwrist Ask 2.0.3, o relay corre na Vercel Inc. (EUA), que também aloja este site, na sua região de Paris (França): o áudio fica numa cache temporária até ser transcrito e depois é eliminado (10 minutos no máximo); a resposta falada fica lá 10 minutos no máximo; a chave necessária para essa voz é guardada cifrada durante 3 minutos no máximo e eliminada assim que a voz estiver pronta. Os registos técnicos da Vercel guardam metadados (caminho pedido, código de estado, hora, endereço IP), nunca o áudio, o texto nem as chaves.",
+      "<strong>Estatísticas</strong> (Voxwrist Ask 2.0.3 e posteriores): para saber quantos relógios usam a app, o relay regista, no máximo uma vez por dia, que um relógio abriu a app, que existe uma chave definida e que uma pergunta foi respondida, sob a forma de uma impressão digital cifrada renovada todos os meses. O relógio ou a pessoa não podem ser identificados; não é guardado nenhum conteúdo, chave, endereço IP nem hora exata.",
+      "<strong>Terceiros</strong>, sob os seus próprios termos e apenas quando os usas: Vercel (Ask 2.0.3 e posteriores), OpenAI, Anthropic, Groq, Google (API Gemini), Brevo (envio de e-mails), Notion, Todoist, ntfy.sh (se escolheres o ntfy), Open-Meteo, o serviço por trás da tua própria ligação, o teu fornecedor de calendário ou de e-mail.",
+      "<strong>Planos gratuitos</strong>: com uma chave gratuita, os teus dados passam pela conta que abriste nesse fornecedor e seguem os respetivos termos. A Google afirma que o conteúdo enviado para a API Gemini gratuita pode ser usado para melhorar os seus produtos e lido por revisores humanos, exceto para os utilizadores no EEE, na Suíça e no Reino Unido, onde se aplicam os termos de dados do serviço pago (<a href=\"https://ai.google.dev/gemini-api/terms\">termos da API Gemini</a>). Groq: <a href=\"https://groq.com/privacy-policy\">política de privacidade</a>. Evita ditar informações sensíveis com uma chave gratuita."
+    ],
+    "h2_choices": "As tuas escolhas",
+    "choices_p": "Elimina as chaves nas definições ou desinstala a app para parar tudo; as notas e os lembretes pendentes são apagados quando desinstalas. Contacto: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Dita uma nota a partir do pulso com duas pressões: START, fala, START. Chega à tua caixa de entrada.",
+    "notes_long": "Dita uma nota a partir do pulso com duas pressões: START, fala, START. Chega à tua caixa de entrada.\n\nO Voxwrist Notes grava a tua voz com o microfone do relógio, manda-a transcrever com a TUA própria chave de API (OpenAI, ou uma chave gratuita da Groq ou do Google Gemini), mostra o texto no relógio e envia-o para onde quiseres:\n• E-mail (predefinição): basta introduzir o teu endereço;\n• Notion: uma nova página (ou linha de base de dados);\n• Todoist: uma nova tarefa;\n• Outro (ligação): para utilizadores avançados (Zapier, Make, n8n…).\n\nConcebida para o pulso: um botão grande, estados claros (pronto, a gravar, a enviar, enviada, erro com causa e solução), inglês e francês, sem teclado, sem pressões longas.\nSem ligação? A nota fica guardada no relógio (até 5) e é enviada automaticamente quando o telemóvel voltar a estar disponível.\n\nDefinições (app Garmin Connect › Connect IQ Apps › Voxwrist Notes › Definições): uma chave de transcrição: Groq (grátis, console.groq.com), Google Gemini (grátis, aistudio.google.com) ou OpenAI (cerca de 0,006 $ por minuto de áudio), destino, o teu endereço de e-mail ou token do Notion + ligação da página ou token do Todoist, idioma, duração máxima.\n\nTodos os e-mails têm uma ligação para cancelar a subscrição. O áudio, o texto e as chaves nunca são guardados pelo relay da Voxwrist. Sem conta, sem anúncios, sem rastreadores.\nRequer um relógio Garmin com microfone (Connect IQ 6.0.3+) emparelhado com a app Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "Assistente de voz com IA no pulso: pergunta o que quiseres, ouve a resposta e consulta os teus e-mails, o calendário e a meteorologia.",
+    "ask_long": "Assistente de voz com IA no pulso: pergunta o que quiseres, ouve a resposta e consulta os teus e-mails, o calendário e a meteorologia.\n\nCarrega em START, fala, carrega em START: a resposta aparece no ecrã e é lida em voz alta (com uma chave OpenAI ou Gemini).\n\nO QUE FAZ O VOXWRIST ASK\n• Assistente de voz com IA: faz qualquer pergunta por voz e recebe a resposta no ecrã e em voz alta.\n• Resumo diário ao abrir: meteorologia da tua cidade, eventos de hoje que ainda faltam no calendário, número de e-mails por ler com os últimos remetentes e assuntos.\n• Lembretes por voz: “lembra-me às 18h de ligar ao Paul”. Três destinos: só relógio, relógio + e-mail de calendário (.ics) ou só e-mail de calendário. O endereço de e-mail dos lembretes define-se no Garmin Connect (por predefinição, o das notas) e é confirmado uma única vez através de uma ligação enviada por e-mail. Podes mudar ou cancelar por voz, incluindo no modo e-mail; se o e-mail não puder ser enviado, o lembrete fica no relógio. Um lembrete para daqui a muito pouco tempo pode tocar até 5 minutos atrasado: é o limite da Garmin para as apps em segundo plano.\n• Perguntas de seguimento: continua a conversa (“e amanhã?”) sem te repetires.\n• Uma esfera animada que ouve, pensa e fala; dá-lhe um nome e uma cor (Aurore, Lagon, Braise).\n• No máximo 2 pressões, sem teclado, sem pressões longas.\n\nFUNCIONA COM OS TEUS E-MAILS, O TEU CALENDÁRIO E A METEOROLOGIA\nDefinições opcionais (app Garmin Connect › Connect IQ Apps › Voxwrist Ask › Definições):\n• Meteorologia: introduz a tua cidade (por exemplo, Paris).\n• Calendário: cola a ligação iCal privada do teu calendário Google, iCloud ou Outlook.\n• E-mail: o teu endereço e uma palavra-passe de aplicação (acesso IMAP só de leitura). Funciona com Gmail, iCloud, Yahoo, Orange e Free. O e-mail Outlook/Hotmail não é suportado.\n\nA TUA CHAVE DE IA, GRATUITA OU PAGA\n• Google Gemini: grátis (aistudio.google.com), respostas e voz quando disponível.\n• Groq: grátis (console.groq.com), respostas no ecrã.\n• OpenAI: a melhor voz, alguns cêntimos por dia.\n• Anthropic Claude: para as respostas, com uma chave Gemini, Groq ou OpenAI para perceber a tua voz.\nSem uma chave OpenAI ou Gemini, as respostas são mostradas, não faladas.\n\nPRIVACIDADE\n• O áudio, os textos e as chaves nunca são guardados pelo relay da Voxwrist.\n• A caixa de correio é só de leitura. Lembretes: se escolheres qualquer um dos destinos por e-mail, apenas o texto e a hora do lembrete passam pelo relay e pelo nosso serviço de envio; nada é adicionado ao teu calendário a menos que abras o ficheiro e confirmes.\n• Sem conta, sem anúncios.\n\nRequer um relógio Garmin com microfone, emparelhado com a app Garmin Connect."
+  }
+}

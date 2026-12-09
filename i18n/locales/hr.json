@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — tvoj glas, tvoj AI asistent, na tvom zapešću (Garmin)",
+    "meta_description": "Voxwrist Notes: izdiktiraj bilješku i primi je e-poštom, u Notionu ili Todoistu. Voxwrist Ask: tvoj AI asistent na zapešću koji odgovara naglas, s dnevnim pregledom i podsjetnicima. Besplatno, s tvojim vlastitim AI ključem.",
+    "lang_switch": "Français",
+    "hero_tagline": "Dvije besplatne aplikacije za Garmin satove s mikrofonom. Dva pritiska, bez tipkovnice. S tvojim vlastitim AI ključem.",
+    "ask_title": "Voxwrist Ask — tvoj AI asistent, na tvom zapešću",
+    "ask_img1_alt": "AI asistent",
+    "ask_img2_alt": "Dnevni pregled",
+    "ask_img3_alt": "Odgovor",
+    "ask_bullets": [
+      "START, postavi pitanje, START: AI asistent odgovara <strong>naglas i na zaslonu</strong>. Samo nastavi: „a sutra?“.",
+      "<strong>Dnevni pregled</strong>: vrijeme, nadolazeći događaji (privatna iCal poveznica tvog kalendara), nepročitana e-pošta (tvoja adresa + neobavezna pristupna šifra za poštu, samo za čitanje).",
+      "<strong>Glasovni podsjetnici</strong>: „podsjeti me u 18 sati da nazovem Paula“ — samo na satu, na satu + e-poruka s kalendarom ili samo e-poštom.",
+      "Animirana kugla koja sluša, razmišlja i govori; sam odaberi njezino ime i boju. AI ključ biraš ti: s OpenAI ključem (ili Google Gemini) odgovor se čita naglas; s drugim ključem (besplatni Groq, Anthropic Claude) prikazuje se na zaslonu."
+    ],
+    "ask_guide_prefix": "<strong>Vodič kroz podsjetnike</strong>",
+    "ask_guide_suffix": "— izradi, promijeni i otkaži podsjetnik glasom, i zašto podsjetnik može stići nekoliko minuta kasnije.",
+    "notes_title": "Voxwrist Notes — diktiraj, a bilješka stiže u tvoj sandučić",
+    "notes_img1_alt": "Spremno",
+    "notes_img2_alt": "Snimanje",
+    "notes_img3_alt": "Poslano",
+    "notes_bullets": [
+      "START, govori (do 2 minute), START. Tekst se prikazuje i šalje na <strong>tvoju e-poštu</strong> (zadano), u <strong>Notion</strong> ili <strong>Todoist</strong>.",
+      "Bez veze bilješka čeka na satu (najviše 5) i šalje se čim telefon opet bude dostupan."
+    ],
+    "install_title": "Instalacija",
+    "install_steps": [
+      "Instaliraj aplikaciju iz trgovine Connect IQ Store.",
+      "Izradi AI ključ: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (izgovoreni odgovori; OpenAI plaćaš izravno: nekoliko centi) ili besplatan od <a href=\"https://console.groq.com/keys\">Groqa</a> ili <a href=\"https://aistudio.google.com/apikey\">Google Geminija</a>.",
+      "Aplikacija Garmin Connect › tvoj sat › Connect IQ Apps › aplikacija › Postavke: zalijepi ključ; za Notes svoju adresu e-pošte (ili Notion / Todoist). Na satu ne treba ništa tipkati, a ne instaliraš nikakav poslužitelj."
+    ],
+    "compat": "Kompatibilnost: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Pravila privatnosti",
+    "privacy_suffix": "— ne pohranjuju se ni zvuk, ni tekstovi, ni tvoji ključevi.",
+    "contact": "Kontakt",
+    "footer": "Voxwrist nije povezan s tvrtkama Garmin, OpenAI, Anthropic ni Meta. Garmin, fēnix, Forerunner, Venu i Connect IQ zaštitni su znakovi tvrtke Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Vodič kroz podsjetnike",
+    "meta_description": "Vodič kroz podsjetnike u aplikaciji Voxwrist Ask: izradi, promijeni i otkaži podsjetnik glasom na svom Garmin satu, tri odredišta (sat, e-pošta, oboje), ograničenje od 5 minuta i što se događa kad e-poruka ne stigne.",
+    "h1": "Vodič kroz podsjetnike",
+    "subtitle": "Voxwrist Ask · izradi, promijeni i otkaži podsjetnik glasom na svom Garmin satu.",
+    "sections": [
+      {
+        "h2": "1. Izrada podsjetnika glasom",
+        "paragraphs": [
+          "Otvori Voxwrist Ask na satu. Pritisni <strong>START</strong>, izgovori podsjetnik, zatim ponovno pritisni <strong>START</strong>. Dva pritiska, to je sve — bez tipkovnice.",
+          "Primjer: „<em>Podsjeti me u 18&nbsp;sati da nazovem Paula</em>“.",
+          "Sat odmah prikazuje potvrdu. Podsjetnik zatim zvoni u traženo vrijeme. Sat čuva do 8 podsjetnika na čekanju; iznad toga najstariji se odbacuju."
+        ]
+      },
+      {
+        "h2": "2. Tri odredišta podsjetnika",
+        "paragraphs": [
+          "U postavkama <strong>Glasovni podsjetnici</strong> nude tri mogućnosti:",
+          "Ta kalendarska datoteka mala je datoteka priložena e-poruci: otvoriš je, otvori se tvoj kalendar, potvrdiš i događaj je dodan. Ti odlučuješ u tom trenutku. Nema automatske sinkronizacije ni trajne veze s nekim određenim kalendarom: datoteka radi s kalendarom koji već koristiš."
+        ],
+        "bullets": [
+          "<strong>Samo sat</strong> (zadano): podsjetnik ostaje na satu i zvoni na tvom zapešću.",
+          "<strong>Sat + e-poruka s kalendarom (.ics)</strong>: zvoni na satu <em>i</em> stiže ti e-poruka s kalendarskom datotekom koju možeš otvoriti.",
+          "<strong>Samo e-poruka s kalendarom (.ics)</strong>: na satu ništa ne zvoni, sve ide putem e-pošte. Ako se poruka ne može poslati (nema adrese ili je slanje odbijeno), podsjetnik ostaje na satu: nikada se ne gubi neprimjetno."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. Adresa e-pošte za podsjetnike",
+        "paragraphs": [
+          "Postavka <strong>Adresa e-pošte za podsjetnike</strong> sandučić je koji prima kalendarsku datoteku. Ostavi je praznom da se koristi <strong>adresa e-pošte za bilješke</strong>, ista koja se koristi za dnevni pregled: to je predviđena zamjenska adresa.",
+          "Za primanje podsjetnika nije potrebna pristupna šifra za poštu: dovoljna je adresa. Šifra se koristi samo za čitanje tvojih nepročitanih e-poruka u dnevnom pregledu.",
+          "Kad adresa prvi put treba primiti podsjetnik, najprije dobije potvrdnu e-poruku: otvori poveznicu u njoj, vrijedi 30&nbsp;minuta. Dok to ne učiniš, na tu se adresu ne šalje nijedan podsjetnik i podsjetnik ostaje na satu; sat ti tada kaže da otvoriš primljenu poveznicu. Promjena adrese ponovno prolazi kroz tu potvrdu.",
+          "Kad se podsjetnik izradi, sat ti kaže što se dogodilo: e-poruka je poslana ili zašto nije. Nikada ne moraš pogađati."
+        ]
+      },
+      {
+        "h2": "4. Zašto podsjetnik može stići nekoliko minuta kasnije",
+        "paragraphs": [
+          "To je Garminovo pravilo, a ne izbor asistenta. Radi štednje baterije Garmin sat ne dopušta aplikaciji da se u pozadini budi kad god želi: to dopušta tek otprilike jednom u 5&nbsp;minuta.",
+          "U praksi:",
+          "Za podsjetnik udaljen manje od 5&nbsp;minuta aplikacija to kaže: „<em>Manje od 5&nbsp;min: može zvoniti do 5&nbsp;min kasnije</em>“. Kad je nešto važno, ostavi malu rezervu."
+        ],
+        "bullets": [
+          "Aplikacija je i dalje otvorena na zaslonu: podsjetnik stiže unutar nekoliko sekundi.",
+          "Aplikacija je zatvorena: sat se budi prema vlastitom rasporedu i podsjetnik može zvoniti do 5&nbsp;minuta kasnije."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Promjena ili otkazivanje podsjetnika",
+        "paragraphs": [
+          "Ne treba otkazivati i počinjati ispočetka. Samo reci što sada želiš: „<em>Podsjeti me radije u 19&nbsp;sati da nazovem Paula</em>“. Podsjetnik se premješta na novo vrijeme i nikada se ne udvostručuje; u načinu e-pošte događaj u kalendaru se ažurira umjesto da se stvara ponovno.",
+          "Za uklanjanje jednog podsjetnika: „<em>Otkaži podsjetnik da nazovem Paula</em>“. Za brisanje svih odjednom: „<em>Otkaži sve moje podsjetnike</em>“. Otkazivanje zahtijeva ažuran sat: ako tvoj sat još nije dobio najnoviju verziju aplikacije, prvo je ažuriraj.",
+          "U načinu <strong>samo e-pošta</strong> sat ne čuva ništa: usluga Voxwrist pamti podsjetnik kako bi se mogao otkazati glasom. Prestaje ga nuditi kad zazvoni, a taj popis nestaje najkasnije nakon 40 dana. Tvoj kalendar zatim prima otkazivanje tog događaja; ako tvoj kalendar ne obrađuje otkazivanja pozivnica, obriši događaj ručno."
+        ]
+      },
+      {
+        "h2": "6. Ako e-poruka ne stigne",
+        "paragraphs": [
+          "E-poštni podsjetnik može propasti: nedostaje adresa, adresa je odbijena, dosegnuto je dnevno ograničenje slanja, usluga e-pošte nakratko nije dostupna ili se kalendarska datoteka ne može izraditi.",
+          "U svakom slučaju podsjetnik ostaje na satu, a sat prikazuje „<em>Podsjetnik sačuvan</em>“ s razlogom jednostavnim riječima. Ispravi adresu u postavkama: već spremljeni podsjetnik i dalje će zvoniti na tvom zapešću."
+        ]
+      },
+      {
+        "h2": "7. Gdje pronaći postavke",
+        "paragraphs": [
+          "U aplikaciji Garmin Connect na telefonu: <strong>tvoj sat</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Postavke</strong>.",
+          "Na satu ne treba ništa tipkati."
+        ],
+        "bullets": [
+          "<strong>Glasovni podsjetnici</strong> i <strong>Adresa e-pošte za podsjetnike</strong>: ovaj vodič.",
+          "<strong>Tvoja adresa e-pošte</strong> i njezina pristupna šifra: dnevni pregled (samo za čitanje) i zamjenska adresa za podsjetnike.",
+          "<strong>AI ključ</strong>: tvoj vlastiti, OpenAI, Google Gemini ili Groq (posljednja dva su besplatna).",
+          "<strong>Glasnoća odgovora</strong>: ovdje ili tipkama GORE / DOLJE dok asistent govori."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Glasnoća, AI ključevi i lokalni poslužitelj",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Glasnoća odgovora",
+    "s8_volume_bullets": [
+      "Glasnoća je zadano na maksimumu: zvučnik Garmin sata malen je.",
+      "Dok asistent govori: <strong>GORE</strong> / <strong>DOLJE</strong> na satu, ciklički Tiho, Normalno, Glasno.",
+      "Ili u postavkama: <strong>Glasnoća odgovora</strong>."
+    ],
+    "s8_h3_keys": "AI ključevi",
+    "s8_keys_bullets": [
+      "Treba ti barem jedan ključ koji razumije govor: Google Gemini, Groq ili OpenAI.",
+      "Da bi čuo odgovor naglas, treba ti OpenAI ili Google Gemini ključ.",
+      "Ključ se unosi u postavkama aplikacije. Ostaje tvoj: ovaj vodič nikada ne traži ključ."
+    ],
+    "s8_h3_url": "URL kompatibilan s OpenAI-jem (lokalni poslužitelj)",
+    "s8_url_bullets": [
+      "Napredna postavka <strong>URL kompatibilan s OpenAI-jem</strong>: na primjer <code>http://192.168.1.10:11434/v1</code> za Ollamu ili adresa tvog LiteLLM-a / LocalAI-ja.",
+      "Ispuni i polje OpenAI ključa: prihvatljiva je bilo koja vrijednost koju tvoj poslužitelj prihvaća.",
+      "Relay ne može doprijeti do privatne adrese u tvojoj mreži. Da ostane lokalno, pokreni relay i u svojoj mreži ili izloži svoj poslužitelj iza HTTPS tunela."
+    ],
+    "back_home": "← Natrag na početnu",
+    "privacy": "Privatnost",
+    "footer": "Voxwrist nije povezan s tvrtkama Garmin, OpenAI, Anthropic ni Meta. Garmin, fēnix, Forerunner, Venu i Connect IQ zaštitni su znakovi tvrtke Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Privatnost",
+    "h1": "Privatnost",
+    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · relay 2.5 · 10. studenoga 2026.",
+    "h2_principles": "Načela",
+    "principles_p": "Svoje AI ključeve donosiš ti. Voxwrist relay samo prosljeđuje: nikada ne zapisuje zvuk, tekstove, ključeve ni vjerodajnice na disk i ne vodi zapisnike pristupa (samo kratkotrajne anonimne tehničke retke: trajanja, veličine, korišteni model; bez IP adrese, identifikatora ili sadržaja). Bez računa, oglasa, tragača, analitike i preprodaje.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Zvuk</strong>: snima se samo kad pritisneš START, šalje se preko tvog telefona (Garmin Connect) na relay putem HTTPS-a, prosljeđuje se na transkripciju usluzi čiji si ključ naveo (OpenAI, inače Groq, inače Google Gemini), a zatim se briše iz memorije. Relay sam nikada ne transkribira niti pohranjuje zvuk.",
+      "<strong>Tekst</strong>: šalje se natrag na sat i na odabrano odredište: tvoju <strong>adresu e-pošte</strong> (preko našeg pružatelja e-pošte Brevo), <strong>Notion</strong> ili <strong>Todoist</strong> s tvojim tokenom ili poveznicu koju si postavio. U memoriji ostaje najviše 10 minuta, koliko satu treba da ga preuzme.",
+      "<strong>E-pošta</strong>: šalje se samo na adresu postavljenu u postavkama tvog sata, uz dnevno ograničenje. Svaka poruka sadrži poveznicu za odjavu; ako je upotrijebiš, relay čuva samo SHA-256 sažetak adrese kako joj više nikada ne bi pisao."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Pitanje</strong>: zvuk transkribira OpenAI s tvojim ključem, inače Groq, inače Google Gemini (samo s Gemini ključem zvuk ide Geminiju, koji transkribira i odgovara jednim pozivom); tekst se šalje AI-ju koji odgovara, s tvojim ključem: Anthropic Claude ako si ga odabrao, inače OpenAI, Google Gemini ili Groq; odgovor naglas čita OpenAI (ili Google Gemini) ako imaš jedan od tih ključeva, inače se prikazuje samo kao tekst.",
+      "<strong>Razgovor</strong>: posljednjih 6 izmjena ostaje u memoriji najviše 10 minuta radi dodatnih pitanja, a zatim se briše. Izgovoreni odgovor čuva se u memoriji najviše 10 minuta.",
+      "<strong>Dnevni pregled</strong>: vrijeme dolazi sa sata (Garmin) ili, ako uneseš grad, s Open-Meteo. Ako navedeš privatnu iCal poveznicu, relay pri svakom osvježavanju čita tvoj kalendar za taj dan, bez pohranjivanja. Ako postaviš IMAP sandučić, relay ga otvara samo za čitanje i čita samo broj nepročitanih poruka te pošiljatelja i naslov posljednje 3; nikada ne čita sadržaj poruka i ništa ne pohranjuje. Koristi lozinku aplikacije koju je moguće opozvati.",
+      "<strong>Podsjetnici</strong>: tekst i vrijeme podsjetnika ostaju na satu uz postavku „samo sat“. Uz bilo koje e-poštno odredište („sat + e-poruka s kalendarom“ ili „samo e-poruka s kalendarom“) tekst i vrijeme podsjetnika prolaze kroz relay, koji izrađuje kalendarsku datoteku, a zatim kroz našeg pružatelja e-pošte (Brevo), koji je šalje na adresu e-pošte za podsjetnike (ili na adresu za bilješke ako je ona prazna). Relay čuva podsjetnik samo u načinu samo e-pošte, i to samo da bi se mogao otkazati glasom: prestaje ga nuditi kad zazvoni, a popis istječe najkasnije nakon 40 dana. Ništa se ne dodaje u tvoj kalendar osim ako otvoriš datoteku i potvrdiš."
+    ],
+    "h2_common": "Zajedničko objema aplikacijama",
+    "common_bullets": [
+      "<strong>Ključevi i vjerodajnice</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): unose se u Garmin Connect, Garmin ih pohranjuje u postavkama aplikacije na tvom satu, šalju se relayu sa svakim zahtjevom i koriste se samo za pozivanje odgovarajuće usluge u tvoje ime.",
+      "<strong>Identifikator sata</strong>: koristi se samo za ograničavanje broja zahtjeva (po satu/danu) i za rezerviranje tvojih odgovora za tebe; u memoriji se čuva samo sažetak.",
+      "<strong>Smještaj</strong>: Voxwrist Notes i Voxwrist Ask do verzije 2.0.2 koriste relay koji izdavač smješta na osobnom poslužitelju u Francuskoj, izloženom putem Tailscale Funnela. Od Voxwrist Aska 2.0.3 relay radi na Vercel Inc. (SAD), koji smješta i ovo web-mjesto, u njegovoj pariškoj (Francuska) regiji: zvuk ostaje u privremenoj predmemoriji dok se ne transkribira, a zatim se briše (najviše 10 minuta); izgovoreni odgovor ondje ostaje najviše 10 minuta; ključ potreban za taj glas čuva se šifriran najviše 3 minute i briše se čim je glas spreman. Vercelovi tehnički zapisnici čuvaju metapodatke (zatraženu putanju, statusni kod, vrijeme, IP adresu), nikada zvuk, tekst ni ključeve.",
+      "<strong>Statistika</strong> (Voxwrist Ask 2.0.3 i novije): da bi se znalo koliko satova koristi aplikaciju, relay najviše jednom dnevno bilježi da je sat otvorio aplikaciju, da je ključ postavljen i da je na pitanje odgovoreno, kao šifrirani otisak koji se obnavlja svakog mjeseca. Sat ili osoba ne mogu se identificirati; ne čuvaju se sadržaj, ključ, IP adresa ni točno vrijeme.",
+      "<strong>Treće strane</strong>, prema vlastitim uvjetima i samo kad ih koristiš: Vercel (Ask 2.0.3 i novije), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (slanje e-pošte), Notion, Todoist, ntfy.sh (ako odabereš ntfy), Open-Meteo, usluga iza tvoje vlastite poveznice, tvoj pružatelj kalendara ili e-pošte.",
+      "<strong>Besplatne razine</strong>: s besplatnim ključem tvoji podaci prolaze kroz račun koji si otvorio kod tog pružatelja i podliježu njegovim uvjetima. Google navodi da se sadržaj poslan neplaćenom Gemini API-ju može koristiti za poboljšanje njegovih proizvoda i da ga mogu čitati ljudski recenzenti, osim za korisnike u EGP-u, Švicarskoj i Ujedinjenoj Kraljevini, gdje se primjenjuju uvjeti o podacima za plaćenu uslugu (<a href=\"https://ai.google.dev/gemini-api/terms\">uvjeti Gemini API-ja</a>). Groq: <a href=\"https://groq.com/privacy-policy\">pravila privatnosti</a>. Izbjegavaj diktiranje osjetljivih podataka s besplatnim ključem."
+    ],
+    "h2_choices": "Tvoji izbori",
+    "choices_p": "Izbriši ključeve u postavkama ili deinstaliraj aplikaciju kako bi sve stalo; bilješke i podsjetnici na čekanju brišu se kad deinstaliraš. Kontakt: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Izdiktiraj bilješku sa zapešća u dva pritiska: START, govori, START. Stiže u tvoj sandučić.",
+    "notes_long": "Izdiktiraj bilješku sa zapešća u dva pritiska: START, govori, START. Stiže u tvoj sandučić.\n\nVoxwrist Notes snima tvoj glas mikrofonom sata, daje ga transkribirati s TVOJIM vlastitim API ključem (OpenAI ili besplatni Groq ili Google Gemini ključ), prikazuje tekst na satu i šalje ga kamo želiš:\n• E-pošta (zadano): samo upiši svoju adresu;\n• Notion: nova stranica (ili redak baze podataka);\n• Todoist: novi zadatak;\n• Drugo (poveznica): za napredne korisnike (Zapier, Make, n8n …).\n\nIzrađeno za zapešće: jedna velika tipka, jasna stanja (spremno, snimanje, slanje, poslano, pogreška s uzrokom i rješenjem), engleski i francuski, bez tipkovnice, bez dugog pritiska.\nBez veze? Bilješka ostaje na satu (do 5) i šalje se automatski čim telefon opet bude dostupan.\n\nPostavke (aplikacija Garmin Connect › Connect IQ apps › Voxwrist Notes › Postavke): jedan ključ za transkripciju: Groq (besplatno, console.groq.com), Google Gemini (besplatno, aistudio.google.com) ili OpenAI (oko $0.006 po minuti zvuka), odredište, tvoja adresa e-pošte ili Notion token + poveznica stranice ili Todoist token, jezik, najdulje trajanje.\n\nSvaka e-poruka ima poveznicu za odjavu. Voxwrist relay nikada ne pohranjuje zvuk, tekst ni ključeve. Bez računa, bez oglasa, bez tragača.\nZahtijeva Garmin sat s mikrofonom (Connect IQ 6.0.3+) uparen s aplikacijom Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "AI glasovni asistent na tvom zapešću: pitaj što god želiš, čuj odgovor i provjeri e-poštu, kalendar i vrijeme.",
+    "ask_long": "AI glasovni asistent na tvom zapešću: pitaj što god želiš, čuj odgovor i provjeri e-poštu, kalendar i vrijeme.\n\nPritisni START, govori, pritisni START: odgovor se prikazuje na zaslonu i čita naglas (s OpenAI ili Gemini ključem).\n\nŠTO RADI VOXWRIST ASK\n• AI glasovni asistent: postavi bilo koje pitanje glasom, odgovor dobiješ na zaslonu i naglas.\n• Dnevni pregled pri pokretanju: vrijeme za tvoj grad, preostali današnji događaji u kalendaru, broj nepročitanih e-poruka s posljednjim pošiljateljima i naslovima.\n• Glasovni podsjetnici: \"podsjeti me u 18 sati da nazovem Paula\". Tri odredišta: samo sat, sat + e-poruka s kalendarom (.ics) ili samo e-poruka s kalendarom. Adresa e-pošte za podsjetnike postavlja se u Garmin Connectu (zadano adresa za bilješke) i jednom se potvrđuje poveznicom poslanom e-poštom. Premjesti ili otkaži glasom, i u načinu e-pošte; ako se e-poruka ne može poslati, podsjetnik ostaje na satu. Podsjetnik koji dospijeva vrlo brzo može zvoniti do 5 minuta kasnije: to je Garminovo ograničenje za aplikacije u pozadini.\n• Dodatna pitanja: nastavi (\"a sutra?\") bez ponavljanja.\n• Animirana kugla koja sluša, razmišlja i govori; daj joj ime i boju (Aurore, Lagon, Braise).\n• Najviše 2 pritiska, bez tipkovnice, bez dugog pritiska.\n\nRADI S TVOJOM E-POŠTOM, KALENDAROM I VREMENOM\nNeobavezne postavke (aplikacija Garmin Connect › Connect IQ apps › Voxwrist Ask › Postavke):\n• Vrijeme: upiši svoj grad (na primjer Zagreb).\n• Kalendar: zalijepi privatnu iCal poveznicu svog Google, iCloud ili Outlook kalendara.\n• E-pošta: tvoja adresa i lozinka aplikacije (IMAP pristup samo za čitanje). Radi s Gmailom, iCloudom, Yahoom, Orangeom i Freeom. Outlook/Hotmail pošta nije podržana.\n\nTVOJ AI KLJUČ, BESPLATAN ILI PLAĆEN\n• Google Gemini: besplatno (aistudio.google.com), odgovori i glas kad je dostupan.\n• Groq: besplatno (console.groq.com), odgovori na zaslonu.\n• OpenAI: najbolji glas, nekoliko centi dnevno.\n• Anthropic Claude: za odgovore, uz Gemini, Groq ili OpenAI ključ koji razumije tvoj glas.\nBez OpenAI ili Gemini ključa odgovori se prikazuju, ali se ne izgovaraju.\n\nPRIVATNOST\n• Voxwrist relay nikada ne pohranjuje zvuk, tekstove ni ključeve.\n• Sandučić je samo za čitanje. Podsjetnici: ako odabereš bilo koje e-poštno odredište, kroz relay i našu uslugu slanja prolazi samo tekst i vrijeme podsjetnika; ništa se ne dodaje u tvoj kalendar osim ako otvoriš datoteku i potvrdiš.\n• Bez računa, bez oglasa.\n\nZahtijeva Garmin sat s mikrofonom uparen s aplikacijom Garmin Connect."
+  }
+}

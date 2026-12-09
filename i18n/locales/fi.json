@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — äänesi, tekoälyavustajasi, ranteessasi (Garmin)",
+    "meta_description": "Voxwrist Notes: sanele muistiinpano ja saat sen sähköpostiin, Notioniin tai Todoistiin. Voxwrist Ask: tekoälyavustajasi ranteessa, joka vastaa ääneen ja tarjoaa päivän yhteenvedon ja muistutukset. Ilmainen, omalla tekoälyavaimellasi.",
+    "lang_switch": "Français",
+    "hero_tagline": "Kaksi ilmaista sovellusta mikrofonilla varustetuille Garmin-kelloille. Kaksi painallusta, ei näppäimistöä. Omalla tekoälyavaimellasi.",
+    "ask_title": "Voxwrist Ask — tekoälyavustajasi ranteessa",
+    "ask_img1_alt": "Tekoälyavustaja",
+    "ask_img2_alt": "Päivän yhteenveto",
+    "ask_img3_alt": "Vastaus",
+    "ask_bullets": [
+      "START, kysy kysymyksesi, START: tekoälyavustaja vastaa <strong>ääneen ja näytöllä</strong>. Jatka vain: ”entä huomenna?”.",
+      "<strong>Päivän yhteenveto</strong>: sää, tulevat tapahtumat (kalenterisi yksityinen iCal-linkki), lukemattomat sähköpostit (osoitteesi + valinnainen postin käyttökoodi, vain luku).",
+      "<strong>Äänimuistutukset</strong>: ”muistuta minua soittamaan Paulille klo&nbsp;18” — vain kellossa, kellossa + kalenterisähköposti tai vain sähköpostilla.",
+      "Animoitu pallo, joka kuuntelee, ajattelee ja puhuu; valitse sen nimi ja väri. Tekoälyavain on sinun valintasi: OpenAI-avaimella (tai Google Geminillä) vastaus luetaan ääneen; toisella avaimella (ilmainen Groq, Anthropic Claude) se näytetään ruudulla."
+    ],
+    "ask_guide_prefix": "<strong>Muistutusopas</strong>",
+    "ask_guide_suffix": "— muistutuksen luominen, muuttaminen ja peruuttaminen äänellä sekä syy siihen, miksi muistutus voi tulla muutaman minuutin myöhässä.",
+    "notes_title": "Voxwrist Notes — sanele, ja muistiinpano päätyy postilaatikkoosi",
+    "notes_img1_alt": "Valmis",
+    "notes_img2_alt": "Tallennus",
+    "notes_img3_alt": "Lähetetty",
+    "notes_bullets": [
+      "START, puhu (enintään 2 minuuttia), START. Teksti näytetään ja lähetetään <strong>sähköpostiisi</strong> (oletus), <strong>Notioniin</strong> tai <strong>Todoistiin</strong>.",
+      "Ilman yhteyttä muistiinpano odottaa kellossa (enintään 5) ja lähetetään, kun puhelin on taas tavoitettavissa."
+    ],
+    "install_title": "Asennus",
+    "install_steps": [
+      "Asenna sovellus Connect IQ Storesta.",
+      "Luo tekoälyavain: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (puhutut vastaukset; maksat OpenAI:lle suoraan: muutaman sentin) tai ilmainen avain <a href=\"https://console.groq.com/keys\">Groqilta</a> tai <a href=\"https://aistudio.google.com/apikey\">Google Geminiltä</a>.",
+      "Garmin Connect -sovellus › kellosi › Connect IQ Apps › sovellus › Asetukset: liitä avain; Notesia varten sähköpostiosoitteesi (tai Notion / Todoist). Kellossa ei tarvitse kirjoittaa mitään, eikä palvelinta tarvitse asentaa."
+    ],
+    "compat": "Yhteensopivuus: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Tietosuojakäytäntö",
+    "privacy_suffix": "— ääntä, tekstejä tai avaimiasi ei tallenneta.",
+    "contact": "Yhteystiedot",
+    "footer": "Voxwristilla ei ole yhteyttä Garminiin, OpenAI:hin, Anthropiciin tai Metaan. Garmin, fēnix, Forerunner, Venu ja Connect IQ ovat Garmin Ltd:n tavaramerkkejä."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Muistutusopas",
+    "meta_description": "Voxwrist Askin muistutusopas: muistutuksen luominen, muuttaminen ja peruuttaminen äänellä Garmin-kellossa, kolme kohdetta (kello, sähköposti, molemmat), 5 minuutin raja ja mitä tapahtuu, kun sähköposti ei saavu perille.",
+    "h1": "Muistutusopas",
+    "subtitle": "Voxwrist Ask · muistutuksen luominen, muuttaminen ja peruuttaminen äänellä Garmin-kellossa.",
+    "sections": [
+      {
+        "h2": "1. Muistutuksen luominen äänellä",
+        "paragraphs": [
+          "Avaa Voxwrist Ask kellossasi. Paina <strong>START</strong>, sano muistutuksesi ja paina <strong>START</strong> uudelleen. Kaksi painallusta, ei muuta — ei näppäimistöä.",
+          "Esimerkki: ”<em>Muistuta minua soittamaan Paulille klo&nbsp;18</em>”.",
+          "Kello näyttää vahvistuksen heti. Muistutus soi sitten pyytämänäsi ajankohtana. Kello säilyttää enintään 8 odottavaa muistutusta; sen jälkeen vanhimmat poistetaan."
+        ]
+      },
+      {
+        "h2": "2. Muistutusten kolme kohdetta",
+        "paragraphs": [
+          "Asetuksissa <strong>Äänimuistutuksilla</strong> on kolme vaihtoehtoa:",
+          "Kalenteritiedosto on sähköpostiin liitetty pieni tiedosto: avaat sen, kalenterisi aukeaa, vahvistat, ja tapahtuma lisätään. Päätös on siis sinun, juuri sillä hetkellä. Automaattista synkronointia tai pysyvää yhteyttä tiettyyn kalenteriin ei ole: tiedosto toimii jo käyttämäsi kalenterin kanssa."
+        ],
+        "bullets": [
+          "<strong>Vain kello</strong> (oletus): muistutus pysyy kellossa ja soi ranteessasi.",
+          "<strong>Kello + kalenterisähköposti (.ics)</strong>: se soi kellossa <em>ja</em> sinulle saapuu sähköposti, jonka kalenteritiedoston voit avata.",
+          "<strong>Vain kalenterisähköposti (.ics)</strong>: kellossa ei soi mikään, kaikki kulkee sähköpostin kautta. Jos viestiä ei voi lähettää (ei osoitetta tai lähetys evättiin), muistutus pysyy kellossa: se ei koskaan katoa hiljaa."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. Muistutusten sähköpostiosoite",
+        "paragraphs": [
+          "<strong>Muistutusten sähköpostiosoite</strong> -asetus on postilaatikko, joka vastaanottaa kalenteritiedoston. Jätä se tyhjäksi, jolloin käytetään <strong>muistiinpanojen sähköpostiosoitetta</strong>, samaa kuin päivän yhteenvedossa: se on tarkoitettu varavaihtoehto.",
+          "Muistutuksen vastaanottamiseen ei tarvita postin käyttökoodia: osoite riittää. Koodia käytetään vain lukemattomien sähköpostien lukemiseen päivän yhteenvedossa.",
+          "Kun osoitteen on ensimmäistä kertaa määrä vastaanottaa muistutus, se saa ensin vahvistussähköpostin: avaa siinä oleva linkki, joka on voimassa 30&nbsp;minuuttia. Kunnes teet sen, osoitteeseen ei lähetetä muistutuksia ja muistutus pysyy kellossa; kello kehottaa sitten avaamaan saamasi linkin. Osoitteen vaihtaminen edellyttää vahvistuksen uudelleen.",
+          "Kun muistutus on luotu, kello kertoo, mitä tapahtui: sähköposti lähti tai miksi se ei lähtenyt. Sinun ei tarvitse koskaan arvailla."
+        ]
+      },
+      {
+        "h2": "4. Miksi muistutus voi tulla muutaman minuutin myöhässä",
+        "paragraphs": [
+          "Tämä on Garminin sääntö, ei avustajan valinta. Akun säästämiseksi Garmin-kello ei anna sovelluksen herätä taustalla milloin tahansa: se sallii sen vain noin kerran 5&nbsp;minuutissa.",
+          "Käytännössä:",
+          "Jos muistutukseen on alle 5&nbsp;minuuttia, sovellus kertoo siitä: ”<em>Alle 5&nbsp;min: voi soida jopa 5&nbsp;min myöhässä</em>”. Jos asia on tärkeä, jätä pieni varaväli."
+        ],
+        "bullets": [
+          "Sovellus on yhä auki näytöllä: muistutus saapuu muutamassa sekunnissa.",
+          "Sovellus on suljettu: kello herää omalla aikataulullaan, ja muistutus voi soida jopa 5&nbsp;minuuttia myöhässä."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Muistutuksen muuttaminen tai peruuttaminen",
+        "paragraphs": [
+          "Sinun ei tarvitse peruuttaa ja aloittaa alusta. Sano vain, mitä haluat nyt: ”<em>Muistuta minua mieluummin klo&nbsp;19 soittamaan Paulille</em>”. Muistutus siirretään uuteen aikaan eikä sitä koskaan kahdenneta; sähköpostitilassa kalenteritapahtuma päivitetään sen sijaan, että se luotaisiin uudelleen.",
+          "Yhden muistutuksen poistaminen: ”<em>Peruuta muistutus soittaa Paulille</em>”. Kaikkien poistaminen kerralla: ”<em>Peruuta kaikki muistutukseni</em>”. Peruuttaminen vaatii ajantasaisen kellon: jos kello ei ole vielä saanut sovelluksen uusinta versiota, päivitä se ensin.",
+          "<strong>Vain sähköposti</strong> -tilassa kello ei säilytä mitään: Voxwrist-palvelu muistaa muistutuksen, jotta se voidaan peruuttaa äänellä. Se lopettaa muistutuksen tarjoamisen, kun se on soinut, ja lista poistuu viimeistään 40 päivän kuluttua. Kalenterisi saa tämän jälkeen tapahtuman peruutuksen; jos kalenterisi ei käsittele kutsujen peruutuksia, poista tapahtuma käsin."
+        ]
+      },
+      {
+        "h2": "6. Jos sähköposti ei saavu perille",
+        "paragraphs": [
+          "Sähköpostimuistutus voi epäonnistua: osoite puuttuu, osoite hylätään, päivittäinen lähetysraja täyttyy, sähköpostipalvelu on hetkellisesti poissa käytöstä tai kalenteritiedostoa ei voida muodostaa.",
+          "Joka tapauksessa muistutus pysyy kellossa, ja kello näyttää ”<em>Muistutus säilytetty</em>” sekä syyn selkein sanoin. Korjaa osoite asetuksissa: jo tallennettu muistutus soi silti ranteessasi."
+        ]
+      },
+      {
+        "h2": "7. Mistä asetukset löytyvät",
+        "paragraphs": [
+          "Puhelimen Garmin Connect -sovelluksessa: <strong>kellosi</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Asetukset</strong>.",
+          "Kellossa ei tarvitse kirjoittaa mitään."
+        ],
+        "bullets": [
+          "<strong>Äänimuistutukset</strong> ja <strong>Muistutusten sähköpostiosoite</strong>: tämä opas.",
+          "<strong>Sähköpostiosoitteesi</strong> ja sen käyttökoodi: päivän yhteenveto (vain luku) ja muistutusten varavaihtoehto.",
+          "<strong>Tekoälyavain</strong>: oma avaimesi, OpenAI, Google Gemini tai Groq (kaksi jälkimmäistä ovat ilmaisia).",
+          "<strong>Vastauksen äänenvoimakkuus</strong>: täällä tai YLÖS / ALAS -painikkeilla avustajan puhuessa."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Äänenvoimakkuus, tekoälyavaimet ja paikallinen palvelin",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Vastauksen äänenvoimakkuus",
+    "s8_volume_bullets": [
+      "Äänenvoimakkuus on oletuksena maksimissa: Garmin-kellon kaiutin on pieni.",
+      "Avustajan puhuessa: <strong>YLÖS</strong> / <strong>ALAS</strong> kellossa, kierrossa Hiljainen, Normaali, Kova.",
+      "Tai asetuksissa: <strong>Vastauksen äänenvoimakkuus</strong>."
+    ],
+    "s8_h3_keys": "Tekoälyavaimet",
+    "s8_keys_bullets": [
+      "Tarvitset vähintään yhden avaimen, joka ymmärtää puhetta: Google Gemini, Groq tai OpenAI.",
+      "Jotta kuulet vastauksen ääneen luettuna, tarvitset OpenAI- tai Google Gemini -avaimen.",
+      "Avain syötetään sovelluksen asetuksiin. Se pysyy sinun: tämä opas ei koskaan pyydä sellaista."
+    ],
+    "s8_h3_url": "OpenAI-yhteensopiva URL (paikallinen palvelin)",
+    "s8_url_bullets": [
+      "Lisäasetus <strong>OpenAI-yhteensopiva URL</strong>: esimerkiksi <code>http://192.168.1.10:11434/v1</code> Ollamalle tai LiteLLM:n / LocalAI:n osoite.",
+      "Täytä myös OpenAI-avaimen kenttä: mikä tahansa arvo, jonka palvelimesi hyväksyy, kelpaa.",
+      "Välityspalvelin (relay) ei tavoita verkkosi yksityistä osoitetta. Pysyäksesi paikallisena aja relay myös omassa verkossasi tai tuo palvelimesi esiin HTTPS-tunnelin takaa."
+    ],
+    "back_home": "← Takaisin etusivulle",
+    "privacy": "Tietosuoja",
+    "footer": "Voxwristilla ei ole yhteyttä Garminiin, OpenAI:hin, Anthropiciin tai Metaan. Garmin, fēnix, Forerunner, Venu ja Connect IQ ovat Garmin Ltd:n tavaramerkkejä.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Tietosuoja",
+    "h1": "Tietosuoja",
+    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 10. marraskuuta 2026",
+    "h2_principles": "Periaatteet",
+    "principles_p": "Tuot omat tekoälyavaimesi. Voxwrist-relay vain välittää: se ei koskaan kirjoita ääntä, tekstejä, avaimia tai tunnuksia levylle eikä pidä käyttölokeja (vain lyhytikäisiä anonyymejä teknisiä rivejä: kestot, koot, käytetty malli; ei IP-osoitetta, tunnistetta eikä sisältöä). Ei tilejä, mainoksia, seuraimia, analytiikkaa eikä jälleenmyyntiä.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Ääni</strong>: tallennetaan vain, kun painat START, lähetetään puhelimesi (Garmin Connect) kautta relaylle HTTPS-yhteydellä, välitetään litterointiin sille palvelulle, jonka avaimen olet antanut (OpenAI, muuten Groq, muuten Google Gemini), ja poistetaan sitten muistista. Relay ei koskaan itse litteroi tai tallenna ääntä.",
+      "<strong>Teksti</strong>: lähetetään takaisin kelloon ja valitsemaasi kohteeseen: <strong>sähköpostiosoitteeseesi</strong> (sähköpostipalveluntarjoajamme Brevon kautta), <strong>Notioniin</strong> tai <strong>Todoistiin</strong> tunnuksellasi tai määrittämääsi linkkiin. Se pysyy muistissa enintään 10 minuuttia, eli sen ajan, jonka kello tarvitsee sen noutamiseen.",
+      "<strong>Sähköposti</strong>: lähetetään vain kellosi asetuksissa määritettyyn osoitteeseen, päivittäisellä enimmäismäärällä. Jokaisessa viestissä on peruutuslinkki; jos käytät sitä, relay säilyttää vain osoitteen SHA-256-tiivisteen, jotta se ei koskaan kirjoita siihen uudelleen."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Kysymys</strong>: äänen litteroi avaimellasi OpenAI, muuten Groq, muuten Google Gemini (jos sinulla on vain Gemini-avain, ääni menee Geminille, joka litteroi ja vastaa yhdellä kutsulla); teksti lähetetään vastaavalle tekoälylle avaimellasi: Anthropic Claude, jos olet valinnut sen, muuten OpenAI, Google Gemini tai Groq; vastauksen lukee ääneen OpenAI (tai Google Gemini), jos sinulla on jompikumpi näistä avaimista, muuten se näytetään vain tekstinä.",
+      "<strong>Keskustelu</strong>: viimeiset 6 vuoroa pysyvät muistissa enintään 10 minuuttia jatkokysymyksiä varten ja poistetaan sen jälkeen. Puhuttu vastaus säilyy muistissa enintään 10 minuuttia.",
+      "<strong>Päivän yhteenveto</strong>: sää tulee kellosta (Garmin) tai, jos syötät kaupungin, Open-Meteosta. Jos annat yksityisen iCal-linkin, relay lukee päivän kalenterisi jokaisella päivityksellä tallentamatta sitä. Jos määrität IMAP-postilaatikon, relay avaa sen vain luku -tilassa ja lukee vain lukemattomien viestien määrän sekä 3 viimeisimmän lähettäjän ja aiheen; se ei koskaan lue viestien sisältöä eikä tallenna mitään. Käytä peruutettavissa olevaa sovelluskohtaista salasanaa.",
+      "<strong>Muistutukset</strong>: muistutuksen teksti ja aika pysyvät kellossa ”vain kello” -asetuksella. Kummallakin sähköpostikohteella (”kello + kalenterisähköposti” tai ”vain kalenterisähköposti”) muistutuksen teksti ja aika kulkevat relayn kautta, joka muodostaa kalenteritiedoston, ja sen jälkeen sähköpostipalveluntarjoajamme (Brevo) kautta, joka lähettää sen muistutusten sähköpostiosoitteeseen (tai muistiinpanojen osoitteeseen, jos se on tyhjä). Relay säilyttää muistutuksen vain sähköpostitilassa ja vain siksi, että se voidaan peruuttaa äänellä: se lopettaa muistutuksen tarjoamisen, kun se on soinut, ja lista vanhenee viimeistään 40 päivän kuluttua. Kalenteriisi ei lisätä mitään, ellet avaa tiedostoa ja vahvista."
+    ],
+    "h2_common": "Yhteistä molemmille sovelluksille",
+    "common_bullets": [
+      "<strong>Avaimet ja tunnukset</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): syötetään Garmin Connectissa, Garmin tallentaa ne kellosi sovellusasetuksiin, ne lähetetään relaylle jokaisen pyynnön mukana ja niitä käytetään vain kyseisen palvelun kutsumiseen puolestasi.",
+      "<strong>Kellon tunniste</strong>: käytetään vain pyyntöjen rajoittamiseen (tunnissa/päivässä) ja vastaustesi varaamiseen sinulle; muistissa säilytetään vain tiiviste.",
+      "<strong>Isännöinti</strong>: Voxwrist Notes ja Voxwrist Ask versioon 2.0.2 asti käyttävät julkaisijan isännöimää relayta henkilökohtaisella palvelimella Ranskassa, joka on julkaistu Tailscale Funnelin kautta. Voxwrist Ask 2.0.3:sta lähtien relay toimii Vercel Inc.:n (USA) palvelussa, joka isännöi myös tätä sivustoa, sen Pariisin (Ranska) alueella: ääni pysyy väliaikaisessa välimuistissa, kunnes se on litteroitu, ja poistetaan sitten (enintään 10 minuuttia); puhuttu vastaus pysyy siellä enintään 10 minuuttia; kyseisen äänen tarvitsema avain säilytetään salattuna enintään 3 minuuttia ja poistetaan heti, kun ääni on valmis. Vercelin tekniset lokit säilyttävät metatiedot (pyydetty polku, tilakoodi, aika, IP-osoite), eivät koskaan ääntä, tekstiä tai avaimia.",
+      "<strong>Tilastot</strong> (Voxwrist Ask 2.0.3 ja uudemmat): jotta tiedetään, kuinka moni kello käyttää sovellusta, relay kirjaa enintään kerran päivässä, että kello avasi sovelluksen, että avain on asetettu ja että kysymykseen vastattiin, salattuna sormenjälkenä, joka uusitaan joka kuukausi. Kelloa tai henkilöä ei voida tunnistaa; sisältöä, avainta, IP-osoitetta tai tarkkaa aikaa ei säilytetä.",
+      "<strong>Kolmannet osapuolet</strong> omilla ehdoillaan ja vain, kun käytät niitä: Vercel (Ask 2.0.3 ja uudemmat), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (sähköpostien lähetys), Notion, Todoist, ntfy.sh (jos valitset ntfyn), Open-Meteo, oman linkkisi takana oleva palvelu sekä kalenteri- tai sähköpostipalveluntarjoajasi.",
+      "<strong>Ilmaiset tasot</strong>: ilmaisella avaimella tietosi kulkevat sen palveluntarjoajan luomasi tilin kautta ja noudattavat sen ehtoja. Google ilmoittaa, että maksuttomaan Gemini API:in lähetettyä sisältöä voidaan käyttää sen tuotteiden parantamiseen ja sen voivat lukea ihmistarkastajat, lukuun ottamatta ETA:n, Sveitsin ja Yhdistyneen kuningaskunnan käyttäjiä, joihin sovelletaan maksullisen palvelun tietoehtoja (<a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API:n ehdot</a>). Groq: <a href=\"https://groq.com/privacy-policy\">tietosuojakäytäntö</a>. Vältä arkaluonteisten tietojen sanelemista ilmaisella avaimella."
+    ],
+    "h2_choices": "Valintasi",
+    "choices_p": "Poista avaimet asetuksista tai poista sovellus, niin kaikki loppuu; odottavat muistiinpanot ja muistutukset poistuvat, kun poistat sovelluksen. Yhteystiedot: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Sanele muistiinpano ranteestasi kahdella painalluksella: START, puhu, START. Se päätyy postilaatikkoosi.",
+    "notes_long": "Sanele muistiinpano ranteestasi kahdella painalluksella: START, puhu, START. Se päätyy postilaatikkoosi.\n\nVoxwrist Notes tallentaa äänesi kellon mikrofonilla, litteroi sen SINUN omalla API-avaimellasi (OpenAI tai ilmainen Groq- tai Google Gemini -avain), näyttää tekstin kellossa ja lähettää sen minne haluat:\n• Sähköposti (oletus): syötä vain osoitteesi;\n• Notion: uusi sivu (tai tietokannan rivi);\n• Todoist: uusi tehtävä;\n• Muu (linkki): kokeneille käyttäjille (Zapier, Make, n8n …).\n\nTehty ranteeseen: yksi iso painike, selkeät tilat (valmis, tallennus, lähetys, lähetetty, virhe syineen ja korjausohjeineen), englanti ja ranska, ei näppäimistöä, ei pitkää painallusta.\nEi verkkoyhteyttä? Muistiinpano säilyy kellossa (enintään 5) ja lähetetään automaattisesti, kun puhelin on taas tavoitettavissa.\n\nAsetukset (Garmin Connect -sovellus › Connect IQ apps › Voxwrist Notes › Asetukset): yksi litterointiavain: Groq (ilmainen, console.groq.com), Google Gemini (ilmainen, aistudio.google.com) tai OpenAI (noin $0.006 äänminuutilta), kohde, sähköpostiosoitteesi tai Notion-tunnus + sivun linkki tai Todoist-tunnus, kieli, enimmäiskesto.\n\nJokaisessa sähköpostissa on peruutuslinkki. Voxwrist-relay ei koskaan tallenna ääntä, tekstiä tai avaimia. Ei tiliä, ei mainoksia, ei seuraimia.\nVaatii mikrofonilla varustetun Garmin-kellon (Connect IQ 6.0.3+), joka on yhdistetty Garmin Connect -sovellukseen.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "Tekoälyääniavustaja ranteessasi: kysy mitä tahansa, kuule vastaus ja tarkista sähköpostisi, kalenterisi ja sää.",
+    "ask_long": "Tekoälyääniavustaja ranteessasi: kysy mitä tahansa, kuule vastaus ja tarkista sähköpostisi, kalenterisi ja sää.\n\nPaina START, puhu, paina START: vastaus ilmestyy näytölle ja luetaan ääneen (OpenAI- tai Gemini-avaimella).\n\nMITÄ VOXWRIST ASK TEKEE\n• Tekoälyääniavustaja: kysy mikä tahansa kysymys äänellä ja saat vastauksen näytölle ja ääneen.\n• Päivän yhteenveto käynnistettäessä: kaupunkisi sää, päivän jäljellä olevat kalenteritapahtumat, lukemattomien sähköpostien määrä sekä viimeisimmät lähettäjät ja aiheet.\n• Äänimuistutukset: \"muistuta minua soittamaan Paulille klo 18\". Kolme kohdetta: vain kello, kello + kalenterisähköposti (.ics) tai vain kalenterisähköposti. Muistutusten sähköpostiosoite asetetaan Garmin Connectissa (oletuksena muistiinpanojen osoite) ja vahvistetaan kerran sähköpostilla lähetetyn linkin kautta. Siirrä tai peruuta äänellä, myös sähköpostitilassa; jos sähköpostia ei voi lähettää, muistutus pysyy kellossa. Hyvin pian erääntyvä muistutus voi soida jopa 5 minuuttia myöhässä: se on Garminin raja taustasovelluksille.\n• Jatkokysymykset: jatka (\"entä huomenna?\") toistamatta itseäsi.\n• Animoitu pallo, joka kuuntelee, ajattelee ja puhuu; anna sille nimi ja väri (Aurore, Lagon, Braise).\n• Enintään 2 painallusta, ei näppäimistöä, ei pitkää painallusta.\n\nTOIMII SÄHKÖPOSTIESI, KALENTERISI JA SÄÄN KANSSA\nValinnaiset asetukset (Garmin Connect -sovellus › Connect IQ apps › Voxwrist Ask › Asetukset):\n• Sää: syötä kaupunkisi (esimerkiksi Helsinki).\n• Kalenteri: liitä Google-, iCloud- tai Outlook-kalenterisi yksityinen iCal-linkki.\n• Sähköposti: osoitteesi ja sovelluskohtainen salasana (vain luku -IMAP-yhteys). Toimii Gmailin, iCloudin, Yahoon, Orangen ja Freen kanssa. Outlook/Hotmail-sähköpostia ei tueta.\n\nTEKOÄLYAVAIMESI, ILMAINEN TAI MAKSULLINEN\n• Google Gemini: ilmainen (aistudio.google.com), vastaukset ja ääni, kun saatavilla.\n• Groq: ilmainen (console.groq.com), vastaukset näytöllä.\n• OpenAI: paras ääni, muutama sentti päivässä.\n• Anthropic Claude: vastauksiin, Gemini-, Groq- tai OpenAI-avaimella, joka ymmärtää äänesi.\nIlman OpenAI- tai Gemini-avainta vastaukset näytetään, mutta niitä ei lueta ääneen.\n\nTIETOSUOJA\n• Voxwrist-relay ei koskaan tallenna ääntä, tekstejä tai avaimia.\n• Postilaatikko on vain luku -tilassa. Muistutukset: jos valitset jommankumman sähköpostikohteen, vain muistutuksen teksti ja aika kulkevat relayn ja lähetyspalvelumme kautta; kalenteriisi ei lisätä mitään, ellet avaa tiedostoa ja vahvista.\n• Ei tiliä, ei mainoksia.\n\nVaatii mikrofonilla varustetun Garmin-kellon, joka on yhdistetty Garmin Connect -sovellukseen."
+  }
+}

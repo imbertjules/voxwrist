@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — tvoj hlas, tvoj AI asistent, na zápästí (Garmin)",
+    "meta_description": "Voxwrist Notes: nadiktuj poznámku a dostaneš ju e-mailom, v Notione alebo v Todoiste. Voxwrist Ask: tvoj AI asistent na zápästí, ktorý odpovedá nahlas, s denným prehľadom a pripomienkami. Zadarmo, s vlastným AI kľúčom.",
+    "lang_switch": "Français",
+    "hero_tagline": "Dve bezplatné aplikácie pre hodinky Garmin s mikrofónom. Dve stlačenia, žiadna klávesnica. S vlastným AI kľúčom.",
+    "ask_title": "Voxwrist Ask — tvoj AI asistent, na zápästí",
+    "ask_img1_alt": "AI asistent",
+    "ask_img2_alt": "Denný prehľad",
+    "ask_img3_alt": "Odpoveď",
+    "ask_bullets": [
+      "START, opýtaj sa, START: AI asistent odpovie <strong>nahlas aj na displeji</strong>. Pokračuj ďalej: „a zajtra?“.",
+      "<strong>Denný prehľad</strong>: počasie, nadchádzajúce udalosti (súkromný odkaz iCal z tvojho kalendára), neprečítané e-maily (tvoja adresa + voliteľný prístupový kód k schránke, iba na čítanie).",
+      "<strong>Hlasové pripomienky</strong>: „pripomeň mi o 18:00, aby som zavolal Paulovi“ — iba na hodinkách, na hodinkách + e-mail s kalendárom, alebo iba e-mailom.",
+      "Animovaná guľa, ktorá počúva, premýšľa a hovorí; vyber si jej meno a farbu. AI kľúč si vyberáš sám: s kľúčom OpenAI (alebo Google Gemini) sa odpoveď prečíta nahlas, s iným kľúčom (bezplatný Groq, Anthropic Claude) sa zobrazí na displeji."
+    ],
+    "ask_guide_prefix": "<strong>Návod na pripomienky</strong>",
+    "ask_guide_suffix": "— vytvorenie, zmena a zrušenie pripomienky hlasom a prečo môže pripomienka prísť o niekoľko minút neskôr.",
+    "notes_title": "Voxwrist Notes — nadiktuj a poznámka pristane v tvojej schránke",
+    "notes_img1_alt": "Pripravené",
+    "notes_img2_alt": "Nahrávanie",
+    "notes_img3_alt": "Odoslané",
+    "notes_bullets": [
+      "START, hovor (až 2 minúty), START. Text sa zobrazí a odošle na <strong>tvoj e-mail</strong> (predvolene), do <strong>Notionu</strong> alebo do <strong>Todoistu</strong>.",
+      "Bez pripojenia poznámka počká na hodinkách (najviac 5) a odošle sa, keď bude telefón opäť dostupný."
+    ],
+    "install_title": "Inštalácia",
+    "install_steps": [
+      "Nainštaluj aplikáciu z Connect IQ Store.",
+      "Vytvor si AI kľúč: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (hovorené odpovede; platíš priamo OpenAI: pár centov), alebo bezplatný od <a href=\"https://console.groq.com/keys\">Groq</a> či <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Aplikácia Garmin Connect › tvoje hodinky › Aplikácie Connect IQ › aplikácia › Nastavenia: vlož kľúč; pre Notes svoju e-mailovú adresu (alebo Notion / Todoist). Na hodinkách nič nepíšeš, žiadny server netreba inštalovať."
+    ],
+    "compat": "Kompatibilita: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Zásady ochrany osobných údajov",
+    "privacy_suffix": "— neukladá sa ani zvuk, ani texty, ani tvoje kľúče.",
+    "contact": "Kontakt",
+    "footer": "Voxwrist nie je nijako prepojený so spoločnosťami Garmin, OpenAI, Anthropic ani Meta. Garmin, fēnix, Forerunner, Venu a Connect IQ sú ochranné známky spoločnosti Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Návod na pripomienky",
+    "meta_description": "Návod na pripomienky vo Voxwrist Ask: vytvorenie, zmena a zrušenie pripomienky hlasom na hodinkách Garmin, tri cieľové miesta (hodinky, e-mail, oboje), 5-minútový limit a čo sa stane, keď e-mail nedorazí.",
+    "h1": "Návod na pripomienky",
+    "subtitle": "Voxwrist Ask · vytvorenie, zmena a zrušenie pripomienky hlasom na hodinkách Garmin.",
+    "sections": [
+      {
+        "h2": "1. Vytvorenie pripomienky hlasom",
+        "paragraphs": [
+          "Otvor Voxwrist Ask na hodinkách. Stlač <strong>START</strong>, povedz pripomienku a znova stlač <strong>START</strong>. Dve stlačenia, to je všetko — žiadna klávesnica.",
+          "Príklad: „<em>Pripomeň mi o&nbsp;18:00, aby som zavolal Paulovi</em>“.",
+          "Hodinky okamžite zobrazia potvrdenie. Pripomienka potom zazvoní v čase, ktorý si zadal. Hodinky uchovajú najviac 8 čakajúcich pripomienok; ďalšie vytlačia tie najstaršie."
+        ]
+      },
+      {
+        "h2": "2. Tri cieľové miesta pripomienok",
+        "paragraphs": [
+          "V nastaveniach ponúka položka <strong>Hlasové pripomienky</strong> tri možnosti:",
+          "Súbor kalendára je malý súbor pripojený k e-mailu: otvoríš ho, otvorí sa tvoj kalendár, potvrdíš a udalosť sa pridá. Rozhodneš sa v tej chvíli ty. Nedochádza k žiadnej automatickej synchronizácii ani k trvalému prepojeniu s konkrétnym kalendárom: súbor funguje s kalendárom, ktorý už používaš."
+        ],
+        "bullets": [
+          "<strong>Iba hodinky</strong> (predvolené): pripomienka zostane v hodinkách a zazvoní na tvojom zápästí.",
+          "<strong>Hodinky + e-mail s kalendárom (.ics)</strong>: zazvoní na hodinkách <em>a</em> príde ti e-mail so súborom kalendára na otvorenie.",
+          "<strong>Iba e-mail s kalendárom (.ics)</strong>: na hodinkách nezazvoní nič, všetko ide cez e-mail. Ak sa správa nedá odoslať (chýba adresa alebo odoslanie bolo odmietnuté), pripomienka zostane v hodinkách: nikdy sa ticho nestratí."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. E-mailová adresa pre pripomienky",
+        "paragraphs": [
+          "Nastavenie <strong>E-mailová adresa pre pripomienky</strong> určuje schránku, ktorá dostane súbor kalendára. Ak ho necháš prázdne, použije sa <strong>e-mailová adresa pre poznámky</strong>, tá istá ako pri dennom prehľade: je to zamýšľaná náhrada.",
+          "Na prijatie pripomienky nie je potrebný prístupový kód k schránke: stačí adresa. Kód sa používa iba na čítanie neprečítaných e-mailov v dennom prehľade.",
+          "Keď má adresa prvýkrát prijať pripomienku, najprv dostane potvrdzovací e-mail: otvor odkaz, ktorý obsahuje, platí 30&nbsp;minút. Dovtedy sa na túto adresu žiadna pripomienka neodošle a pripomienka zostane v hodinkách; hodinky ti potom povedia, aby si otvoril odkaz, ktorý ti prišiel. Pri zmene adresy sa potvrdenie vyžaduje znova.",
+          "Keď sa pripomienka vytvorí, hodinky ti povedia, čo sa stalo: e-mail odišiel, alebo prečo neodišiel. Nikdy nemusíš hádať."
+        ]
+      },
+      {
+        "h2": "4. Prečo môže pripomienka prísť o niekoľko minút neskôr",
+        "paragraphs": [
+          "Je to pravidlo spoločnosti Garmin, nie rozhodnutie asistenta. Aby sa šetrila batéria, hodinky Garmin nedovolia aplikácii prebudiť sa na pozadí kedykoľvek sa jej zachce: povolia to len zhruba raz za 5&nbsp;minút.",
+          "V praxi:",
+          "Pri pripomienke vzdialenej menej ako 5&nbsp;minút to aplikácia oznámi: „<em>Menej ako 5&nbsp;min: môže zazvoniť až o 5&nbsp;min neskôr</em>“. Pri niečom dôležitom si nechaj malú rezervu."
+        ],
+        "bullets": [
+          "Aplikácia je stále otvorená na displeji: pripomienka príde do niekoľkých sekúnd.",
+          "Aplikácia je zatvorená: hodinky sa prebúdzajú podľa vlastného plánu a pripomienka môže zazvoniť až o 5&nbsp;minút neskôr."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Zmena alebo zrušenie pripomienky",
+        "paragraphs": [
+          "Netreba rušiť a začínať odznova. Stačí povedať, čo chceš teraz: „<em>Pripomeň mi radšej o&nbsp;19:00, aby som zavolal Paulovi</em>“. Pripomienka sa presunie na nový čas, nikdy sa neduplikuje; v e-mailovom režime sa udalosť v kalendári aktualizuje, nevytvára sa nová.",
+          "Ak chceš odstrániť jednu pripomienku: „<em>Zruš pripomienku, že mám zavolať Paulovi</em>“. Ak chceš zmazať všetky naraz: „<em>Zruš všetky moje pripomienky</em>“. Rušenie vyžaduje aktuálne hodinky: ak tvoje hodinky ešte nedostali najnovšiu verziu aplikácie, najprv ju aktualizuj.",
+          "V režime <strong>iba e-mail</strong> hodinky nič neuchovávajú: služba Voxwrist si pripomienku pamätá, aby sa dala zrušiť hlasom. Prestane ju ponúkať, keď zazvonila, a tento zoznam sa vymaže najneskôr po 40 dňoch. Tvoj kalendár potom dostane zrušenie danej udalosti; ak tvoj kalendár zrušenia pozvánok nespracúva, odstráň udalosť ručne."
+        ]
+      },
+      {
+        "h2": "6. Ak e-mail nedorazí",
+        "paragraphs": [
+          "E-mailová pripomienka môže zlyhať: chýbajúca adresa, odmietnutá adresa, dosiahnutý denný limit odosielania, krátkodobo nedostupná e-mailová služba alebo súbor kalendára, ktorý sa nedá vytvoriť.",
+          "V každom prípade pripomienka zostane v hodinkách a hodinky zobrazia „<em>Pripomienka ponechaná</em>“ s dôvodom jednoduchými slovami. Oprav adresu v nastaveniach: už uložená pripomienka ti aj tak zazvoní na zápästí."
+        ]
+      },
+      {
+        "h2": "7. Kde nájdeš nastavenia",
+        "paragraphs": [
+          "V aplikácii Garmin Connect v telefóne: <strong>tvoje hodinky</strong> › <strong>Aplikácie Connect IQ</strong> › <strong>Voxwrist Ask</strong> › <strong>Nastavenia</strong>.",
+          "Na hodinkách nič nepíšeš."
+        ],
+        "bullets": [
+          "<strong>Hlasové pripomienky</strong> a <strong>E-mailová adresa pre pripomienky</strong>: tento návod.",
+          "<strong>Tvoja e-mailová adresa</strong> a jej prístupový kód: denný prehľad (iba čítanie) a náhrada pre pripomienky.",
+          "<strong>AI kľúč</strong>: tvoj vlastný, OpenAI, Google Gemini alebo Groq (posledné dva sú bezplatné).",
+          "<strong>Hlasitosť odpovede</strong>: tu, alebo tlačidlami UP / DOWN, kým asistent hovorí."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Hlasitosť, AI kľúče a lokálny server",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Hlasitosť odpovede",
+    "s8_volume_bullets": [
+      "Hlasitosť je predvolene na maxime: reproduktor hodiniek Garmin je malý.",
+      "Kým asistent hovorí: <strong>UP</strong> / <strong>DOWN</strong> na hodinkách, ktoré prepínajú medzi Tichá, Normálna, Hlasná.",
+      "Alebo v nastaveniach: <strong>Hlasitosť odpovede</strong>."
+    ],
+    "s8_h3_keys": "AI kľúče",
+    "s8_keys_bullets": [
+      "Potrebuješ aspoň jeden kľúč, ktorý rozumie reči: Google Gemini, Groq alebo OpenAI.",
+      "Ak chceš počuť odpoveď nahlas, potrebuješ kľúč OpenAI alebo Google Gemini.",
+      "Kľúč sa zadáva v nastaveniach aplikácie. Zostáva tvoj: tento návod si ho nikdy nevypýta."
+    ],
+    "s8_h3_url": "URL kompatibilná s OpenAI (lokálny server)",
+    "s8_url_bullets": [
+      "Pokročilé nastavenie <strong>URL kompatibilná s OpenAI</strong>: napríklad <code>http://192.168.1.10:11434/v1</code> pre Ollamu alebo adresa tvojho LiteLLM / LocalAI.",
+      "Vyplň aj pole kľúča OpenAI: vhodná je ľubovoľná hodnota, ktorú tvoj server akceptuje.",
+      "Relay sa nedokáže pripojiť na súkromnú adresu vo svojej sieti. Ak chceš zostať lokálne, spusti relay aj vo svojej sieti, alebo sprístupni svoj server cez HTTPS tunel."
+    ],
+    "back_home": "← Späť na domovskú stránku",
+    "privacy": "Súkromie",
+    "footer": "Voxwrist nie je nijako prepojený so spoločnosťami Garmin, OpenAI, Anthropic ani Meta. Garmin, fēnix, Forerunner, Venu a Connect IQ sú ochranné známky spoločnosti Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Súkromie",
+    "h1": "Súkromie",
+    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 10. novembra 2026",
+    "h2_principles": "Zásady",
+    "principles_p": "Vlastné AI kľúče prinášaš ty. Relay Voxwrist iba prepája: nikdy nezapisuje zvuk, texty, kľúče ani prihlasovacie údaje na disk a neuchováva prístupové logy (iba krátkodobé anonymné technické riadky: trvanie, veľkosť, použitý model; žiadna IP adresa, identifikátor ani obsah). Žiadne účty, reklamy, sledovače, analytika ani predaj údajov.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Zvuk</strong>: nahráva sa, len keď stlačíš START, odošle sa cez telefón (Garmin Connect) na relay cez HTTPS, na prepis sa odovzdá službe, ktorej kľúč si zadal (OpenAI, inak Groq, inak Google Gemini) a potom sa vymaže z pamäte. Relay zvuk nikdy sám neprepisuje ani neukladá.",
+      "<strong>Text</strong>: odošle sa späť na hodinky a do zvoleného cieľa: na tvoju <strong>e-mailovú adresu</strong> (cez nášho poskytovateľa e-mailov Brevo), do <strong>Notionu</strong> alebo <strong>Todoistu</strong> s tvojím tokenom, alebo na odkaz, ktorý si nastavil. V pamäti zostáva najviac 10 minút, čas potrebný na to, aby si ho hodinky vyzdvihli.",
+      "<strong>E-mail</strong>: odosiela sa iba na adresu nastavenú v nastaveniach hodiniek, s denným limitom. Každá správa obsahuje odkaz na odhlásenie; ak ho použiješ, relay si ponechá iba hash SHA-256 adresy, aby na ňu už nikdy nepísal."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Otázka</strong>: zvuk prepíše s tvojím kľúčom OpenAI, inak Groq, inak Google Gemini (ak máš iba kľúč Gemini, zvuk ide do Gemini, ktorý ho prepíše a odpovie jedným volaním); text sa odošle AI, ktorá odpovie, s tvojím kľúčom: Anthropic Claude, ak si ho zvolil, inak OpenAI, Google Gemini alebo Groq; odpoveď nahlas prečíta OpenAI (alebo Google Gemini), ak máš jeden z týchto kľúčov, inak sa zobrazí len ako text.",
+      "<strong>Konverzácia</strong>: posledných 6 výmen zostáva v pamäti najviac 10 minút, aby bolo možné klásť doplňujúce otázky, potom sa vymažú. Hovorená odpoveď sa v pamäti uchováva najviac 10 minút.",
+      "<strong>Denný prehľad</strong>: počasie pochádza z hodiniek (Garmin) alebo, ak zadáš mesto, z Open-Meteo. Ak poskytneš súkromný odkaz iCal, relay pri každej aktualizácii prečíta tvoj dnešný kalendár bez toho, aby ho ukladal. Ak nastavíš poštovú schránku IMAP, relay ju otvorí iba na čítanie a prečíta len počet neprečítaných správ a odosielateľa a predmet posledných 3; nikdy nečíta obsah správ a nič neukladá. Použi odvolateľné heslo aplikácie.",
+      "<strong>Pripomienky</strong>: text a čas pripomienky zostávajú v hodinkách pri nastavení „iba hodinky“. Pri ktoromkoľvek e-mailovom cieli („hodinky + e-mail s kalendárom“ alebo „iba e-mail s kalendárom“) prechádzajú text a čas pripomienky cez relay, ktorý vytvorí súbor kalendára, a potom cez nášho poskytovateľa e-mailov (Brevo), ktorý ho odošle na e-mailovú adresu pre pripomienky (alebo na adresu pre poznámky, ak je táto prázdna). Relay si pripomienku ponecháva iba v režime iba e-mail, a to len preto, aby sa dala zrušiť hlasom: prestane ju ponúkať, keď zazvonila, a zoznam vyprší najneskôr po 40 dňoch. Do tvojho kalendára sa nič nepridá, kým súbor neotvoríš a nepotvrdíš."
+    ],
+    "h2_common": "Spoločné pre obe aplikácie",
+    "common_bullets": [
+      "<strong>Kľúče a prihlasovacie údaje</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): zadávajú sa v Garmin Connect, Garmin ich ukladá v nastaveniach aplikácie v tvojich hodinkách, s každou požiadavkou sa odosielajú na relay a používajú sa iba na to, aby sa za teba zavolala príslušná služba.",
+      "<strong>Identifikátor hodiniek</strong>: používa sa iba na obmedzenie frekvencie (požiadavky za hodinu/deň) a na vyhradenie tvojich odpovedí len pre teba; v pamäti sa uchováva iba hash.",
+      "<strong>Hosting</strong>: Voxwrist Notes a Voxwrist Ask do verzie 2.0.2 používajú relay, ktorý hostuje vydavateľ na osobnom serveri vo Francúzsku, sprístupnenom cez Tailscale Funnel. Od Voxwrist Ask 2.0.3 beží relay u spoločnosti Vercel Inc. (USA), ktorá hostuje aj túto stránku, v regióne Paríž (Francúzsko): zvuk zostáva v dočasnej cache, kým sa neprepíše, potom sa vymaže (najviac 10 minút); hovorená odpoveď tam zostáva najviac 10 minút; kľúč potrebný pre tento hlas sa uchováva zašifrovaný najviac 3 minúty a vymaže sa hneď, ako je hlas pripravený. Technické logy Vercelu uchovávajú metadáta (požadovaná cesta, stavový kód, čas, IP adresa), nikdy zvuk, text ani kľúče.",
+      "<strong>Štatistiky</strong> (Voxwrist Ask 2.0.3 a novší): aby sme vedeli, koľko hodiniek aplikáciu používa, relay zaznamená najviac raz denne, že hodinky otvorili aplikáciu, že je nastavený kľúč a že bola zodpovedaná otázka, ako šifrovaný odtlačok obnovovaný každý mesiac. Hodinky ani osobu nemožno identifikovať; neuchováva sa žiadny obsah, kľúč, IP adresa ani presný čas.",
+      "<strong>Tretie strany</strong> podľa vlastných podmienok a iba keď ich používaš: Vercel (Ask 2.0.3 a novší), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (odosielanie e-mailov), Notion, Todoist, ntfy.sh (ak si vyberieš ntfy), Open-Meteo, služba za tvojím vlastným odkazom, tvoj poskytovateľ kalendára alebo e-mailu.",
+      "<strong>Bezplatné úrovne</strong>: s bezplatným kľúčom idú tvoje údaje cez účet, ktorý si u daného poskytovateľa vytvoril, a riadia sa jeho podmienkami. Google uvádza, že obsah odoslaný do bezplatného Gemini API sa môže používať na zlepšovanie jeho produktov a čítať ho ľudskí recenzenti, okrem používateľov v EHP, Švajčiarsku a Spojenom kráľovstve, kde platia podmienky nakladania s údajmi pre platenú službu (<a href=\"https://ai.google.dev/gemini-api/terms\">podmienky Gemini API</a>). Groq: <a href=\"https://groq.com/privacy-policy\">zásady ochrany osobných údajov</a>. S bezplatným kľúčom nediktuj citlivé informácie."
+    ],
+    "h2_choices": "Tvoje možnosti",
+    "choices_p": "Ak chceš všetko zastaviť, vymaž kľúče v nastaveniach alebo odinštaluj aplikáciu; čakajúce poznámky a pripomienky sa pri odinštalovaní vymažú. Kontakt: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Nadiktuj poznámku zo zápästia na dve stlačenia: START, hovor, START. Pristane v tvojej schránke.",
+    "notes_long": "Nadiktuj poznámku zo zápästia na dve stlačenia: START, hovor, START. Pristane v tvojej schránke.\n\nVoxwrist Notes nahrá tvoj hlas mikrofónom hodiniek, nechá ho prepísať pomocou TVOJHO vlastného API kľúča (OpenAI alebo bezplatný kľúč Groq či Google Gemini), zobrazí text na hodinkách a odošle ho, kam chceš:\n• E-mail (predvolene): stačí zadať svoju adresu;\n• Notion: nová stránka (alebo riadok databázy);\n• Todoist: nová úloha;\n• Iné (odkaz): pre pokročilých používateľov (Zapier, Make, n8n…).\n\nVytvorené pre zápästie: jedno veľké tlačidlo, jasné stavy (pripravené, nahrávanie, odosielanie, odoslané, chyba s príčinou a riešením), angličtina a francúzština, žiadna klávesnica, žiadne dlhé stlačenie.\nSi offline? Poznámka sa uchová v hodinkách (až 5) a odošle sa automaticky, keď bude telefón opäť dostupný.\n\nNastavenia (aplikácia Garmin Connect › Aplikácie Connect IQ › Voxwrist Notes › Nastavenia): jeden kľúč na prepis: Groq (zadarmo, console.groq.com), Google Gemini (zadarmo, aistudio.google.com) alebo OpenAI (približne 0,006 USD za minútu zvuku), cieľ, tvoja e-mailová adresa alebo token Notionu + odkaz na stránku alebo token Todoistu, jazyk, maximálna dĺžka.\n\nKaždý e-mail má odkaz na odhlásenie. Zvuk, text ani kľúče relay Voxwrist nikdy neukladá. Žiadny účet, žiadne reklamy, žiadne sledovače.\nVyžaduje hodinky Garmin s mikrofónom (Connect IQ 6.0.3+) spárované s aplikáciou Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "AI hlasový asistent na zápästí: pýtaj sa na čokoľvek, počúvaj odpoveď a skontroluj e-maily, kalendár a počasie.",
+    "ask_long": "AI hlasový asistent na zápästí: pýtaj sa na čokoľvek, počúvaj odpoveď a skontroluj e-maily, kalendár a počasie.\n\nStlač START, hovor, stlač START: odpoveď sa zobrazí na displeji a prečíta sa nahlas (s kľúčom OpenAI alebo Gemini).\n\nČO VOXWRIST ASK ROBÍ\n• AI hlasový asistent: polož hlasom akúkoľvek otázku a získaj odpoveď na displeji aj nahlas.\n• Denný prehľad po spustení: počasie vo tvojom meste, zvyšné dnešné udalosti v kalendári, počet neprečítaných e-mailov s poslednými odosielateľmi a predmetmi.\n• Hlasové pripomienky: „pripomeň mi o 18:00, aby som zavolal Paulovi“. Tri cieľové miesta: iba hodinky, hodinky + e-mail s kalendárom (.ics) alebo iba e-mail s kalendárom. E-mailová adresa pre pripomienky sa nastavuje v Garmin Connect (predvolene adresa pre poznámky) a raz sa potvrdzuje odkazom zaslaným e-mailom. Presunúť alebo zrušiť sa dá hlasom, aj v e-mailovom režime; ak sa e-mail nedá odoslať, pripomienka zostane v hodinkách. Pripomienka s veľmi blízkym termínom môže zazvoniť až o 5 minút neskôr: to je limit spoločnosti Garmin pre aplikácie na pozadí.\n• Doplňujúce otázky: pokračuj ďalej („a zajtra?“) bez opakovania.\n• Animovaná guľa, ktorá počúva, premýšľa a hovorí; daj jej meno a farbu (Aurore, Lagon, Braise).\n• Maximálne 2 stlačenia, žiadna klávesnica, žiadne dlhé stlačenie.\n\nFUNGUJE S TVOJIMI E-MAILMI, KALENDÁROM A POČASÍM\nVoliteľné nastavenia (aplikácia Garmin Connect › Aplikácie Connect IQ › Voxwrist Ask › Nastavenia):\n• Počasie: zadaj svoje mesto (napríklad Paríž).\n• Kalendár: vlož súkromný odkaz iCal zo svojho kalendára Google, iCloud alebo Outlook.\n• E-mail: tvoja adresa a heslo aplikácie (prístup IMAP iba na čítanie). Funguje s Gmailom, iCloudom, Yahoo, Orange a Free. Pošta Outlook/Hotmail nie je podporovaná.\n\nTVOJ AI KĽÚČ, BEZPLATNÝ ALEBO PLATENÝ\n• Google Gemini: zadarmo (aistudio.google.com), odpovede a hlas, keď je k dispozícii.\n• Groq: zadarmo (console.groq.com), odpovede na displeji.\n• OpenAI: najlepší hlas, pár centov denne.\n• Anthropic Claude: na odpovede, s kľúčom Gemini, Groq alebo OpenAI na porozumenie tvojmu hlasu.\nBez kľúča OpenAI alebo Gemini sa odpovede zobrazujú, nehovoria sa nahlas.\n\nSÚKROMIE\n• Zvuk, texty ani kľúče relay Voxwrist nikdy neukladá.\n• Poštová schránka je iba na čítanie. Pripomienky: ak zvolíš ktorýkoľvek e-mailový cieľ, cez relay a našu odosielaciu službu prejde iba text a čas pripomienky; do tvojho kalendára sa nič nepridá, kým súbor neotvoríš a nepotvrdíš.\n• Žiadny účet, žiadne reklamy.\n\nVyžaduje hodinky Garmin s mikrofónom, spárované s aplikáciou Garmin Connect."
+  }
+}

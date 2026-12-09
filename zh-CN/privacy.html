@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voxwrist — 隐私</title><link rel="stylesheet" href="../style.css"></head><body><main>
+<a class="lang" href="../privacy.html">Français</a>
+<h1>隐私</h1><p class="dim">Voxwrist Notes 2.1 和 Voxwrist Ask 2.0 · 中继 2.5 · 2026 年 11 月 10 日</p>
+<h2>原则</h2>
+<p>AI 密钥由你自带。Voxwrist 中继只负责转发：绝不会将音频、文字、密钥或凭据写入磁盘，也不保留访问日志（只有短期存在的匿名技术记录：时长、大小、所用模型；不含 IP、标识符或内容）。没有账户、广告、跟踪器、统计分析，也不转售数据。</p>
+<h2>Voxwrist Notes</h2>
+<ul>
+<li><strong>音频</strong>：仅在你按下 START 时录制，通过手机（Garmin Connect）经 HTTPS 发送到中继，再交给你提供密钥的服务进行转写（OpenAI，否则 Groq，否则 Google Gemini），然后从内存中清除。中继本身从不转写或保存音频。</li><li><strong>文字</strong>：发回手表，并发送到你选择的去向：你的<strong>邮箱地址</strong>（通过我们的邮件服务商 Brevo）、使用你的令牌的 <strong>Notion</strong> 或 <strong>Todoist</strong>，或你设置的链接。文字在内存中最多保留 10 分钟，即手表取回所需的时间。</li><li><strong>邮件</strong>：仅发送到你在手表设置中填写的地址，并有每日上限。每封邮件都包含退订链接；如果你使用它，中继只会保留该地址的 SHA-256 哈希值，以确保今后不再向其发信。</li>
+</ul>
+<h2>Voxwrist Ask</h2>
+<ul>
+<li><strong>提问</strong>：音频使用你的密钥由 OpenAI 转写，否则由 Groq，否则由 Google Gemini 转写（如果只有 Gemini 密钥，音频会发送给 Gemini，由其一次调用完成转写和回答）；文字使用你的密钥发送给负责回答的 AI：若你选择了则为 Anthropic Claude，否则为 OpenAI、Google Gemini 或 Groq；如果你拥有 OpenAI（或 Google Gemini）的密钥，回答会由其朗读，否则仅以文字显示。</li><li><strong>对话</strong>：最近 6 轮对话在内存中最多保留 10 分钟，以便你继续追问，之后即被删除。语音回答在内存中最多保留 10 分钟。</li><li><strong>每日简报</strong>：天气来自手表（Garmin），如果你输入了城市，则来自 Open-Meteo。如果你提供私密 iCal 链接，中继会在每次刷新时读取你当天的日历，但不会存储。如果你配置了 IMAP 邮箱，中继会以只读方式打开，仅读取未读邮件数量以及最新 3 封的发件人和主题；从不读取正文，也不存储任何内容。请使用可撤销的应用专用密码。</li><li><strong>提醒</strong>：在“仅手表”设置下，提醒的文字和时间保留在手表上。若选择任一邮件去向（“手表 + 日历邮件”或“仅日历邮件”），提醒的文字和时间会经过中继（由其生成日历文件），再经过我们的邮件服务商（Brevo），由其发送到提醒邮箱地址（如果该地址为空，则发送到笔记邮箱地址）。中继仅在仅邮件模式下保留提醒，且仅为了能够通过语音取消：提醒响过之后即不再提供，该列表最多保留 40 天后失效。除非你打开文件并确认，否则不会向你的日历添加任何内容。</li>
+</ul>
+<h2>两款应用的共同事项</h2>
+<ul>
+<li><strong>密钥与凭据</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：在 Garmin Connect 中输入，由 Garmin 存储在手表的应用设置中，每次请求时发送到中继，且仅用于代你调用相应的服务。</li><li><strong>手表标识符</strong>：仅用于限制请求频率（每小时/每天的请求数）以及将你的回答专属于你；内存中只保留哈希值。</li><li><strong>托管</strong>：Voxwrist Notes 以及 2.0.2 及之前的 Voxwrist Ask 使用发布者托管在法国一台个人服务器上的中继，通过 Tailscale Funnel 对外提供。自 Voxwrist Ask 2.0.3 起，中继运行在 Vercel Inc.（美国）上，本网站同样由其托管，使用其巴黎（法国）区域：音频在转写完成前保存在临时缓存中，之后删除（最多 10 分钟）；语音回答在其中最多保留 10 分钟；该语音所需的密钥加密保存最多 3 分钟，语音一旦就绪即删除。Vercel 的技术日志保存元数据（请求路径、状态码、时间、IP 地址），绝不包含音频、文字或密钥。</li><li><strong>统计</strong>（Voxwrist Ask 2.0.3 及更高版本）：为了了解有多少块手表在使用该应用，中继每天最多记录一次：某块手表打开了应用、已设置密钥以及某个问题已得到回答，记录形式为每月更新的加密指纹。无法识别具体的手表或个人；不保留任何内容、密钥、IP 地址或精确时间。</li><li><strong>第三方</strong>，按其自身条款，且仅在你使用时涉及：Vercel（Ask 2.0.3 及更高版本）、OpenAI、Anthropic、Groq、Google（Gemini API）、Brevo（发送邮件）、Notion、Todoist、ntfy.sh（如果你选择 ntfy）、Open-Meteo、你自己链接背后的服务、你的日历或邮件服务商。</li><li><strong>免费套餐</strong>：使用免费密钥时，你的数据会经过你在该服务商处开设的账户，并遵循其条款。Google 表示，发送到免费版 Gemini API 的内容可能被用于改进其产品，并可能由人工审核员查看，欧洲经济区、瑞士和英国的用户除外，这些地区适用付费服务的数据条款（<a href="https://ai.google.dev/gemini-api/terms">Gemini API 条款</a>）。Groq：<a href="https://groq.com/privacy-policy">隐私政策</a>。使用免费密钥时，请避免口述敏感信息。</li>
+</ul>
+<h2>你的选择</h2><p>在设置中删除密钥或卸载应用即可停止一切；卸载时，待处理的笔记和提醒会被清除。联系方式：<a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>。</p>
+</main></body></html>

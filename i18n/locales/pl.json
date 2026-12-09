@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — Twój głos, Twój asystent AI, na nadgarstku (Garmin)",
+    "meta_description": "Voxwrist Notes: podyktuj, a notatkę dostaniesz e-mailem, w Notion lub w Todoist. Voxwrist Ask: Twój asystent AI na nadgarstku, odpowiadający na głos, z codziennym podsumowaniem i przypomnieniami. Za darmo, z własnym kluczem AI.",
+    "lang_switch": "Français",
+    "hero_tagline": "Dwie darmowe aplikacje na zegarki Garmin z mikrofonem. Dwa naciśnięcia, bez klawiatury. Z własnym kluczem AI.",
+    "ask_title": "Voxwrist Ask — Twój asystent AI, na nadgarstku",
+    "ask_img1_alt": "Asystent AI",
+    "ask_img2_alt": "Codzienne podsumowanie",
+    "ask_img3_alt": "Odpowiedź",
+    "ask_bullets": [
+      "START, zadaj pytanie, START: asystent AI odpowiada <strong>na głos i na ekranie</strong>. Pytaj dalej: „a jutro?”.",
+      "<strong>Codzienne podsumowanie</strong>: pogoda, nadchodzące wydarzenia (prywatny link iCal z Twojego kalendarza), nieprzeczytane e-maile (Twój adres + opcjonalny kod dostępu do poczty, tylko do odczytu).",
+      "<strong>Przypomnienia głosowe</strong>: „przypomnij mi o 18:00, że mam zadzwonić do Pawła” — tylko na zegarku, na zegarku + e-mail z kalendarzem albo tylko e-mailem.",
+      "Animowana kula, która słucha, myśli i mówi; wybierz jej imię i kolor. Klucz AI wybierasz według własnego uznania: z kluczem OpenAI (lub Google Gemini) odpowiedź jest odczytywana na głos; z innym kluczem (darmowy Groq, Anthropic Claude) jest wyświetlana na ekranie."
+    ],
+    "ask_guide_prefix": "<strong>Poradnik o przypomnieniach</strong>",
+    "ask_guide_suffix": "— tworzenie, zmiana i anulowanie przypomnienia głosem oraz powody, dla których przypomnienie może przyjść kilka minut później.",
+    "notes_title": "Voxwrist Notes — podyktuj, a trafi do Twojej skrzynki",
+    "notes_img1_alt": "Gotowe",
+    "notes_img2_alt": "Nagrywanie",
+    "notes_img3_alt": "Wysłano",
+    "notes_bullets": [
+      "START, mów (do 2 minut), START. Tekst jest wyświetlany i wysyłany na <strong>Twój adres e-mail</strong> (domyślnie), do <strong>Notion</strong> lub <strong>Todoist</strong>.",
+      "Bez połączenia notatka czeka na zegarku (maks. 5) i zostaje wysłana, gdy telefon znów będzie w zasięgu."
+    ],
+    "install_title": "Instalacja",
+    "install_steps": [
+      "Zainstaluj aplikację ze sklepu Connect IQ Store.",
+      "Utwórz klucz AI: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (odpowiedzi głosowe; płacisz OpenAI bezpośrednio: kilka groszy) lub darmowy klucz z <a href=\"https://console.groq.com/keys\">Groq</a> albo <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Aplikacja Garmin Connect › Twój zegarek › Connect IQ Apps › aplikacja › Ustawienia: wklej klucz; dla Notes także swój adres e-mail (albo Notion / Todoist). Nic nie trzeba wpisywać na zegarku i nie trzeba instalować żadnego serwera."
+    ],
+    "compat": "Zgodność: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Polityka prywatności",
+    "privacy_suffix": "— ani nagrania, ani teksty, ani Twoje klucze nie są przechowywane.",
+    "contact": "Kontakt",
+    "footer": "Voxwrist nie jest powiązany z Garmin, OpenAI, Anthropic ani Meta. Garmin, fēnix, Forerunner, Venu i Connect IQ są znakami towarowymi Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Poradnik o przypomnieniach",
+    "meta_description": "Poradnik o przypomnieniach w Voxwrist Ask: tworzenie, zmiana i anulowanie przypomnienia głosem na zegarku Garmin, trzy miejsca docelowe (zegarek, e-mail, oba), limit 5 minut i co się dzieje, gdy e-mail nie dotrze.",
+    "h1": "Poradnik o przypomnieniach",
+    "subtitle": "Voxwrist Ask · twórz, zmieniaj i anuluj przypomnienia głosem na zegarku Garmin.",
+    "sections": [
+      {
+        "h2": "1. Tworzenie przypomnienia głosem",
+        "paragraphs": [
+          "Otwórz Voxwrist Ask na zegarku. Naciśnij <strong>START</strong>, powiedz treść przypomnienia, a potem naciśnij <strong>START</strong> jeszcze raz. Dwa naciśnięcia i gotowe — bez klawiatury.",
+          "Przykład: „<em>Przypomnij mi o godz.&nbsp;18, że mam zadzwonić do Pawła</em>”.",
+          "Zegarek od razu wyświetla potwierdzenie. Przypomnienie zadzwoni o wskazanej godzinie. Zegarek przechowuje do 8 oczekujących przypomnień; po przekroczeniu tego limitu najstarsze są usuwane."
+        ]
+      },
+      {
+        "h2": "2. Trzy miejsca docelowe przypomnień",
+        "paragraphs": [
+          "W ustawieniach opcja <strong>Przypomnienia głosowe</strong> daje trzy możliwości:",
+          "Plik kalendarza to mały plik dołączony do e-maila: otwierasz go, otwiera się Twój kalendarz, potwierdzasz i wydarzenie zostaje dodane. Decydujesz o tym w danej chwili. Nie ma automatycznej synchronizacji ani stałego powiązania z żadnym konkretnym kalendarzem: plik działa z kalendarzem, którego już używasz."
+        ],
+        "bullets": [
+          "<strong>Tylko zegarek</strong> (domyślnie): przypomnienie zostaje na zegarku i dzwoni na Twoim nadgarstku.",
+          "<strong>Zegarek + e-mail z kalendarzem (.ics)</strong>: dzwoni na zegarku <em>i</em> dostajesz e-mail z plikiem kalendarza do otwarcia.",
+          "<strong>Tylko e-mail z kalendarzem (.ics)</strong>: nic nie dzwoni na zegarku, wszystko idzie przez e-mail. Jeśli wiadomości nie można wysłać (brak adresu lub wysyłka odrzucona), przypomnienie zostaje na zegarku: nigdy nie ginie po cichu."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. Adres e-mail do przypomnień",
+        "paragraphs": [
+          "Ustawienie <strong>Adres e-mail do przypomnień</strong> to skrzynka, która otrzymuje plik kalendarza. Zostaw je puste, aby użyć <strong>adresu e-mail do notatek</strong>, tego samego, który służy do codziennego podsumowania: tak właśnie działa zapasowe rozwiązanie.",
+          "Do otrzymywania przypomnień nie jest potrzebny kod dostępu do poczty: wystarczy adres. Kod służy tylko do odczytywania nieprzeczytanych e-maili w codziennym podsumowaniu.",
+          "Gdy na dany adres ma trafić przypomnienie po raz pierwszy, najpierw dostaje on e-mail z potwierdzeniem: otwórz zawarty w nim link, ważny przez 30&nbsp;minut. Dopóki tego nie zrobisz, na ten adres nie jest wysyłane żadne przypomnienie, a przypomnienie zostaje na zegarku; zegarek informuje wtedy, że trzeba otworzyć otrzymany link. Zmiana adresu wymaga ponownego potwierdzenia.",
+          "Po utworzeniu przypomnienia zegarek mówi Ci, co się stało: e-mail został wysłany albo dlaczego nie został. Nigdy nie musisz zgadywać."
+        ]
+      },
+      {
+        "h2": "4. Dlaczego przypomnienie może przyjść kilka minut później",
+        "paragraphs": [
+          "To zasada Garmin, a nie wybór asystenta. Aby oszczędzać baterię, zegarek Garmin nie pozwala aplikacji budzić się w tle, kiedy tylko chce: dopuszcza to mniej więcej raz na 5&nbsp;minut.",
+          "W praktyce wygląda to tak:",
+          "Przy przypomnieniu, które ma zadzwonić za mniej niż 5&nbsp;minut, aplikacja o tym informuje: „<em>Poniżej 5&nbsp;min: może zadzwonić do 5&nbsp;min później</em>”. Jeśli sprawa jest ważna, zostaw sobie niewielki zapas."
+        ],
+        "bullets": [
+          "Aplikacja nadal otwarta na ekranie: przypomnienie przychodzi w ciągu kilku sekund.",
+          "Aplikacja zamknięta: zegarek budzi się według własnego harmonogramu, a przypomnienie może zadzwonić do 5&nbsp;minut później."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Zmiana lub anulowanie przypomnienia",
+        "paragraphs": [
+          "Nie trzeba anulować i zaczynać od nowa. Po prostu powiedz, czego teraz chcesz: „<em>Przypomnij mi zamiast tego o godz.&nbsp;19, że mam zadzwonić do Pawła</em>”. Przypomnienie zostaje przeniesione na nowy termin i nigdy się nie dubluje; w trybie e-mail wydarzenie w kalendarzu jest aktualizowane, a nie tworzone od nowa.",
+          "Aby usunąć jedno przypomnienie: „<em>Anuluj przypomnienie o telefonie do Pawła</em>”. Aby usunąć wszystkie naraz: „<em>Anuluj wszystkie moje przypomnienia</em>”. Anulowanie wymaga zaktualizowanego zegarka: jeśli Twój zegarek nie ma jeszcze najnowszej wersji aplikacji, najpierw ją zaktualizuj.",
+          "W trybie <strong>tylko e-mail</strong> zegarek nie przechowuje niczego: usługa Voxwrist zapamiętuje przypomnienie, aby można je było anulować głosem. Przestaje je oferować, gdy już zadzwoniło, a lista znika najpóźniej po 40 dniach. Wtedy Twój kalendarz otrzymuje anulowanie tego wydarzenia; jeśli Twój kalendarz nie obsługuje anulowania zaproszeń, usuń wydarzenie ręcznie."
+        ]
+      },
+      {
+        "h2": "6. Jeśli e-mail nie dotrze",
+        "paragraphs": [
+          "Przypomnienie e-mailowe może się nie udać: brak adresu, odrzucony adres, osiągnięty dzienny limit wysyłki, chwilowo niedostępna usługa poczty albo plik kalendarza, którego nie da się utworzyć.",
+          "W każdym przypadku przypomnienie zostaje na zegarku, a zegarek wyświetla „<em>Przypomnienie zachowane</em>” wraz z powodem podanym prostymi słowami. Popraw adres w ustawieniach: zapisane już przypomnienie nadal zadzwoni na Twoim nadgarstku."
+        ]
+      },
+      {
+        "h2": "7. Gdzie znaleźć ustawienia",
+        "paragraphs": [
+          "W aplikacji Garmin Connect na telefonie: <strong>Twój zegarek</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Ustawienia</strong>.",
+          "Nic nie trzeba wpisywać na zegarku."
+        ],
+        "bullets": [
+          "<strong>Przypomnienia głosowe</strong> i <strong>Adres e-mail do przypomnień</strong>: ten poradnik.",
+          "<strong>Twój adres e-mail</strong> i jego kod dostępu: codzienne podsumowanie (tylko do odczytu) oraz zapasowe rozwiązanie dla przypomnień.",
+          "<strong>Klucz AI</strong>: Twój własny, OpenAI, Google Gemini lub Groq (dwa ostatnie są darmowe).",
+          "<strong>Głośność odpowiedzi</strong>: tutaj albo przyciskami UP / DOWN, gdy asystent mówi."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Głośność, klucze AI i serwer lokalny",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Głośność odpowiedzi",
+    "s8_volume_bullets": [
+      "Domyślnie głośność jest ustawiona na maksimum: głośnik zegarka Garmin jest mały.",
+      "Gdy asystent mówi: <strong>UP</strong> / <strong>DOWN</strong> na zegarku, co przełącza kolejno Cicho, Normalnie, Głośno.",
+      "Albo w ustawieniach: <strong>Głośność odpowiedzi</strong>."
+    ],
+    "s8_h3_keys": "Klucze AI",
+    "s8_keys_bullets": [
+      "Potrzebujesz co najmniej jednego klucza, który rozumie mowę: Google Gemini, Groq lub OpenAI.",
+      "Aby usłyszeć odpowiedź na głos, potrzebujesz klucza OpenAI lub Google Gemini.",
+      "Klucz wpisuje się w ustawieniach aplikacji. Pozostaje Twój: ten poradnik nigdy go nie wymaga."
+    ],
+    "s8_h3_url": "Adres URL zgodny z OpenAI (serwer lokalny)",
+    "s8_url_bullets": [
+      "Ustawienie zaawansowane <strong>Adres URL zgodny z OpenAI</strong>: na przykład <code>http://192.168.1.10:11434/v1</code> dla Ollama albo adres Twojego LiteLLM / LocalAI.",
+      "Wypełnij także pole klucza OpenAI: wystarczy dowolna wartość, którą akceptuje Twój serwer.",
+      "Przekaźnik (relay) nie ma dostępu do prywatnego adresu w Twojej sieci. Aby wszystko zostało lokalnie, uruchom przekaźnik również we własnej sieci albo udostępnij serwer za tunelem HTTPS."
+    ],
+    "back_home": "← Wróć na stronę główną",
+    "privacy": "Prywatność",
+    "footer": "Voxwrist nie jest powiązany z Garmin, OpenAI, Anthropic ani Meta. Garmin, fēnix, Forerunner, Venu i Connect IQ są znakami towarowymi Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Prywatność",
+    "h1": "Prywatność",
+    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · przekaźnik 2.5 · 10 listopada 2026",
+    "h2_principles": "Zasady",
+    "principles_p": "Używasz własnych kluczy AI. Przekaźnik Voxwrist tylko przekazuje dane dalej: nigdy nie zapisuje na dysku nagrań, tekstów, kluczy ani danych uwierzytelniających i nie przechowuje logów dostępu (tylko krótkotrwałe, anonimowe wpisy techniczne: czasy trwania, rozmiary, użyty model; bez adresu IP, identyfikatora ani treści). Bez kont, reklam, trackerów, analityki i odsprzedaży danych.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Nagranie</strong>: rejestrowane tylko po naciśnięciu START, wysyłane przez telefon (Garmin Connect) do przekaźnika przez HTTPS, przekazywane do transkrypcji usłudze, której klucz został podany (OpenAI, w przeciwnym razie Groq, w przeciwnym razie Google Gemini), a następnie usuwane z pamięci. Przekaźnik sam nigdy nie transkrybuje ani nie przechowuje nagrań.",
+      "<strong>Tekst</strong>: odsyłany na zegarek oraz do wybranego przez Ciebie miejsca docelowego: Twojego <strong>adresu e-mail</strong> (przez naszego dostawcę poczty Brevo), <strong>Notion</strong> lub <strong>Todoist</strong> z Twoim tokenem albo ustawionego przez Ciebie linku. Pozostaje w pamięci najwyżej przez 10 minut, czyli tyle, ile zegarek potrzebuje, by go pobrać.",
+      "<strong>E-mail</strong>: wysyłany wyłącznie na adres ustawiony w ustawieniach zegarka, z dziennym limitem. Każda wiadomość zawiera link do rezygnacji z subskrypcji; jeśli z niego skorzystasz, przekaźnik zachowuje tylko skrót SHA-256 adresu, aby nigdy więcej na niego nie pisać."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Pytanie</strong>: nagranie jest transkrybowane za pomocą Twojego klucza przez OpenAI, w przeciwnym razie Groq, w przeciwnym razie Google Gemini (przy samym kluczu Gemini nagranie trafia do Gemini, który transkrybuje i odpowiada w jednym wywołaniu); tekst jest wysyłany do AI, które odpowiada, z użyciem Twojego klucza: Anthropic Claude, jeśli został wybrany, w przeciwnym razie OpenAI, Google Gemini lub Groq; odpowiedź jest odczytywana na głos przez OpenAI (lub Google Gemini), jeśli masz jeden z tych kluczy, w przeciwnym razie jest tylko wyświetlana jako tekst.",
+      "<strong>Rozmowa</strong>: ostatnie 6 wymian pozostaje w pamięci najwyżej przez 10 minut, aby umożliwić pytania uzupełniające, a następnie jest usuwane. Odpowiedź głosowa jest przechowywana w pamięci najwyżej przez 10 minut.",
+      "<strong>Codzienne podsumowanie</strong>: pogoda pochodzi z zegarka (Garmin) lub, jeśli podasz miasto, z Open-Meteo. Jeśli podasz prywatny link iCal, przekaźnik przy każdym odświeżeniu odczytuje Twój kalendarz na dany dzień, bez jego zapisywania. Jeśli skonfigurujesz skrzynkę IMAP, przekaźnik otwiera ją tylko do odczytu i odczytuje wyłącznie liczbę nieprzeczytanych wiadomości oraz nadawcę i temat 3 najnowszych; nigdy nie czyta treści wiadomości i niczego nie zapisuje. Użyj hasła aplikacji, które można unieważnić.",
+      "<strong>Przypomnienia</strong>: tekst i godzina przypomnienia pozostają na zegarku przy ustawieniu „tylko zegarek”. Przy każdym z miejsc docelowych e-mail („zegarek + e-mail z kalendarzem” lub „tylko e-mail z kalendarzem”) tekst i godzina przypomnienia przechodzą przez przekaźnik, który tworzy plik kalendarza, a następnie przez naszego dostawcę poczty (Brevo), który wysyła go na adres e-mail do przypomnień (lub na adres do notatek, jeśli tamten jest pusty). Przekaźnik przechowuje przypomnienie tylko w trybie tylko e-mail i wyłącznie po to, aby można je było anulować głosem: przestaje je oferować, gdy zadzwoniło, a lista wygasa najpóźniej po 40 dniach. Nic nie jest dodawane do Twojego kalendarza, dopóki nie otworzysz pliku i nie potwierdzisz."
+    ],
+    "h2_common": "Wspólne dla obu aplikacji",
+    "common_bullets": [
+      "<strong>Klucze i dane uwierzytelniające</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): wpisywane w Garmin Connect, przechowywane przez Garmin w ustawieniach aplikacji na Twoim zegarku, wysyłane do przekaźnika z każdym żądaniem i używane wyłącznie do wywołania odpowiedniej usługi w Twoim imieniu.",
+      "<strong>Identyfikator zegarka</strong>: używany wyłącznie do ograniczania liczby żądań (na godzinę/dzień) i do zarezerwowania odpowiedzi tylko dla Ciebie; w pamięci przechowywany jest tylko skrót.",
+      "<strong>Hosting</strong>: Voxwrist Notes oraz Voxwrist Ask do wersji 2.0.2 korzystają z przekaźnika hostowanego przez wydawcę na prywatnym serwerze we Francji, udostępnionego przez Tailscale Funnel. Od Voxwrist Ask 2.0.3 przekaźnik działa w Vercel Inc. (USA), która hostuje również tę stronę, w regionie Paryż (Francja): nagranie pozostaje w pamięci podręcznej do czasu transkrypcji, po czym jest usuwane (najwyżej po 10 minutach); odpowiedź głosowa pozostaje tam najwyżej 10 minut; klucz potrzebny do tego głosu jest przechowywany w postaci zaszyfrowanej najwyżej przez 3 minuty i usuwany, gdy tylko głos jest gotowy. Logi techniczne Vercel zawierają metadane (żądana ścieżka, kod statusu, czas, adres IP), nigdy nagrania, tekstu ani kluczy.",
+      "<strong>Statystyki</strong> (Voxwrist Ask 2.0.3 i nowsze): aby wiedzieć, ile zegarków korzysta z aplikacji, przekaźnik rejestruje najwyżej raz dziennie, że zegarek otworzył aplikację, że ustawiono klucz i że udzielono odpowiedzi na pytanie, w postaci zaszyfrowanego odcisku odnawianego co miesiąc. Nie da się zidentyfikować zegarka ani osoby; nie są przechowywane żadna treść, klucz, adres IP ani dokładna godzina.",
+      "<strong>Podmioty trzecie</strong>, na ich własnych warunkach i tylko wtedy, gdy z nich korzystasz: Vercel (Ask 2.0.3 i nowsze), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (wysyłka e-maili), Notion, Todoist, ntfy.sh (jeśli wybierzesz ntfy), Open-Meteo, usługa stojąca za Twoim własnym linkiem, Twój dostawca kalendarza lub poczty.",
+      "<strong>Plany darmowe</strong>: przy darmowym kluczu Twoje dane przechodzą przez konto założone u danego dostawcy i podlegają jego warunkom. Google zastrzega, że treści wysyłane do bezpłatnego Gemini API mogą być wykorzystywane do ulepszania jego produktów i czytane przez recenzentów, z wyjątkiem użytkowników w EOG, Szwajcarii i Wielkiej Brytanii, do których stosuje się warunki dotyczące danych w usłudze płatnej (<a href=\"https://ai.google.dev/gemini-api/terms\">warunki Gemini API</a>). Groq: <a href=\"https://groq.com/privacy-policy\">polityka prywatności</a>. Unikaj dyktowania informacji wrażliwych z darmowym kluczem."
+    ],
+    "h2_choices": "Twoje wybory",
+    "choices_p": "Usuń klucze w ustawieniach lub odinstaluj aplikację, aby wszystko zatrzymać; oczekujące notatki i przypomnienia są usuwane po odinstalowaniu. Kontakt: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Podyktuj notatkę z nadgarstka dwoma naciśnięciami: START, mów, START. Trafi do Twojej skrzynki.",
+    "notes_long": "Podyktuj notatkę z nadgarstka dwoma naciśnięciami: START, mów, START. Trafi do Twojej skrzynki.\n\nVoxwrist Notes nagrywa Twój głos mikrofonem zegarka, transkrybuje go za pomocą TWOJEGO własnego klucza API (OpenAI albo darmowy klucz Groq lub Google Gemini), pokazuje tekst na zegarku i wysyła go tam, gdzie chcesz:\n• E-mail (domyślnie): wystarczy wpisać swój adres;\n• Notion: nowa strona (lub wiersz bazy danych);\n• Todoist: nowe zadanie;\n• Inne (link): dla zaawansowanych (Zapier, Make, n8n…).\n\nStworzone na nadgarstek: jeden duży przycisk, czytelne stany (gotowe, nagrywanie, wysyłanie, wysłano, błąd z przyczyną i rozwiązaniem), angielski i francuski, bez klawiatury, bez długiego naciskania.\nBez połączenia? Notatka zostaje na zegarku (do 5) i jest wysyłana automatycznie, gdy telefon znów będzie w zasięgu.\n\nUstawienia (aplikacja Garmin Connect › Connect IQ apps › Voxwrist Notes › Ustawienia): jeden klucz do transkrypcji: Groq (za darmo, console.groq.com), Google Gemini (za darmo, aistudio.google.com) lub OpenAI (około 0,006 $ za minutę nagrania), miejsce docelowe, Twój adres e-mail albo token Notion + link do strony albo token Todoist, język, maksymalny czas nagrania.\n\nKażdy e-mail zawiera link do rezygnacji z subskrypcji. Nagrania, teksty i klucze nigdy nie są przechowywane przez przekaźnik Voxwrist. Bez konta, bez reklam, bez trackerów.\nWymaga zegarka Garmin z mikrofonem (Connect IQ 6.0.3+) sparowanego z aplikacją Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "Głosowy asystent AI na nadgarstku: zadawaj dowolne pytania, słuchaj odpowiedzi i sprawdzaj e-maile, kalendarz i pogodę.",
+    "ask_long": "Głosowy asystent AI na nadgarstku: zadawaj dowolne pytania, słuchaj odpowiedzi i sprawdzaj e-maile, kalendarz i pogodę.\n\nNaciśnij START, mów, naciśnij START: odpowiedź pojawia się na ekranie i jest odczytywana na głos (z kluczem OpenAI lub Gemini).\n\nCO ROBI VOXWRIST ASK\n• Głosowy asystent AI: zadaj dowolne pytanie głosem, otrzymaj odpowiedź na ekranie i na głos.\n• Codzienne podsumowanie przy uruchomieniu: pogoda w Twoim mieście, pozostałe na dziś wydarzenia z kalendarza, liczba nieprzeczytanych e-maili z ostatnimi nadawcami i tematami.\n• Przypomnienia głosowe: \"przypomnij mi o 18:00, że mam zadzwonić do Pawła\". Trzy miejsca docelowe: tylko zegarek, zegarek + e-mail z kalendarzem (.ics) albo tylko e-mail z kalendarzem. Adres e-mail do przypomnień ustawia się w Garmin Connect (domyślnie adres do notatek) i potwierdza raz za pomocą linku wysłanego e-mailem. Przenoś lub anuluj głosem, także w trybie e-mail; jeśli nie można wysłać e-maila, przypomnienie zostaje na zegarku. Przypomnienie ustawione na bardzo bliski termin może zadzwonić do 5 minut później: to limit Garmin dla aplikacji działających w tle.\n• Pytania uzupełniające: pytaj dalej (\"a jutro?\") bez powtarzania się.\n• Animowana kula, która słucha, myśli i mówi; nadaj jej imię i kolor (Aurore, Lagon, Braise).\n• Maksymalnie 2 naciśnięcia, bez klawiatury, bez długiego naciskania.\n\nDZIAŁA Z TWOIMI E-MAILAMI, KALENDARZEM I POGODĄ\nUstawienia opcjonalne (aplikacja Garmin Connect › Connect IQ apps › Voxwrist Ask › Ustawienia):\n• Pogoda: wpisz swoje miasto (na przykład Paryż).\n• Kalendarz: wklej prywatny link iCal swojego Kalendarza Google, iCloud lub kalendarza Outlook.\n• E-mail: Twój adres i hasło aplikacji (dostęp IMAP tylko do odczytu). Działa z Gmail, iCloud, Yahoo, Orange i Free. Poczta Outlook/Hotmail nie jest obsługiwana.\n\nTWÓJ KLUCZ AI, DARMOWY LUB PŁATNY\n• Google Gemini: za darmo (aistudio.google.com), odpowiedzi i głos, gdy jest dostępny.\n• Groq: za darmo (console.groq.com), odpowiedzi na ekranie.\n• OpenAI: najlepszy głos, kilka groszy dziennie.\n• Anthropic Claude: do odpowiedzi, z kluczem Gemini, Groq lub OpenAI do rozpoznawania Twojego głosu.\nBez klucza OpenAI lub Gemini odpowiedzi są wyświetlane, a nie odczytywane.\n\nPRYWATNOŚĆ\n• Nagrania, teksty i klucze nigdy nie są przechowywane przez przekaźnik Voxwrist.\n• Skrzynka pocztowa jest tylko do odczytu. Przypomnienia: jeśli wybierzesz któreś z miejsc docelowych e-mail, przez przekaźnik i naszą usługę wysyłki przechodzą tylko tekst i godzina przypomnienia; nic nie jest dodawane do Twojego kalendarza, dopóki nie otworzysz pliku i nie potwierdzisz.\n• Bez konta, bez reklam.\n\nWymaga zegarka Garmin z mikrofonem, sparowanego z aplikacją Garmin Connect."
+  }
+}
