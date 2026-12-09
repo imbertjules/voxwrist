@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — suara anda, pembantu AI anda, di pergelangan tangan (Garmin)",
+    "meta_description": "Voxwrist Notes: sebut nota anda, dan terima nota itu melalui e-mel, Notion atau Todoist. Voxwrist Ask: pembantu AI anda di pergelangan tangan, menjawab dengan lantang, lengkap dengan ringkasan harian dan peringatan. Percuma, dengan kunci AI anda sendiri.",
+    "lang_switch": "Français",
+    "hero_tagline": "Dua aplikasi percuma untuk jam Garmin yang mempunyai mikrofon. Dua tekanan, tanpa papan kekunci. Dengan kunci AI anda sendiri.",
+    "ask_title": "Voxwrist Ask — pembantu AI anda, di pergelangan tangan",
+    "ask_img1_alt": "Pembantu AI",
+    "ask_img2_alt": "Ringkasan harian",
+    "ask_img3_alt": "Jawapan",
+    "ask_bullets": [
+      "START, tanya soalan anda, START: pembantu AI menjawab <strong>dengan lantang dan pada skrin</strong>. Teruskan bertanya: “esok pula?”.",
+      "<strong>Ringkasan harian</strong>: cuaca, acara akan datang (pautan iCal peribadi daripada kalendar anda), e-mel belum dibaca (alamat anda + kod akses mel pilihan, baca sahaja).",
+      "<strong>Peringatan suara</strong>: “ingatkan saya pada pukul 6 petang untuk menelefon Paul” — pada jam sahaja, pada jam + e-mel kalendar, atau melalui e-mel sahaja.",
+      "Orb beranimasi yang mendengar, berfikir dan bercakap; pilih nama dan warnanya. Anda bebas memilih kunci AI: dengan kunci OpenAI (atau Google Gemini), jawapan dibacakan dengan lantang; dengan kunci lain (Groq percuma, Anthropic Claude), jawapan dipaparkan pada skrin."
+    ],
+    "ask_guide_prefix": "<strong>Panduan peringatan</strong>",
+    "ask_guide_suffix": "— cipta, ubah dan batalkan peringatan melalui suara, dan sebab peringatan mungkin tiba lewat beberapa minit.",
+    "notes_title": "Voxwrist Notes — sebut nota, dan ia terus masuk ke peti masuk anda",
+    "notes_img1_alt": "Sedia",
+    "notes_img2_alt": "Merakam",
+    "notes_img3_alt": "Dihantar",
+    "notes_bullets": [
+      "START, bercakap (sehingga 2 minit), START. Teks dipaparkan dan dihantar ke <strong>e-mel anda</strong> (lalai), <strong>Notion</strong> atau <strong>Todoist</strong>.",
+      "Apabila luar talian, nota menunggu pada jam (maksimum 5) dan dihantar apabila telefon kembali bersambung."
+    ],
+    "install_title": "Pemasangan",
+    "install_steps": [
+      "Pasang aplikasi daripada Connect IQ Store.",
+      "Cipta kunci AI: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (jawapan bersuara; anda membayar OpenAI terus: beberapa sen), atau kunci percuma daripada <a href=\"https://console.groq.com/keys\">Groq</a> atau <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Aplikasi Garmin Connect › jam anda › Connect IQ Apps › aplikasi berkenaan › Tetapan: tampal kunci; untuk Notes, alamat e-mel anda (atau Notion / Todoist). Tiada apa-apa untuk ditaip pada jam, tiada pelayan untuk dipasang."
+    ],
+    "compat": "Keserasian: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Dasar privasi",
+    "privacy_suffix": "— audio, teks mahupun kunci anda tidak disimpan.",
+    "contact": "Hubungi kami",
+    "footer": "Voxwrist tidak bersekutu dengan Garmin, OpenAI, Anthropic atau Meta. Garmin, fēnix, Forerunner, Venu dan Connect IQ ialah tanda dagangan Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Panduan peringatan",
+    "meta_description": "Panduan peringatan Voxwrist Ask: cipta, ubah dan batalkan peringatan melalui suara pada jam Garmin anda, tiga destinasi (jam, e-mel, kedua-duanya), had 5 minit dan apa yang berlaku apabila e-mel tidak tiba.",
+    "h1": "Panduan peringatan",
+    "subtitle": "Voxwrist Ask · cipta, ubah dan batalkan peringatan melalui suara pada jam Garmin anda.",
+    "sections": [
+      {
+        "h2": "1. Cipta peringatan melalui suara",
+        "paragraphs": [
+          "Buka Voxwrist Ask pada jam anda. Tekan <strong>START</strong>, sebut peringatan anda, kemudian tekan <strong>START</strong> sekali lagi. Dua tekanan sahaja, itu sahaja — tanpa papan kekunci.",
+          "Contoh: “<em>Ingatkan saya pada pukul 6&nbsp;petang untuk menelefon Paul</em>”.",
+          "Jam memaparkan pengesahan serta-merta. Peringatan itu kemudian berbunyi pada masa yang anda minta. Ia menyimpan sehingga 8 peringatan yang belum berbunyi; selebihnya, yang paling lama akan dibuang."
+        ]
+      },
+      {
+        "h2": "2. Tiga destinasi peringatan",
+        "paragraphs": [
+          "Dalam tetapan, <strong>Peringatan suara</strong> menawarkan tiga pilihan:",
+          "Fail kalendar itu ialah fail kecil yang dilampirkan pada e-mel: anda membukanya, kalendar anda terbuka, anda mengesahkan, dan acara ditambahkan. Anda yang membuat keputusan pada ketika itu. Tiada penyegerakan automatik dan tiada pautan kekal dengan mana-mana kalendar tertentu: fail ini berfungsi dengan kalendar yang sudah anda gunakan."
+        ],
+        "bullets": [
+          "<strong>Jam sahaja</strong> (lalai): peringatan kekal pada jam dan berbunyi di pergelangan tangan anda.",
+          "<strong>Jam + e-mel kalendar (.ics)</strong>: ia berbunyi pada jam <em>dan</em> sebuah e-mel tiba kepada anda bersama fail kalendar untuk dibuka.",
+          "<strong>E-mel kalendar sahaja (.ics)</strong>: tiada apa-apa berbunyi pada jam, semuanya melalui e-mel. Jika mesej tidak dapat dihantar (tiada alamat, atau penghantaran ditolak), peringatan kekal pada jam: ia tidak pernah hilang secara senyap."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. Alamat e-mel peringatan",
+        "paragraphs": [
+          "Tetapan <strong>Alamat e-mel peringatan</strong> ialah peti masuk yang menerima fail kalendar. Biarkan kosong untuk menggunakan <strong>alamat e-mel nota</strong>, iaitu yang digunakan untuk ringkasan harian: itulah pilihan sandaran yang dimaksudkan.",
+          "Kod akses mel tidak diperlukan untuk menerima peringatan: alamat sahaja sudah mencukupi. Kod itu hanya digunakan untuk membaca e-mel anda yang belum dibaca dalam ringkasan harian.",
+          "Kali pertama sesuatu alamat perlu menerima peringatan, ia akan mendapat e-mel pengesahan terlebih dahulu: buka pautan di dalamnya, sah selama 30&nbsp;minit. Selagi anda belum berbuat demikian, tiada peringatan dihantar ke alamat itu dan peringatan kekal pada jam; jam kemudian memberitahu anda supaya membuka pautan yang anda terima. Menukar alamat akan melalui pengesahan ini sekali lagi.",
+          "Apabila peringatan dicipta, jam memberitahu anda apa yang berlaku: e-mel telah dihantar, atau sebab ia tidak dihantar. Anda tidak perlu meneka."
+        ]
+      },
+      {
+        "h2": "4. Mengapa peringatan boleh tiba lewat beberapa minit",
+        "paragraphs": [
+          "Ini ialah peraturan Garmin, bukan pilihan pembantu. Untuk menjimatkan bateri, jam Garmin tidak membenarkan aplikasi bangun di latar belakang pada bila-bila masa: ia hanya membenarkannya kira-kira sekali setiap 5&nbsp;minit.",
+          "Dalam praktiknya:",
+          "Untuk peringatan yang kurang daripada 5&nbsp;minit lagi, aplikasi memberitahu anda: “<em>Kurang 5&nbsp;min: mungkin berbunyi lewat sehingga 5&nbsp;min</em>”. Untuk perkara penting, sediakan sedikit ruang masa."
+        ],
+        "bullets": [
+          "Aplikasi masih terbuka pada skrin: peringatan tiba dalam beberapa saat.",
+          "Aplikasi ditutup: jam bangun mengikut jadualnya sendiri, dan peringatan mungkin berbunyi lewat sehingga 5&nbsp;minit."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Ubah atau batalkan peringatan",
+        "paragraphs": [
+          "Tidak perlu membatalkan dan bermula semula. Cuma sebut apa yang anda mahu sekarang: “<em>Ingatkan saya pada pukul 7&nbsp;malam sebaliknya untuk menelefon Paul</em>”. Peringatan dialihkan ke masa baharu, tidak pernah digandakan; dalam mod e-mel, acara kalendar dikemas kini dan bukannya dicipta semula.",
+          "Untuk membuang satu peringatan: “<em>Batalkan peringatan untuk menelefon Paul</em>”. Untuk mengosongkan semuanya sekali gus: “<em>Batalkan semua peringatan saya</em>”. Pembatalan memerlukan jam yang dikemas kini: jika jam anda belum menerima versi terkini aplikasi, kemas kininya dahulu.",
+          "Dalam mod <strong>e-mel sahaja</strong>, jam tidak menyimpan apa-apa: perkhidmatan Voxwrist mengingati peringatan itu supaya ia boleh dibatalkan melalui suara. Ia berhenti menawarkannya setelah ia berbunyi, dan senarai itu dipadam selepas 40 hari paling lama. Kalendar anda kemudian menerima pembatalan untuk acara itu; jika kalendar anda tidak mengendalikan pembatalan jemputan, padamkan acara itu secara manual."
+        ]
+      },
+      {
+        "h2": "6. Jika e-mel tidak tiba",
+        "paragraphs": [
+          "Peringatan melalui e-mel boleh gagal: alamat tiada, alamat ditolak, had penghantaran harian dicapai, perkhidmatan e-mel tidak tersedia seketika, atau fail kalendar tidak dapat dibina.",
+          "Dalam setiap kes, peringatan kekal pada jam, dan jam memaparkan “<em>Peringatan disimpan</em>” bersama sebabnya dalam bahasa yang mudah. Betulkan alamat dalam tetapan: peringatan yang sudah disimpan masih akan berbunyi di pergelangan tangan anda."
+        ]
+      },
+      {
+        "h2": "7. Di mana untuk mencari tetapan",
+        "paragraphs": [
+          "Dalam aplikasi Garmin Connect pada telefon anda: <strong>jam anda</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Tetapan</strong>.",
+          "Tiada apa-apa untuk ditaip pada jam."
+        ],
+        "bullets": [
+          "<strong>Peringatan suara</strong> dan <strong>Alamat e-mel peringatan</strong>: panduan ini.",
+          "<strong>Alamat e-mel anda</strong> dan kod aksesnya: ringkasan harian (baca sahaja), dan sandaran peringatan.",
+          "<strong>Kunci AI</strong>: kunci anda sendiri, OpenAI, Google Gemini atau Groq (dua yang terakhir percuma).",
+          "<strong>Kelantangan jawapan</strong>: di sini, atau dengan UP / DOWN semasa pembantu bercakap."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Kelantangan, kunci AI dan pelayan setempat",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Kelantangan jawapan",
+    "s8_volume_bullets": [
+      "Kelantangan berada pada tahap maksimum secara lalai: pembesar suara jam Garmin adalah kecil.",
+      "Semasa pembantu bercakap: <strong>UP</strong> / <strong>DOWN</strong> pada jam, bertukar antara Perlahan, Biasa, Kuat.",
+      "Atau dalam tetapan: <strong>Kelantangan jawapan</strong>."
+    ],
+    "s8_h3_keys": "Kunci AI",
+    "s8_keys_bullets": [
+      "Anda memerlukan sekurang-kurangnya satu kunci yang memahami pertuturan: Google Gemini, Groq atau OpenAI.",
+      "Untuk mendengar jawapan dibacakan dengan lantang, anda memerlukan kunci OpenAI atau Google Gemini.",
+      "Kunci dimasukkan dalam tetapan aplikasi. Ia kekal milik anda: panduan ini tidak pernah meminta kunci."
+    ],
+    "s8_h3_url": "URL serasi OpenAI (pelayan setempat)",
+    "s8_url_bullets": [
+      "Tetapan lanjutan <strong>URL serasi OpenAI</strong>: contohnya <code>http://192.168.1.10:11434/v1</code> untuk Ollama, atau alamat LiteLLM / LocalAI anda.",
+      "Isikan juga medan kunci OpenAI: sebarang nilai yang diterima pelayan anda sudah memadai.",
+      "Geganti (relay) tidak dapat mencapai alamat persendirian dalam rangkaian anda. Untuk kekal setempat, jalankan geganti pada rangkaian anda juga, atau dedahkan pelayan anda di belakang terowong HTTPS."
+    ],
+    "back_home": "← Kembali ke laman utama",
+    "privacy": "Privasi",
+    "footer": "Voxwrist tidak bersekutu dengan Garmin, OpenAI, Anthropic atau Meta. Garmin, fēnix, Forerunner, Venu dan Connect IQ ialah tanda dagangan Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Privasi",
+    "h1": "Privasi",
+    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · geganti 2.5 · 10 November 2026",
+    "h2_principles": "Prinsip",
+    "principles_p": "Anda membawa kunci AI anda sendiri. Geganti (relay) Voxwrist hanya memajukan data: ia tidak pernah menulis audio, teks, kunci atau bukti kelayakan ke cakera dan tidak menyimpan log akses (hanya baris teknikal tanpa nama yang berumur pendek: tempoh, saiz, model yang digunakan; tiada IP, pengecam atau kandungan). Tiada akaun, iklan, penjejak, analitik atau penjualan semula.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Audio</strong>: dirakam hanya apabila anda menekan START, dihantar melalui telefon anda (Garmin Connect) ke geganti melalui HTTPS, diserahkan untuk transkripsi kepada perkhidmatan yang kuncinya anda berikan (OpenAI, jika tiada Groq, jika tiada Google Gemini), kemudian dibuang daripada memori. Geganti tidak pernah mentranskripsi atau menyimpan audio sendiri.",
+      "<strong>Teks</strong>: dihantar semula ke jam dan ke destinasi pilihan anda: <strong>alamat e-mel</strong> anda (melalui penyedia e-mel kami, Brevo), <strong>Notion</strong> atau <strong>Todoist</strong> dengan token anda, atau pautan yang anda tetapkan. Ia kekal dalam memori selama 10 minit paling lama, iaitu masa untuk jam mengambilnya.",
+      "<strong>E-mel</strong>: dihantar hanya ke alamat yang ditetapkan dalam tetapan jam anda, dengan had harian. Setiap mesej mengandungi pautan berhenti melanggan; jika anda menggunakannya, geganti hanya menyimpan cincangan SHA-256 alamat itu supaya ia tidak akan menulis kepadanya lagi."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Soalan</strong>: audio ditranskripsi dengan kunci anda oleh OpenAI, jika tiada Groq, jika tiada Google Gemini (dengan hanya kunci Gemini, audio dihantar ke Gemini, yang mentranskripsi dan menjawab dalam satu panggilan); teks dihantar kepada AI yang menjawab, dengan kunci anda: Anthropic Claude jika anda memilihnya, jika tidak OpenAI, Google Gemini atau Groq; jawapan dibacakan dengan lantang oleh OpenAI (atau Google Gemini) jika anda mempunyai salah satu kunci itu, jika tidak ia hanya dipaparkan sebagai teks.",
+      "<strong>Perbualan</strong>: 6 giliran terakhir kekal dalam memori selama 10 minit paling lama untuk membolehkan soalan susulan, kemudian dipadam. Jawapan bersuara disimpan dalam memori selama 10 minit paling lama.",
+      "<strong>Ringkasan harian</strong>: cuaca datang daripada jam (Garmin) atau, jika anda memasukkan nama bandar, daripada Open-Meteo. Jika anda menyediakan pautan iCal peribadi, geganti membaca kalendar anda untuk hari itu pada setiap muat semula, tanpa menyimpannya. Jika anda mengkonfigurasi peti mel IMAP, geganti membukanya secara baca sahaja dan hanya membaca bilangan mesej belum dibaca serta pengirim dan subjek 3 mesej terkini; ia tidak pernah membaca isi mesej dan tidak menyimpan apa-apa. Gunakan kata laluan aplikasi yang boleh dibatalkan.",
+      "<strong>Peringatan</strong>: teks dan masa peringatan kekal pada jam dengan tetapan “jam sahaja”. Dengan mana-mana destinasi e-mel (“jam + e-mel kalendar” atau “e-mel kalendar sahaja”), teks dan masa peringatan melalui geganti, yang membina fail kalendar, dan kemudian melalui penyedia e-mel kami (Brevo), yang menghantarnya ke alamat e-mel peringatan (atau alamat nota jika alamat itu kosong). Geganti menyimpan peringatan hanya dalam mod e-mel sahaja, dan hanya supaya ia boleh dibatalkan melalui suara: ia berhenti menawarkannya setelah ia berbunyi, dan senarai itu tamat tempoh selepas 40 hari paling lama. Tiada apa-apa ditambahkan ke kalendar anda melainkan anda membuka fail itu dan mengesahkan."
+    ],
+    "h2_common": "Sama untuk kedua-dua aplikasi",
+    "common_bullets": [
+      "<strong>Kunci dan bukti kelayakan</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): dimasukkan dalam Garmin Connect, disimpan oleh Garmin dalam tetapan aplikasi pada jam anda, dihantar ke geganti bersama setiap permintaan dan digunakan hanya untuk memanggil perkhidmatan berkenaan bagi pihak anda.",
+      "<strong>Pengecam jam</strong>: digunakan hanya untuk pengehadan kadar (permintaan sejam/sehari) dan untuk menempah jawapan anda khusus untuk anda; hanya cincangan disimpan dalam memori.",
+      "<strong>Pengehosan</strong>: Voxwrist Notes dan Voxwrist Ask sehingga 2.0.2 menggunakan geganti yang dihoskan oleh penerbit pada pelayan peribadi di Perancis, didedahkan melalui Tailscale Funnel. Sejak Voxwrist Ask 2.0.3, geganti berjalan di Vercel Inc. (AS), yang turut menghoskan tapak ini, di rantau Paris (Perancis): audio kekal dalam cache sementara sehingga ia ditranskripsi, kemudian dipadam (10 minit paling lama); jawapan bersuara kekal di sana 10 minit paling lama; kunci yang diperlukan untuk suara itu disimpan dalam bentuk disulitkan selama 3 minit paling lama dan dipadam sebaik sahaja suara siap. Log teknikal Vercel menyimpan metadata (laluan yang diminta, kod status, masa, alamat IP), tidak pernah audio, teks atau kunci.",
+      "<strong>Statistik</strong> (Voxwrist Ask 2.0.3 dan lebih baharu): untuk mengetahui berapa banyak jam menggunakan aplikasi, geganti merekodkan paling banyak sekali sehari bahawa sebuah jam membuka aplikasi, bahawa kunci telah ditetapkan dan bahawa soalan telah dijawab, sebagai cap jari tersulit yang diperbaharui setiap bulan. Jam atau individu tidak dapat dikenal pasti; tiada kandungan, kunci, alamat IP atau masa tepat disimpan.",
+      "<strong>Pihak ketiga</strong>, di bawah terma mereka sendiri dan hanya apabila anda menggunakannya: Vercel (Ask 2.0.3 dan lebih baharu), OpenAI, Anthropic, Groq, Google (API Gemini), Brevo (penghantaran e-mel), Notion, Todoist, ntfy.sh (jika anda memilih ntfy), Open-Meteo, perkhidmatan di sebalik pautan anda sendiri, penyedia kalendar atau e-mel anda.",
+      "<strong>Peringkat percuma</strong>: dengan kunci percuma, data anda melalui akaun yang anda buka dengan penyedia itu dan tertakluk kepada termanya. Google menyatakan bahawa kandungan yang dihantar ke API Gemini tanpa bayaran boleh digunakan untuk menambah baik produknya dan dibaca oleh penyemak manusia, kecuali bagi pengguna di EEA, Switzerland dan UK, yang tertakluk kepada terma data perkhidmatan berbayar (<a href=\"https://ai.google.dev/gemini-api/terms\">terma API Gemini</a>). Groq: <a href=\"https://groq.com/privacy-policy\">dasar privasi</a>. Elakkan menyebut maklumat sensitif dengan kunci percuma."
+    ],
+    "h2_choices": "Pilihan anda",
+    "choices_p": "Padamkan kunci dalam tetapan atau nyahpasang aplikasi untuk menghentikan segala-galanya; nota dan peringatan yang belum selesai dipadam apabila anda menyahpasang. Hubungi: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Sebut nota dari pergelangan tangan anda dengan dua tekanan: START, bercakap, START. Nota terus masuk ke peti masuk anda.",
+    "notes_long": "Sebut nota dari pergelangan tangan anda dengan dua tekanan: START, bercakap, START. Nota terus masuk ke peti masuk anda.\n\nVoxwrist Notes merakam suara anda dengan mikrofon jam, mentranskripsikannya menggunakan kunci API ANDA sendiri (OpenAI, atau kunci Groq atau Google Gemini percuma), memaparkan teks pada jam dan menghantarnya ke tempat yang anda mahu:\n• E-mel (lalai): cukup masukkan alamat anda;\n• Notion: halaman baharu (atau baris pangkalan data);\n• Todoist: tugasan baharu;\n• Lain-lain (pautan): untuk pengguna mahir (Zapier, Make, n8n…).\n\nDibina untuk pergelangan tangan: satu butang besar, keadaan yang jelas (sedia, merakam, menghantar, dihantar, ralat dengan punca dan cara membetulkannya), bahasa Inggeris dan Perancis, tanpa papan kekunci, tanpa tekan lama.\nTiada talian? Nota disimpan pada jam (sehingga 5) dan dihantar secara automatik apabila telefon kembali bersambung.\n\nTetapan (aplikasi Garmin Connect › Connect IQ apps › Voxwrist Notes › Tetapan): satu kunci transkripsi: Groq (percuma, console.groq.com), Google Gemini (percuma, aistudio.google.com) atau OpenAI (kira-kira $0.006 seminit audio), destinasi, alamat e-mel anda atau token Notion + pautan halaman atau token Todoist, bahasa, tempoh maksimum.\n\nSetiap e-mel mempunyai pautan berhenti melanggan. Audio, teks dan kunci tidak pernah disimpan oleh geganti Voxwrist. Tiada akaun, tiada iklan, tiada penjejak.\nMemerlukan jam Garmin yang mempunyai mikrofon (Connect IQ 6.0.3+) yang dipasangkan dengan aplikasi Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "Pembantu suara AI di pergelangan tangan anda: tanya apa sahaja, dengar jawapannya, dan semak e-mel, kalendar serta cuaca anda.",
+    "ask_long": "Pembantu suara AI di pergelangan tangan anda: tanya apa sahaja, dengar jawapannya, dan semak e-mel, kalendar serta cuaca anda.\n\nTekan START, bercakap, tekan START: jawapan muncul pada skrin dan dibacakan dengan lantang (dengan kunci OpenAI atau Gemini).\n\nAPA YANG VOXWRIST ASK BOLEH LAKUKAN\n• Pembantu suara AI: tanya sebarang soalan melalui suara, dapatkan jawapan pada skrin dan dengan lantang.\n• Ringkasan harian semasa dilancarkan: cuaca untuk bandar anda, baki acara kalendar hari ini, bilangan e-mel belum dibaca bersama pengirim dan subjek terkini.\n• Peringatan suara: \"ingatkan saya pada pukul 6 petang untuk menelefon Paul\". Tiga destinasi: jam sahaja, jam + e-mel kalendar (.ics), atau e-mel kalendar sahaja. Alamat e-mel peringatan ditetapkan dalam Garmin Connect (alamat nota secara lalai) dan disahkan sekali melalui pautan yang dihantar melalui e-mel. Alihkan atau batalkan melalui suara, termasuk dalam mod e-mel; jika e-mel tidak dapat dihantar, peringatan kekal pada jam. Peringatan yang dijadualkan terlalu hampir mungkin berbunyi lewat sehingga 5 minit: itulah had Garmin untuk aplikasi latar belakang.\n• Soalan susulan: teruskan bertanya (\"esok pula?\") tanpa mengulang diri anda.\n• Orb beranimasi yang mendengar, berfikir dan bercakap; beri nama dan warna kepadanya (Aurore, Lagon, Braise).\n• Maksimum 2 tekanan, tanpa papan kekunci, tanpa tekan lama.\n\nBERFUNGSI DENGAN E-MEL, KALENDAR DAN CUACA ANDA\nTetapan pilihan (aplikasi Garmin Connect › Connect IQ apps › Voxwrist Ask › Tetapan):\n• Cuaca: masukkan bandar anda (contohnya Paris).\n• Kalendar: tampal pautan iCal peribadi untuk Google Calendar, iCloud atau kalendar Outlook anda.\n• E-mel: alamat anda dan kata laluan aplikasi (akses IMAP baca sahaja). Berfungsi dengan Gmail, iCloud, Yahoo, Orange dan Free. Mel Outlook/Hotmail tidak disokong.\n\nKUNCI AI ANDA, PERCUMA ATAU BERBAYAR\n• Google Gemini: percuma (aistudio.google.com), jawapan, dan suara apabila tersedia.\n• Groq: percuma (console.groq.com), jawapan pada skrin.\n• OpenAI: suara terbaik, beberapa sen sehari.\n• Anthropic Claude: untuk jawapan, dengan kunci Gemini, Groq atau OpenAI untuk memahami suara anda.\nTanpa kunci OpenAI atau Gemini, jawapan dipaparkan, tidak dibacakan.\n\nPRIVASI\n• Audio, teks dan kunci tidak pernah disimpan oleh geganti Voxwrist.\n• Peti mel adalah baca sahaja. Peringatan: jika anda memilih mana-mana destinasi e-mel, hanya teks dan masa peringatan melalui geganti dan perkhidmatan penghantaran kami; tiada apa-apa ditambahkan ke kalendar anda melainkan anda membuka fail itu dan mengesahkan.\n• Tiada akaun, tiada iklan.\n\nMemerlukan jam Garmin yang mempunyai mikrofon, dipasangkan dengan aplikasi Garmin Connect."
+  }
+}

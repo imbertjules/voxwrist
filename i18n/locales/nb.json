@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — stemmen din, AI-assistenten din, på håndleddet (Garmin)",
+    "meta_description": "Voxwrist Notes: snakk inn, og få notatet på e-post, i Notion eller i Todoist. Voxwrist Ask: AI-assistenten din på håndleddet, som svarer høyt, med daglig oppsummering og påminnelser. Gratis, med din egen AI-nøkkel.",
+    "lang_switch": "Français",
+    "hero_tagline": "To gratis apper for Garmin-klokker med mikrofon. To trykk, uten tastatur. Med din egen AI-nøkkel.",
+    "ask_title": "Voxwrist Ask — AI-assistenten din, på håndleddet",
+    "ask_img1_alt": "AI-assistent",
+    "ask_img2_alt": "Daglig oppsummering",
+    "ask_img3_alt": "Svar",
+    "ask_bullets": [
+      "START, still spørsmålet ditt, START: AI-assistenten svarer <strong>høyt og på skjermen</strong>. Bare fortsett: «og i morgen?».",
+      "<strong>Daglig oppsummering</strong>: vær, kommende avtaler (privat iCal-lenke fra kalenderen din), uleste e-poster (adressen din + en valgfri tilgangskode for e-posten, skrivebeskyttet).",
+      "<strong>Talepåminnelser</strong>: «minn meg på kl. 18 om å ringe Paul» — bare på klokken, på klokken + en kalender-e-post, eller bare på e-post.",
+      "En animert kule som lytter, tenker og snakker; velg navn og farge selv. Du velger selv AI-nøkkel: med en OpenAI-nøkkel (eller Google Gemini) leses svaret opp høyt; med en annen nøkkel (gratis Groq, Anthropic Claude) vises det på skjermen."
+    ],
+    "ask_guide_prefix": "<strong>Veiledning for påminnelser</strong>",
+    "ask_guide_suffix": "— opprett, endre og avbryt en påminnelse med stemmen, og hvorfor en påminnelse kan komme noen minutter for sent.",
+    "notes_title": "Voxwrist Notes — snakk inn, så havner det i innboksen din",
+    "notes_img1_alt": "Klar",
+    "notes_img2_alt": "Tar opp",
+    "notes_img3_alt": "Sendt",
+    "notes_bullets": [
+      "START, snakk (opptil 2 minutter), START. Teksten vises og sendes til <strong>e-posten din</strong> (standard), <strong>Notion</strong> eller <strong>Todoist</strong>.",
+      "Uten nett venter notatet på klokken (maks. 5) og sendes når telefonen er tilbake."
+    ],
+    "install_title": "Installasjon",
+    "install_steps": [
+      "Installer appen fra Connect IQ Store.",
+      "Opprett en AI-nøkkel: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (talesvar; du betaler OpenAI direkte: noen få øre), eller en gratis nøkkel fra <a href=\"https://console.groq.com/keys\">Groq</a> eller <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Garmin Connect-appen › klokken din › Connect IQ Apps › appen › Innstillinger: lim inn nøkkelen; for Notes, e-postadressen din (eller Notion / Todoist). Ingenting å skrive inn på klokken, ingen server å installere."
+    ],
+    "compat": "Kompatibilitet: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Personvernerklæring",
+    "privacy_suffix": "— verken lyden, tekstene eller nøklene dine lagres.",
+    "contact": "Kontakt",
+    "footer": "Voxwrist er ikke tilknyttet Garmin, OpenAI, Anthropic eller Meta. Garmin, fēnix, Forerunner, Venu og Connect IQ er varemerker tilhørende Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Veiledning for påminnelser",
+    "meta_description": "Veiledning for påminnelser i Voxwrist Ask: opprett, endre og avbryt en påminnelse med stemmen på Garmin-klokken din, de tre mottakerne (klokke, e-post, begge), grensen på 5 minutter og hva som skjer når e-posten ikke kommer frem.",
+    "h1": "Veiledning for påminnelser",
+    "subtitle": "Voxwrist Ask · opprett, endre og avbryt en påminnelse med stemmen på Garmin-klokken din.",
+    "sections": [
+      {
+        "h2": "1. Opprett en påminnelse med stemmen",
+        "paragraphs": [
+          "Åpne Voxwrist Ask på klokken. Trykk på <strong>START</strong>, si påminnelsen din, og trykk på <strong>START</strong> igjen. To trykk, det er alt — uten tastatur.",
+          "Eksempel: «<em>Minn meg på kl.&nbsp;18 om å ringe Paul</em>».",
+          "Klokken viser en bekreftelse med en gang. Påminnelsen ringer så til tiden du ba om. Den rommer opptil 8 ventende påminnelser; utover det fjernes de eldste."
+        ]
+      },
+      {
+        "h2": "2. De tre mottakerne for påminnelser",
+        "paragraphs": [
+          "I innstillingene gir <strong>Talepåminnelser</strong> deg tre valg:",
+          "Kalenderfilen er en liten fil som er vedlagt e-posten: du åpner den, kalenderen din åpnes, du bekrefter, og avtalen legges til. Du bestemmer det i øyeblikket. Det er ingen automatisk synkronisering og ingen fast kobling til en bestemt kalender: filen fungerer med kalenderen du allerede bruker."
+        ],
+        "bullets": [
+          "<strong>Bare klokke</strong> (standard): påminnelsen blir på klokken og ringer på håndleddet ditt.",
+          "<strong>Klokke + kalender-e-post (.ics)</strong>: den ringer på klokken <em>og</em> du får en e-post med en kalenderfil du kan åpne.",
+          "<strong>Bare kalender-e-post (.ics)</strong>: ingenting ringer på klokken, alt går via e-post. Hvis meldingen ikke kan sendes (ingen adresse, eller sendingen avvises), blir påminnelsen på klokken: den går aldri tapt i det stille."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. E-postadressen for påminnelser",
+        "paragraphs": [
+          "Innstillingen <strong>E-postadresse for påminnelser</strong> er innboksen som mottar kalenderfilen. La den stå tom for å bruke <strong>e-postadressen for notater</strong>, den som brukes til den daglige oppsummeringen: det er den tiltenkte reserveløsningen.",
+          "Du trenger ikke en tilgangskode for e-post for å motta en påminnelse: en adresse er nok. Koden brukes bare til å lese de uleste e-postene dine i den daglige oppsummeringen.",
+          "Første gang en adresse skal motta en påminnelse, får den først en bekreftelses-e-post: åpne lenken i den, gyldig i 30&nbsp;minutter. Inntil du gjør det, sendes ingen påminnelse til den adressen, og påminnelsen blir på klokken; klokken ber deg da åpne lenken du har fått. Hvis du bytter adresse, må den bekreftes på nytt.",
+          "Når påminnelsen er opprettet, forteller klokken deg hva som skjedde: e-posten ble sendt, eller hvorfor den ikke ble det. Du trenger aldri å gjette."
+        ]
+      },
+      {
+        "h2": "4. Hvorfor en påminnelse kan komme noen minutter for sent",
+        "paragraphs": [
+          "Dette er en Garmin-regel, ikke et valg assistenten har tatt. For å spare batteri lar ikke en Garmin-klokke en app våkne i bakgrunnen når den vil: det tillates bare omtrent hvert 5.&nbsp;minutt.",
+          "I praksis:",
+          "For en påminnelse som er mindre enn 5&nbsp;minutter unna, sier appen fra: «<em>Under 5&nbsp;min: kan ringe opptil 5&nbsp;min for sent</em>». Hvis det er viktig, bør du legge inn en liten margin."
+        ],
+        "bullets": [
+          "Appen er fortsatt åpen på skjermen: påminnelsen kommer i løpet av noen sekunder.",
+          "Appen er lukket: klokken våkner etter sin egen timeplan, og påminnelsen kan ringe opptil 5&nbsp;minutter for sent."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Endre eller avbryte en påminnelse",
+        "paragraphs": [
+          "Du trenger ikke å avbryte og begynne på nytt. Si bare hva du vil nå: «<em>Minn meg heller på kl.&nbsp;19 om å ringe Paul</em>». Påminnelsen flyttes til det nye tidspunktet og blir aldri duplisert; i e-postmodus oppdateres kalenderavtalen i stedet for å opprettes på nytt.",
+          "For å fjerne én påminnelse: «<em>Avbryt påminnelsen om å ringe Paul</em>». For å fjerne alle på en gang: «<em>Avbryt alle påminnelsene mine</em>». Avbryting krever en oppdatert klokke: hvis klokken din ikke har fått den nyeste versjonen av appen ennå, må du oppdatere den først.",
+          "I modusen <strong>bare e-post</strong> lagrer ikke klokken noe: Voxwrist-tjenesten husker påminnelsen slik at den kan avbrytes med stemmen. Den slutter å tilby den når den har ringt, og listen er borte etter høyst 40 dager. Kalenderen din får da en avlysning for den avtalen; hvis kalenderen din ikke håndterer avlysning av invitasjoner, sletter du avtalen manuelt."
+        ]
+      },
+      {
+        "h2": "6. Hvis e-posten ikke kommer frem",
+        "paragraphs": [
+          "En e-postpåminnelse kan mislykkes: manglende adresse, avvist adresse, daglig sendegrense nådd, e-posttjenesten midlertidig utilgjengelig, eller en kalenderfil som ikke kan bygges.",
+          "I alle tilfeller blir påminnelsen på klokken, og klokken viser «<em>Påminnelse beholdt</em>» med årsaken i klartekst. Rett opp adressen i innstillingene: påminnelsen som allerede er lagret, vil fortsatt ringe på håndleddet ditt."
+        ]
+      },
+      {
+        "h2": "7. Hvor du finner innstillingene",
+        "paragraphs": [
+          "I Garmin Connect-appen på telefonen: <strong>klokken din</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Innstillinger</strong>.",
+          "Ingenting å skrive inn på klokken."
+        ],
+        "bullets": [
+          "<strong>Talepåminnelser</strong> og <strong>E-postadresse for påminnelser</strong>: denne veiledningen.",
+          "<strong>E-postadressen din</strong> og tilgangskoden til den: den daglige oppsummeringen (skrivebeskyttet) og reserveløsningen for påminnelser.",
+          "<strong>AI-nøkkel</strong>: din egen, OpenAI, Google Gemini eller Groq (de to siste er gratis).",
+          "<strong>Svarvolum</strong>: her, eller med UP / DOWN mens assistenten snakker."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Volum, AI-nøkler og lokal server",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Svarvolum",
+    "s8_volume_bullets": [
+      "Volumet er på maksimum som standard: høyttaleren i en Garmin-klokke er liten.",
+      "Mens assistenten snakker: <strong>UP</strong> / <strong>DOWN</strong> på klokken, som går gjennom Lavt, Normalt og Høyt.",
+      "Eller i innstillingene: <strong>Svarvolum</strong>."
+    ],
+    "s8_h3_keys": "AI-nøkler",
+    "s8_keys_bullets": [
+      "Du trenger minst én nøkkel som forstår tale: Google Gemini, Groq eller OpenAI.",
+      "For å høre svaret lest opp høyt trenger du en OpenAI- eller Google Gemini-nøkkel.",
+      "Nøkkelen skrives inn i appens innstillinger. Den forblir din: denne veiledningen ber aldri om en."
+    ],
+    "s8_h3_url": "OpenAI-kompatibel URL (lokal server)",
+    "s8_url_bullets": [
+      "Avansert innstilling <strong>OpenAI-kompatibel URL</strong>: for eksempel <code>http://192.168.1.10:11434/v1</code> for Ollama, eller adressen til LiteLLM / LocalAI.",
+      "Fyll også ut feltet for OpenAI-nøkkel: en hvilken som helst verdi serveren din godtar, fungerer.",
+      "Reléet kan ikke nå en privat adresse på nettverket ditt. For å holde alt lokalt kan du kjøre reléet på nettverket ditt også, eller eksponere serveren din bak en HTTPS-tunnel."
+    ],
+    "back_home": "← Tilbake til forsiden",
+    "privacy": "Personvern",
+    "footer": "Voxwrist er ikke tilknyttet Garmin, OpenAI, Anthropic eller Meta. Garmin, fēnix, Forerunner, Venu og Connect IQ er varemerker tilhørende Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Personvern",
+    "h1": "Personvern",
+    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relé 2.5 · 10. november 2026",
+    "h2_principles": "Prinsipper",
+    "principles_p": "Du tar med dine egne AI-nøkler. Voxwrist-reléet videresender bare: det skriver aldri lyd, tekster, nøkler eller legitimasjon til disk og beholder ingen tilgangslogger (bare kortvarige, anonyme tekniske linjer: varigheter, størrelser, modell som er brukt; ingen IP, identifikator eller innhold). Ingen kontoer, annonser, sporere, analyse eller videresalg.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Lyd</strong>: tas bare opp når du trykker på START, sendes via telefonen din (Garmin Connect) til reléet over HTTPS, sendes videre til transkribering hos tjenesten du har oppgitt nøkkel for (OpenAI, ellers Groq, ellers Google Gemini), og fjernes deretter fra minnet. Reléet transkriberer eller lagrer aldri lyd selv.",
+      "<strong>Tekst</strong>: sendes tilbake til klokken og til målet du har valgt: <strong>e-postadressen din</strong> (via e-postleverandøren vår Brevo), <strong>Notion</strong> eller <strong>Todoist</strong> med tokenet ditt, eller lenken du har satt opp. Den blir i minnet i høyst 10 minutter, akkurat nok til at klokken rekker å hente den.",
+      "<strong>E-post</strong>: sendes bare til adressen som er satt i klokkeinnstillingene dine, med en daglig grense. Hver melding inneholder en lenke for avmelding; hvis du bruker den, beholder reléet bare en SHA-256-hash av adressen slik at det aldri skriver til den igjen."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Spørsmål</strong>: lyden transkriberes med nøkkelen din av OpenAI, ellers Groq, ellers Google Gemini (med bare en Gemini-nøkkel går lyden til Gemini, som transkriberer og svarer i ett kall); teksten sendes til AI-en som svarer, med nøkkelen din: Anthropic Claude hvis du har valgt den, ellers OpenAI, Google Gemini eller Groq; svaret leses opp høyt av OpenAI (eller Google Gemini) hvis du har en av de nøklene, ellers vises det bare som tekst.",
+      "<strong>Samtale</strong>: de siste 6 replikkene blir i minnet i høyst 10 minutter for å gjøre oppfølgingsspørsmål mulig, og slettes deretter. Det talte svaret blir i minnet i høyst 10 minutter.",
+      "<strong>Daglig oppsummering</strong>: været kommer fra klokken (Garmin) eller, hvis du oppgir en by, fra Open-Meteo. Hvis du oppgir en privat iCal-lenke, leser reléet kalenderen din for dagen ved hver oppdatering, uten å lagre den. Hvis du setter opp en IMAP-postboks, åpner reléet den skrivebeskyttet og leser bare antall uleste meldinger samt avsender og emne for de 3 nyeste; det leser aldri meldingsteksten og lagrer ingenting. Bruk et app-passord som kan tilbakekalles.",
+      "<strong>Påminnelser</strong>: påminnelsens tekst og tidspunkt blir på klokken med innstillingen «bare klokke». Med en av e-postmottakerne («klokke + kalender-e-post» eller «bare kalender-e-post») går påminnelsens tekst og tidspunkt gjennom reléet, som bygger kalenderfilen, og deretter gjennom e-postleverandøren vår (Brevo), som sender den til e-postadressen for påminnelser (eller notatadressen hvis den er tom). Reléet beholder en påminnelse bare i modusen bare e-post, og bare slik at den kan avbrytes med stemmen: det slutter å tilby den når den har ringt, og listen utløper etter høyst 40 dager. Ingenting legges til i kalenderen din med mindre du åpner filen og bekrefter."
+    ],
+    "h2_common": "Felles for begge appene",
+    "common_bullets": [
+      "<strong>Nøkler og legitimasjon</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): skrives inn i Garmin Connect, lagres av Garmin i appinnstillingene på klokken din, sendes til reléet sammen med hver forespørsel og brukes bare til å kalle den aktuelle tjenesten på dine vegne.",
+      "<strong>Klokkeidentifikator</strong>: brukes bare til hastighetsbegrensning (forespørsler per time/dag) og til å reservere svarene dine for deg; bare en hash lagres i minnet.",
+      "<strong>Hosting</strong>: Voxwrist Notes og Voxwrist Ask til og med 2.0.2 bruker reléet som utgiveren hoster på en privat server i Frankrike, eksponert via Tailscale Funnel. Fra og med Voxwrist Ask 2.0.3 kjører reléet hos Vercel Inc. (USA), som også hoster dette nettstedet, i Paris-regionen (Frankrike): lyden blir i en midlertidig hurtigbuffer til den er transkribert, og slettes deretter (høyst 10 minutter); det talte svaret blir der i høyst 10 minutter; nøkkelen som trengs til den stemmen, lagres kryptert i høyst 3 minutter og slettes så snart stemmen er klar. Vercels tekniske logger beholder metadata (forespurt sti, statuskode, tidspunkt, IP-adresse), aldri lyden, teksten eller nøklene.",
+      "<strong>Statistikk</strong> (Voxwrist Ask 2.0.3 og senere): for å vite hvor mange klokker som bruker appen, registrerer reléet høyst én gang om dagen at en klokke har åpnet appen, at en nøkkel er satt og at et spørsmål er besvart, som et kryptert fingeravtrykk som fornyes hver måned. Klokken eller personen kan ikke identifiseres; verken innhold, nøkkel, IP-adresse eller nøyaktig tidspunkt lagres.",
+      "<strong>Tredjeparter</strong>, under sine egne vilkår og bare når du bruker dem: Vercel (Ask 2.0.3 og senere), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (sending av e-post), Notion, Todoist, ntfy.sh (hvis du velger ntfy), Open-Meteo, tjenesten bak din egen lenke, kalender- eller e-postleverandøren din.",
+      "<strong>Gratisnivåer</strong>: med en gratis nøkkel går dataene dine gjennom kontoen du har opprettet hos den leverandøren og følger leverandørens vilkår. Google oppgir at innhold som sendes til den ubetalte Gemini API-en, kan brukes til å forbedre produktene deres og leses av menneskelige gjennomgangspersoner, unntatt for brukere i EØS, Sveits og Storbritannia, hvor databestemmelsene for den betalte tjenesten gjelder (<a href=\"https://ai.google.dev/gemini-api/terms\">vilkår for Gemini API</a>). Groq: <a href=\"https://groq.com/privacy-policy\">personvernerklæring</a>. Unngå å diktere sensitiv informasjon med en gratis nøkkel."
+    ],
+    "h2_choices": "Dine valg",
+    "choices_p": "Slett nøklene i innstillingene eller avinstaller appen for å stanse alt; ventende notater og påminnelser slettes når du avinstallerer. Kontakt: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Snakk inn et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.",
+    "notes_long": "Snakk inn et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.\n\nVoxwrist Notes tar opp stemmen din med klokkens mikrofon, får den transkribert med DIN egen API-nøkkel (OpenAI, eller en gratis Groq- eller Google Gemini-nøkkel), viser teksten på klokken og sender den dit du vil:\n• E-post (standard): skriv bare inn adressen din;\n• Notion: en ny side (eller databaserad);\n• Todoist: en ny oppgave;\n• Annet (lenke): for avanserte brukere (Zapier, Make, n8n …).\n\nLaget for håndleddet: én stor knapp, tydelige tilstander (klar, tar opp, sender, sendt, feil med årsak og løsning), engelsk og fransk, uten tastatur, uten langt trykk.\nUten nett? Notatet blir på klokken (opptil 5) og sendes automatisk når telefonen er tilbake.\n\nInnstillinger (Garmin Connect-appen › Connect IQ apps › Voxwrist Notes › Innstillinger): én transkripsjonsnøkkel: Groq (gratis, console.groq.com), Google Gemini (gratis, aistudio.google.com) eller OpenAI (omtrent $0,006 per lydminutt), mål, e-postadressen din eller Notion-token + sidelenke eller Todoist-token, språk, maksimal varighet.\n\nHver e-post har en lenke for avmelding. Lyd, tekst og nøkler lagres aldri av Voxwrist-reléet. Ingen konto, ingen annonser, ingen sporere.\nKrever en Garmin-klokke med mikrofon (Connect IQ 6.0.3+) som er paret med Garmin Connect-appen.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "AI-stemmeassistent på håndleddet: spør om hva som helst, hør svaret, og sjekk e-post, kalender og vær.",
+    "ask_long": "AI-stemmeassistent på håndleddet: spør om hva som helst, hør svaret, og sjekk e-post, kalender og vær.\n\nTrykk START, snakk, trykk START: svaret vises på skjermen og leses opp høyt (med en OpenAI- eller Gemini-nøkkel).\n\nDET VOXWRIST ASK GJØR\n• AI-stemmeassistent: still et hvilket som helst spørsmål med stemmen, og få svaret på skjermen og høyt.\n• Daglig oppsummering ved oppstart: været for byen din, dagens gjenstående kalenderavtaler, antall uleste e-poster med de siste avsenderne og emnene.\n• Talepåminnelser: \"minn meg på kl. 18 om å ringe Paul\". Tre mottakere: bare klokke, klokke + kalender-e-post (.ics), eller bare kalender-e-post. E-postadressen for påminnelser settes i Garmin Connect (notatadressen som standard) og bekreftes én gang via en lenke som sendes på e-post. Flytt eller avbryt med stemmen, også i e-postmodus; hvis e-posten ikke kan sendes, blir påminnelsen på klokken. En påminnelse som skal ringe snart, kan ringe opptil 5 minutter for sent: det er Garmins grense for bakgrunnsapper.\n• Oppfølgingsspørsmål: fortsett (\"og i morgen?\") uten å gjenta deg selv.\n• En animert kule som lytter, tenker og snakker; gi den et navn og en farge (Aurore, Lagon, Braise).\n• Maks. 2 trykk, uten tastatur, uten langt trykk.\n\nFUNGERER MED E-POST, KALENDER OG VÆR\nValgfrie innstillinger (Garmin Connect-appen › Connect IQ apps › Voxwrist Ask › Innstillinger):\n• Vær: skriv inn byen din (for eksempel Paris).\n• Kalender: lim inn den private iCal-lenken til Google Kalender, iCloud eller Outlook-kalenderen din.\n• E-post: adressen din og et app-passord (skrivebeskyttet IMAP-tilgang). Fungerer med Gmail, iCloud, Yahoo, Orange og Free. Outlook/Hotmail-e-post støttes ikke.\n\nDIN AI-NØKKEL, GRATIS ELLER BETALT\n• Google Gemini: gratis (aistudio.google.com), svar, og tale når det er tilgjengelig.\n• Groq: gratis (console.groq.com), svar på skjermen.\n• OpenAI: best tale, noen få øre om dagen.\n• Anthropic Claude: for svar, med en Gemini-, Groq- eller OpenAI-nøkkel for å forstå stemmen din.\nUten en OpenAI- eller Gemini-nøkkel vises svarene, de leses ikke opp.\n\nPERSONVERN\n• Lyd, tekster og nøkler lagres aldri av Voxwrist-reléet.\n• Postboksen er skrivebeskyttet. Påminnelser: hvis du velger en av e-postmottakerne, går bare påminnelsens tekst og tidspunkt gjennom reléet og sendetjenesten vår; ingenting legges til i kalenderen din med mindre du åpner filen og bekrefter.\n• Ingen konto, ingen annonser.\n\nKrever en Garmin-klokke med mikrofon, paret med Garmin Connect-appen."
+  }
+}

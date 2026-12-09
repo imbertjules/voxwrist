@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — deine Stimme, dein KI-Assistent, am Handgelenk (Garmin)",
+    "meta_description": "Voxwrist Notes: diktieren und die Notiz per E-Mail, Notion oder Todoist erhalten. Voxwrist Ask: dein KI-Assistent am Handgelenk, der laut antwortet, mit Tagesüberblick und Erinnerungen. Kostenlos, mit deinem eigenen KI-Schlüssel.",
+    "lang_switch": "Français",
+    "hero_tagline": "Zwei kostenlose Apps für Garmin-Uhren mit Mikrofon. Zwei Tastendrücke, keine Tastatur. Mit deinem eigenen KI-Schlüssel.",
+    "ask_title": "Voxwrist Ask — dein KI-Assistent am Handgelenk",
+    "ask_img1_alt": "KI-Assistent",
+    "ask_img2_alt": "Tagesüberblick",
+    "ask_img3_alt": "Antwort",
+    "ask_bullets": [
+      "START, Frage stellen, START: Der KI-Assistent antwortet <strong>laut und auf dem Display</strong>. Frag einfach weiter: „und morgen?“.",
+      "<strong>Tagesüberblick</strong>: Wetter, anstehende Termine (privater iCal-Link deines Kalenders), ungelesene E-Mails (deine Adresse + optional ein Zugangscode für das Postfach, nur lesend).",
+      "<strong>Sprach-Erinnerungen</strong>: „Erinnere mich um 18 Uhr daran, Paul anzurufen“ — nur auf der Uhr, auf der Uhr + per Kalender-E-Mail oder nur per E-Mail.",
+      "Eine animierte Kugel, die zuhört, nachdenkt und spricht; Name und Farbe wählst du selbst. Du entscheidest, welchen KI-Schlüssel du nutzt: Mit einem OpenAI-Schlüssel (oder Google Gemini) wird die Antwort laut vorgelesen; mit einem anderen Schlüssel (kostenloses Groq, Anthropic Claude) erscheint sie auf dem Display."
+    ],
+    "ask_guide_prefix": "<strong>Erinnerungs-Leitfaden</strong>",
+    "ask_guide_suffix": "— eine Erinnerung per Sprache erstellen, ändern und löschen, und warum sie manchmal ein paar Minuten zu spät kommt.",
+    "notes_title": "Voxwrist Notes — diktieren, und die Notiz landet in deinem Postfach",
+    "notes_img1_alt": "Bereit",
+    "notes_img2_alt": "Aufnahme",
+    "notes_img3_alt": "Gesendet",
+    "notes_bullets": [
+      "START, sprechen (bis zu 2 Minuten), START. Der Text wird angezeigt und an <strong>deine E-Mail-Adresse</strong> (Standard), an <strong>Notion</strong> oder <strong>Todoist</strong> gesendet.",
+      "Ohne Verbindung wartet die Notiz auf der Uhr (maximal 5) und wird gesendet, sobald das Smartphone wieder erreichbar ist."
+    ],
+    "install_title": "Installation",
+    "install_steps": [
+      "Installiere die App aus dem Connect IQ Store.",
+      "Erstelle einen KI-Schlüssel: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (gesprochene Antworten; du bezahlst OpenAI direkt: ein paar Cent) oder einen kostenlosen von <a href=\"https://console.groq.com/keys\">Groq</a> oder <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Garmin-Connect-App › deine Uhr › Connect IQ Apps › die App › Einstellungen: Füge den Schlüssel ein; für Notes außerdem deine E-Mail-Adresse (oder Notion / Todoist). Auf der Uhr musst du nichts eintippen, und du brauchst keinen Server zu installieren."
+    ],
+    "compat": "Kompatibilität: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Datenschutzerklärung",
+    "privacy_suffix": "— weder das Audio noch die Texte noch deine Schlüssel werden gespeichert.",
+    "contact": "Kontakt",
+    "footer": "Voxwrist steht in keiner Verbindung zu Garmin, OpenAI, Anthropic oder Meta. Garmin, fēnix, Forerunner, Venu und Connect IQ sind Marken von Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Erinnerungs-Leitfaden",
+    "meta_description": "Erinnerungs-Leitfaden für Voxwrist Ask: eine Erinnerung per Sprache auf deiner Garmin-Uhr erstellen, ändern und löschen, die drei Ziele (Uhr, E-Mail, beides), die 5-Minuten-Grenze und was passiert, wenn die E-Mail nicht ankommt.",
+    "h1": "Erinnerungs-Leitfaden",
+    "subtitle": "Voxwrist Ask · eine Erinnerung per Sprache auf deiner Garmin-Uhr erstellen, ändern und löschen.",
+    "sections": [
+      {
+        "h2": "1. Eine Erinnerung per Sprache erstellen",
+        "paragraphs": [
+          "Öffne Voxwrist Ask auf deiner Uhr. Drücke <strong>START</strong>, sprich deine Erinnerung und drücke noch einmal <strong>START</strong>. Zwei Tastendrücke, mehr nicht — keine Tastatur.",
+          "Beispiel: „<em>Erinnere mich um 18&nbsp;Uhr daran, Paul anzurufen</em>“.",
+          "Die Uhr zeigt sofort eine Bestätigung an. Die Erinnerung klingelt dann zur gewünschten Zeit. Es können bis zu 8 ausstehende Erinnerungen gespeichert werden; darüber hinaus werden die ältesten gelöscht."
+        ]
+      },
+      {
+        "h2": "2. Die drei Ziele für Erinnerungen",
+        "paragraphs": [
+          "In den Einstellungen bietet <strong>Sprach-Erinnerungen</strong> drei Möglichkeiten:",
+          "Diese Kalenderdatei ist eine kleine Datei im Anhang der E-Mail: Du öffnest sie, dein Kalender öffnet sich, du bestätigst, und der Termin wird hinzugefügt. Du entscheidest also erst in diesem Moment. Es gibt keine automatische Synchronisierung und keine feste Verbindung zu einem bestimmten Kalender: Die Datei funktioniert mit dem Kalender, den du ohnehin nutzt."
+        ],
+        "bullets": [
+          "<strong>Nur Uhr</strong> (Standard): Die Erinnerung bleibt auf der Uhr und klingelt an deinem Handgelenk.",
+          "<strong>Uhr + Kalender-E-Mail (.ics)</strong>: Sie klingelt auf der Uhr <em>und</em> du erhältst eine E-Mail mit einer Kalenderdatei zum Öffnen.",
+          "<strong>Nur Kalender-E-Mail (.ics)</strong>: Auf der Uhr klingelt nichts, alles läuft über die E-Mail. Wenn die Nachricht nicht gesendet werden kann (keine Adresse oder Versand abgelehnt), bleibt die Erinnerung auf der Uhr: Sie geht nie stillschweigend verloren."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. Die E-Mail-Adresse für Erinnerungen",
+        "paragraphs": [
+          "Die Einstellung <strong>E-Mail-Adresse für Erinnerungen</strong> ist das Postfach, das die Kalenderdatei erhält. Lass sie leer, um die <strong>E-Mail-Adresse für Notizen</strong> zu verwenden, also die des Tagesüberblicks: Das ist die vorgesehene Ersatzadresse.",
+          "Für den Empfang einer Erinnerung ist kein Zugangscode für das Postfach nötig: Eine Adresse genügt. Der Code wird nur benötigt, um deine ungelesenen E-Mails im Tagesüberblick zu lesen.",
+          "Wenn eine Adresse zum ersten Mal eine Erinnerung erhalten soll, bekommt sie zuerst eine Bestätigungs-E-Mail: Öffne den darin enthaltenen Link, er ist 30&nbsp;Minuten gültig. Bis dahin wird keine Erinnerung an diese Adresse gesendet und die Erinnerung bleibt auf der Uhr; die Uhr weist dich dann darauf hin, den erhaltenen Link zu öffnen. Wenn du die Adresse änderst, ist diese Bestätigung erneut nötig.",
+          "Beim Erstellen der Erinnerung sagt dir die Uhr, was passiert ist: Die E-Mail wurde gesendet oder aus welchem Grund nicht. Du musst nie raten."
+        ]
+      },
+      {
+        "h2": "4. Warum eine Erinnerung ein paar Minuten zu spät kommen kann",
+        "paragraphs": [
+          "Das ist eine Vorgabe von Garmin, keine Entscheidung des Assistenten. Um Akku zu sparen, erlaubt eine Garmin-Uhr einer App nicht, jederzeit im Hintergrund aufzuwachen: Das ist nur etwa alle 5&nbsp;Minuten möglich.",
+          "In der Praxis heißt das:",
+          "Bei einer Erinnerung, die weniger als 5&nbsp;Minuten entfernt ist, weist die App darauf hin: „<em>Unter 5&nbsp;Min.: kann bis zu 5&nbsp;Min. zu spät klingeln</em>“. Plane bei etwas Wichtigem einen kleinen Puffer ein."
+        ],
+        "bullets": [
+          "App noch geöffnet auf dem Display: Die Erinnerung kommt innerhalb weniger Sekunden.",
+          "App geschlossen: Die Uhr wacht nach ihrem eigenen Rhythmus auf, und die Erinnerung kann bis zu 5&nbsp;Minuten zu spät klingeln."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Eine Erinnerung ändern oder löschen",
+        "paragraphs": [
+          "Du musst nicht löschen und neu anfangen. Sag einfach, was du jetzt willst: „<em>Erinnere mich stattdessen um 19&nbsp;Uhr daran, Paul anzurufen</em>“. Die Erinnerung wird auf die neue Uhrzeit verschoben, nie doppelt angelegt; im E-Mail-Modus wird der Kalendertermin aktualisiert statt neu erstellt.",
+          "Um eine einzelne Erinnerung zu entfernen: „<em>Lösche die Erinnerung, Paul anzurufen</em>“. Um alle auf einmal zu löschen: „<em>Lösche alle meine Erinnerungen</em>“. Zum Löschen ist eine aktuelle Uhr-Software nötig: Wenn deine Uhr die neueste Version der App noch nicht erhalten hat, aktualisiere sie zuerst.",
+          "Im Modus <strong>nur E-Mail</strong> speichert die Uhr nichts: Der Voxwrist-Dienst merkt sich die Erinnerung, damit sie per Sprache gelöscht werden kann. Er bietet sie nicht mehr an, sobald sie geklingelt hat, und diese Liste ist nach spätestens 40 Tagen weg. Dein Kalender erhält dann eine Absage für diesen Termin; falls dein Kalender Absagen von Einladungen nicht verarbeitet, lösche den Termin von Hand."
+        ]
+      },
+      {
+        "h2": "6. Wenn die E-Mail nicht ankommt",
+        "paragraphs": [
+          "Eine E-Mail-Erinnerung kann fehlschlagen: fehlende Adresse, abgelehnte Adresse, tägliches Sendelimit erreicht, E-Mail-Dienst kurzzeitig nicht erreichbar oder Kalenderdatei, die sich nicht erstellen lässt.",
+          "In jedem Fall bleibt die Erinnerung auf der Uhr, und die Uhr zeigt „<em>Erinnerung bleibt erhalten</em>“ mit dem Grund in einfachen Worten an. Korrigiere die Adresse in den Einstellungen: Die bereits gespeicherte Erinnerung klingelt trotzdem an deinem Handgelenk."
+        ]
+      },
+      {
+        "h2": "7. Wo du die Einstellungen findest",
+        "paragraphs": [
+          "In der Garmin-Connect-App auf deinem Smartphone: <strong>deine Uhr</strong> › <strong>Connect IQ Apps</strong> › <strong>Voxwrist Ask</strong> › <strong>Einstellungen</strong>.",
+          "Auf der Uhr musst du nichts eintippen."
+        ],
+        "bullets": [
+          "<strong>Sprach-Erinnerungen</strong> und <strong>E-Mail-Adresse für Erinnerungen</strong>: dieser Leitfaden.",
+          "<strong>Deine E-Mail-Adresse</strong> und ihr Zugangscode: der Tagesüberblick (nur lesend) und die Ersatzadresse für Erinnerungen.",
+          "<strong>KI-Schlüssel</strong>: dein eigener, OpenAI, Google Gemini oder Groq (die beiden letzten sind kostenlos).",
+          "<strong>Lautstärke der Antwort</strong>: hier oder mit UP / DOWN, während der Assistent spricht."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Lautstärke, KI-Schlüssel und lokaler Server",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Lautstärke der Antwort",
+    "s8_volume_bullets": [
+      "Die Lautstärke ist standardmäßig auf Maximum eingestellt: Der Lautsprecher einer Garmin-Uhr ist klein.",
+      "Während der Assistent spricht: <strong>UP</strong> / <strong>DOWN</strong> an der Uhr, im Wechsel Leise, Normal, Laut.",
+      "Oder in den Einstellungen: <strong>Lautstärke der Antwort</strong>."
+    ],
+    "s8_h3_keys": "KI-Schlüssel",
+    "s8_keys_bullets": [
+      "Du brauchst mindestens einen Schlüssel, der Sprache versteht: Google Gemini, Groq oder OpenAI.",
+      "Damit die Antwort laut vorgelesen wird, brauchst du einen OpenAI- oder Google-Gemini-Schlüssel.",
+      "Der Schlüssel wird in den Einstellungen der App eingegeben. Er bleibt dein Eigentum: Dieser Leitfaden verlangt nie einen."
+    ],
+    "s8_h3_url": "OpenAI-kompatible URL (lokaler Server)",
+    "s8_url_bullets": [
+      "Erweiterte Einstellung <strong>OpenAI-kompatible URL</strong>: zum Beispiel <code>http://192.168.1.10:11434/v1</code> für Ollama oder die Adresse deines LiteLLM / LocalAI.",
+      "Fülle auch das Feld für den OpenAI-Schlüssel aus: Jeder Wert, den dein Server akzeptiert, ist in Ordnung.",
+      "Das Relay kann keine private Adresse in deinem Netzwerk erreichen. Um alles lokal zu halten, betreibe das Relay ebenfalls in deinem Netzwerk, oder mache deinen Server hinter einem HTTPS-Tunnel erreichbar."
+    ],
+    "back_home": "← Zurück zur Startseite",
+    "privacy": "Datenschutz",
+    "footer": "Voxwrist steht in keiner Verbindung zu Garmin, OpenAI, Anthropic oder Meta. Garmin, fēnix, Forerunner, Venu und Connect IQ sind Marken von Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Datenschutz",
+    "h1": "Datenschutz",
+    "version_line": "Voxwrist Notes 2.1 und Voxwrist Ask 2.0 · Relay 2.5 · 10. November 2026",
+    "h2_principles": "Grundsätze",
+    "principles_p": "Du bringst deine eigenen KI-Schlüssel mit. Das Voxwrist-Relay leitet nur weiter: Es schreibt niemals Audio, Texte, Schlüssel oder Zugangsdaten auf einen Datenträger und führt keine Zugriffsprotokolle (nur kurzlebige, anonyme technische Zeilen: Dauer, Größe, verwendetes Modell; keine IP-Adresse, Kennung oder Inhalte). Keine Konten, keine Werbung, keine Tracker, keine Analysen, kein Weiterverkauf.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Audio</strong>: wird nur aufgenommen, wenn du START drückst, über dein Smartphone (Garmin Connect) per HTTPS an das Relay gesendet, zur Transkription an den Dienst weitergegeben, dessen Schlüssel du angegeben hast (OpenAI, sonst Groq, sonst Google Gemini), und anschließend aus dem Speicher gelöscht. Das Relay transkribiert oder speichert Audio nie selbst.",
+      "<strong>Text</strong>: wird an die Uhr und an das von dir gewählte Ziel zurückgesendet: deine <strong>E-Mail-Adresse</strong> (über unseren E-Mail-Anbieter Brevo), <strong>Notion</strong> oder <strong>Todoist</strong> mit deinem Token oder der von dir festgelegte Link. Er bleibt höchstens 10 Minuten im Speicher, damit die Uhr ihn abrufen kann.",
+      "<strong>E-Mail</strong>: wird nur an die in den Uhr-Einstellungen angegebene Adresse gesendet, mit einem Tageslimit. Jede Nachricht enthält einen Abmeldelink; wenn du ihn nutzt, behält das Relay nur einen SHA-256-Hash der Adresse, damit nie wieder an sie geschrieben wird."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Frage</strong>: Das Audio wird mit deinem Schlüssel von OpenAI transkribiert, sonst von Groq, sonst von Google Gemini (mit nur einem Gemini-Schlüssel geht das Audio an Gemini, das in einem Aufruf transkribiert und antwortet); der Text wird mit deinem Schlüssel an die antwortende KI gesendet: Anthropic Claude, wenn du sie gewählt hast, sonst OpenAI, Google Gemini oder Groq; die Antwort wird von OpenAI (oder Google Gemini) laut vorgelesen, wenn du einen dieser Schlüssel hast, andernfalls wird sie nur als Text angezeigt.",
+      "<strong>Gespräch</strong>: Die letzten 6 Runden bleiben höchstens 10 Minuten im Speicher, um Folgefragen zu ermöglichen, und werden dann gelöscht. Die gesprochene Antwort bleibt höchstens 10 Minuten im Speicher.",
+      "<strong>Tagesüberblick</strong>: Das Wetter kommt von der Uhr (Garmin) oder, wenn du eine Stadt eingibst, von Open-Meteo. Wenn du einen privaten iCal-Link angibst, liest das Relay bei jeder Aktualisierung deinen Kalender für den Tag, ohne ihn zu speichern. Wenn du ein IMAP-Postfach einrichtest, öffnet das Relay es nur lesend und liest ausschließlich die Anzahl ungelesener Nachrichten sowie Absender und Betreff der letzten 3; es liest nie den Nachrichtentext und speichert nichts. Verwende ein widerrufbares App-Passwort.",
+      "<strong>Erinnerungen</strong>: Text und Uhrzeit der Erinnerung bleiben bei der Einstellung „nur Uhr“ auf der Uhr. Bei einem der beiden E-Mail-Ziele („Uhr + Kalender-E-Mail“ oder „nur Kalender-E-Mail“) laufen Text und Uhrzeit der Erinnerung über das Relay, das die Kalenderdatei erstellt, und anschließend über unseren E-Mail-Anbieter (Brevo), der sie an die E-Mail-Adresse für Erinnerungen sendet (oder an die Notizen-Adresse, falls diese leer ist). Das Relay behält eine Erinnerung nur im Modus „nur E-Mail“ und nur, damit sie per Sprache gelöscht werden kann: Es bietet sie nicht mehr an, sobald sie geklingelt hat, und die Liste läuft nach spätestens 40 Tagen ab. Es wird nichts zu deinem Kalender hinzugefügt, solange du die Datei nicht öffnest und bestätigst."
+    ],
+    "h2_common": "Gemeinsam für beide Apps",
+    "common_bullets": [
+      "<strong>Schlüssel und Zugangsdaten</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): werden in Garmin Connect eingegeben, von Garmin in den App-Einstellungen auf deiner Uhr gespeichert, mit jeder Anfrage an das Relay gesendet und nur verwendet, um den jeweiligen Dienst in deinem Auftrag aufzurufen.",
+      "<strong>Uhrenkennung</strong>: wird nur zur Begrenzung der Anfragen (pro Stunde/Tag) und dazu verwendet, deine Antworten für dich zu reservieren; im Speicher wird nur ein Hash behalten.",
+      "<strong>Hosting</strong>: Voxwrist Notes und Voxwrist Ask bis Version 2.0.2 nutzen das vom Herausgeber betriebene Relay auf einem privaten Server in Frankreich, erreichbar über Tailscale Funnel. Seit Voxwrist Ask 2.0.3 läuft das Relay bei Vercel Inc. (USA), die auch diese Website hostet, in der Region Paris (Frankreich): Das Audio bleibt bis zur Transkription in einem temporären Cache und wird dann gelöscht (höchstens 10 Minuten); die gesprochene Antwort bleibt dort höchstens 10 Minuten; der für diese Stimme nötige Schlüssel wird höchstens 3 Minuten verschlüsselt aufbewahrt und gelöscht, sobald die Stimme fertig ist. Die technischen Protokolle von Vercel enthalten Metadaten (angeforderter Pfad, Statuscode, Zeit, IP-Adresse), niemals Audio, Text oder Schlüssel.",
+      "<strong>Statistiken</strong> (Voxwrist Ask ab 2.0.3): Um zu wissen, wie viele Uhren die App nutzen, erfasst das Relay höchstens einmal täglich, dass eine Uhr die App geöffnet hat, dass ein Schlüssel hinterlegt ist und dass eine Frage beantwortet wurde, und zwar als verschlüsselter Fingerabdruck, der jeden Monat erneuert wird. Weder die Uhr noch die Person kann identifiziert werden; es werden weder Inhalte noch Schlüssel, IP-Adressen oder genaue Zeitpunkte gespeichert.",
+      "<strong>Drittanbieter</strong> unter ihren eigenen Bedingungen und nur, wenn du sie nutzt: Vercel (Ask ab 2.0.3), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (E-Mail-Versand), Notion, Todoist, ntfy.sh (wenn du ntfy wählst), Open-Meteo, der Dienst hinter deinem eigenen Link, dein Kalender- oder E-Mail-Anbieter.",
+      "<strong>Kostenlose Tarife</strong>: Mit einem kostenlosen Schlüssel laufen deine Daten über das Konto, das du bei diesem Anbieter eröffnet hast, und unterliegen dessen Bedingungen. Google gibt an, dass an die unbezahlte Gemini API gesendete Inhalte zur Verbesserung seiner Produkte verwendet und von menschlichen Prüfern gelesen werden können, außer für Nutzer im EWR, in der Schweiz und im Vereinigten Königreich, für die die Datenbedingungen des kostenpflichtigen Dienstes gelten (<a href=\"https://ai.google.dev/gemini-api/terms\">Nutzungsbedingungen der Gemini API</a>). Groq: <a href=\"https://groq.com/privacy-policy\">Datenschutzerklärung</a>. Diktiere mit einem kostenlosen Schlüssel keine sensiblen Informationen."
+    ],
+    "h2_choices": "Deine Möglichkeiten",
+    "choices_p": "Lösche die Schlüssel in den Einstellungen oder deinstalliere die App, um alles zu beenden; ausstehende Notizen und Erinnerungen werden beim Deinstallieren gelöscht. Kontakt: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Diktiere eine Notiz vom Handgelenk mit zwei Tastendrücken: START, sprechen, START. Sie landet in deinem Postfach.",
+    "notes_long": "Diktiere eine Notiz vom Handgelenk mit zwei Tastendrücken: START, sprechen, START. Sie landet in deinem Postfach.\n\nVoxwrist Notes nimmt deine Stimme mit dem Mikrofon der Uhr auf, lässt sie mit DEINEM eigenen API-Schlüssel transkribieren (OpenAI oder ein kostenloser Groq- oder Google-Gemini-Schlüssel), zeigt den Text auf der Uhr an und sendet ihn dorthin, wo du ihn haben willst:\n• E-Mail (Standard): Gib einfach deine Adresse ein;\n• Notion: eine neue Seite (oder Datenbankzeile);\n• Todoist: eine neue Aufgabe;\n• Sonstiges (Link): für Power-User (Zapier, Make, n8n …).\n\nFür das Handgelenk gemacht: eine große Taste, klare Zustände (bereit, Aufnahme, Senden, Gesendet, Fehler mit Ursache und Lösung), Englisch und Französisch, keine Tastatur, kein langes Drücken.\nOffline? Die Notiz bleibt auf der Uhr (bis zu 5) und wird automatisch gesendet, sobald das Smartphone wieder erreichbar ist.\n\nEinstellungen (Garmin-Connect-App › Connect IQ Apps › Voxwrist Notes › Einstellungen): ein Transkriptionsschlüssel: Groq (kostenlos, console.groq.com), Google Gemini (kostenlos, aistudio.google.com) oder OpenAI (etwa 0,006 $ pro Audiominute), Ziel, deine E-Mail-Adresse oder Notion-Token + Seitenlink oder Todoist-Token, Sprache, maximale Dauer.\n\nJede E-Mail enthält einen Abmeldelink. Audio, Text und Schlüssel werden vom Voxwrist-Relay nie gespeichert. Kein Konto, keine Werbung, keine Tracker.\nErfordert eine Garmin-Uhr mit Mikrofon (Connect IQ 6.0.3+), gekoppelt mit der Garmin-Connect-App.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "KI-Sprachassistent am Handgelenk: Frag alles, hör die Antwort und prüfe deine E-Mails, deinen Kalender und das Wetter.",
+    "ask_long": "KI-Sprachassistent am Handgelenk: Frag alles, hör die Antwort und prüfe deine E-Mails, deinen Kalender und das Wetter.\n\nDrücke START, sprich, drücke START: Die Antwort erscheint auf dem Display und wird laut vorgelesen (mit einem OpenAI- oder Gemini-Schlüssel).\n\nWAS VOXWRIST ASK KANN\n• KI-Sprachassistent: Stelle jede Frage per Sprache und erhalte die Antwort auf dem Display und laut.\n• Tagesüberblick beim Start: Wetter für deine Stadt, die restlichen Termine von heute, Anzahl ungelesener E-Mails mit den neuesten Absendern und Betreffs.\n• Sprach-Erinnerungen: „Erinnere mich um 18 Uhr daran, Paul anzurufen“. Drei Ziele: nur Uhr, Uhr + Kalender-E-Mail (.ics) oder nur Kalender-E-Mail. Die E-Mail-Adresse für Erinnerungen legst du in Garmin Connect fest (standardmäßig die Notizen-Adresse) und bestätigst sie einmalig über einen Link, der per E-Mail kommt. Verschieben oder löschen geht per Sprache, auch im E-Mail-Modus; wenn die E-Mail nicht gesendet werden kann, bleibt die Erinnerung auf der Uhr. Eine sehr bald fällige Erinnerung kann bis zu 5 Minuten zu spät klingeln: Das ist Garmins Grenze für Hintergrund-Apps.\n• Folgefragen: Frag einfach weiter („und morgen?“), ohne dich zu wiederholen.\n• Eine animierte Kugel, die zuhört, nachdenkt und spricht; gib ihr einen Namen und eine Farbe (Aurore, Lagon, Braise).\n• Maximal 2 Tastendrücke, keine Tastatur, kein langes Drücken.\n\nFUNKTIONIERT MIT DEINEN E-MAILS, DEINEM KALENDER UND DEM WETTER\nOptionale Einstellungen (Garmin-Connect-App › Connect IQ Apps › Voxwrist Ask › Einstellungen):\n• Wetter: Gib deine Stadt ein (zum Beispiel Paris).\n• Kalender: Füge den privaten iCal-Link deines Google-, iCloud- oder Outlook-Kalenders ein.\n• E-Mail: deine Adresse und ein App-Passwort (IMAP-Zugriff, nur lesend). Funktioniert mit Gmail, iCloud, Yahoo, Orange und Free. Outlook-/Hotmail-Postfächer werden nicht unterstützt.\n\nDEIN KI-SCHLÜSSEL, KOSTENLOS ODER KOSTENPFLICHTIG\n• Google Gemini: kostenlos (aistudio.google.com), Antworten und, wenn verfügbar, Stimme.\n• Groq: kostenlos (console.groq.com), Antworten auf dem Display.\n• OpenAI: beste Stimme, ein paar Cent pro Tag.\n• Anthropic Claude: für Antworten, mit einem Gemini-, Groq- oder OpenAI-Schlüssel, der deine Stimme versteht.\nOhne OpenAI- oder Gemini-Schlüssel werden Antworten angezeigt, nicht gesprochen.\n\nDATENSCHUTZ\n• Audio, Texte und Schlüssel werden vom Voxwrist-Relay nie gespeichert.\n• Das Postfach wird nur gelesen. Erinnerungen: Wenn du eines der beiden E-Mail-Ziele wählst, laufen nur Text und Uhrzeit der Erinnerung über das Relay und unseren Versanddienst; es wird nichts zu deinem Kalender hinzugefügt, solange du die Datei nicht öffnest und bestätigst.\n• Kein Konto, keine Werbung.\n\nErfordert eine Garmin-Uhr mit Mikrofon, gekoppelt mit der Garmin-Connect-App."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "index": {
+    "title": "Voxwrist — tvoj glas, tvoj AI-pomočnik, na zapestju (Garmin)",
+    "meta_description": "Voxwrist Notes: narekuj zapisek in ga prejmi po e-pošti, v Notionu ali Todoistu. Voxwrist Ask: tvoj AI-pomočnik na zapestju, ki odgovarja na glas, z dnevnim pregledom in opomniki. Brezplačno, z lastnim AI-ključem.",
+    "lang_switch": "Français",
+    "hero_tagline": "Dve brezplačni aplikaciji za ure Garmin z mikrofonom. Dva pritiska, brez tipkovnice. Z lastnim AI-ključem.",
+    "ask_title": "Voxwrist Ask — tvoj AI-pomočnik, na zapestju",
+    "ask_img1_alt": "AI-pomočnik",
+    "ask_img2_alt": "Dnevni pregled",
+    "ask_img3_alt": "Odgovor",
+    "ask_bullets": [
+      "START, postavi vprašanje, START: AI-pomočnik odgovori <strong>na glas in na zaslonu</strong>. Kar nadaljuj: »pa jutri?«.",
+      "<strong>Dnevni pregled</strong>: vreme, prihajajoči dogodki (zasebna povezava iCal iz tvojega koledarja), neprebrana e-pošta (tvoj naslov + neobvezna dostopna koda za pošto, samo za branje).",
+      "<strong>Glasovni opomniki</strong>: »opomni me ob 18.00, naj pokličem Pavla« — samo na uri, na uri + e-pošta s koledarjem ali samo po e-pošti.",
+      "Animirana krogla, ki posluša, razmišlja in govori; izberi ji ime in barvo. AI-ključ izbereš sam: s ključem OpenAI (ali Google Gemini) se odgovor prebere na glas, z drugim ključem (brezplačni Groq, Anthropic Claude) pa se prikaže na zaslonu."
+    ],
+    "ask_guide_prefix": "<strong>Vodnik po opomnikih</strong>",
+    "ask_guide_suffix": "— ustvarjanje, spreminjanje in preklic opomnika z glasom ter zakaj lahko opomnik zamudi nekaj minut.",
+    "notes_title": "Voxwrist Notes — narekuj zapisek in pristal bo v tvojem nabiralniku",
+    "notes_img1_alt": "Pripravljeno",
+    "notes_img2_alt": "Snemanje",
+    "notes_img3_alt": "Poslano",
+    "notes_bullets": [
+      "START, govori (do 2 minuti), START. Besedilo se prikaže in pošlje na <strong>tvoj e-poštni naslov</strong> (privzeto), v <strong>Notion</strong> ali <strong>Todoist</strong>.",
+      "Brez povezave zapisek počaka na uri (največ 5) in se pošlje, ko je telefon spet na voljo."
+    ],
+    "install_title": "Namestitev",
+    "install_steps": [
+      "Namesti aplikacijo iz trgovine Connect IQ Store.",
+      "Ustvari AI-ključ: <a href=\"https://platform.openai.com/api-keys\">OpenAI</a> (govorjeni odgovori; OpenAI plačaš neposredno: nekaj centov) ali brezplačnega pri <a href=\"https://console.groq.com/keys\">Groq</a> ali <a href=\"https://aistudio.google.com/apikey\">Google Gemini</a>.",
+      "Aplikacija Garmin Connect › tvoja ura › Aplikacije Connect IQ › aplikacija › Nastavitve: prilepi ključ; za Notes svoj e-poštni naslov (ali Notion / Todoist). Na uri ni treba nič tipkati, strežnika ni treba nameščati."
+    ],
+    "compat": "Združljivost: fēnix 8 / 8 Pro / 9, Forerunner 570 / 970, Venu 4 / X1, MARQ 3, D2 Mach 2, Approach S72 (Connect IQ 6.0.3+).",
+    "privacy_link": "Pravilnik o zasebnosti",
+    "privacy_suffix": "— ne shranjujejo se ne zvok, ne besedila, ne tvoji ključi.",
+    "contact": "Stik",
+    "footer": "Voxwrist ni povezan s podjetji Garmin, OpenAI, Anthropic ali Meta. Garmin, fēnix, Forerunner, Venu in Connect IQ so blagovne znamke podjetja Garmin Ltd."
+  },
+  "guide": {
+    "title": "Voxwrist Ask — Vodnik po opomnikih",
+    "meta_description": "Vodnik po opomnikih v aplikaciji Voxwrist Ask: ustvarjanje, spreminjanje in preklic opomnika z glasom na uri Garmin, trije cilji (ura, e-pošta, oboje), omejitev 5 minut in kaj se zgodi, ko e-pošta ne prispe.",
+    "h1": "Vodnik po opomnikih",
+    "subtitle": "Voxwrist Ask · ustvarjanje, spreminjanje in preklic opomnika z glasom na uri Garmin.",
+    "sections": [
+      {
+        "h2": "1. Ustvarjanje opomnika z glasom",
+        "paragraphs": [
+          "Odpri Voxwrist Ask na uri. Pritisni <strong>START</strong>, povej opomnik in znova pritisni <strong>START</strong>. Dva pritiska, to je vse — brez tipkovnice.",
+          "Primer: »<em>Opomni me ob&nbsp;18.00, naj pokličem Pavla</em>«.",
+          "Ura takoj prikaže potrditev. Opomnik nato zazvoni ob uri, ki si jo zahteval. Ura hrani do 8 čakajočih opomnikov; ko jih je več, se najstarejši zavržejo."
+        ]
+      },
+      {
+        "h2": "2. Trije cilji opomnikov",
+        "paragraphs": [
+          "V nastavitvah <strong>Glasovni opomniki</strong> ponujajo tri možnosti:",
+          "Koledarska datoteka je majhna datoteka, priložena e-poštnemu sporočilu: odpreš jo, odpre se tvoj koledar, potrdiš in dogodek se doda. Odločiš se v tistem trenutku. Samodejne sinhronizacije ni in ni trajne povezave z nobenim posebnim koledarjem: datoteka deluje s koledarjem, ki ga že uporabljaš."
+        ],
+        "bullets": [
+          "<strong>Samo ura</strong> (privzeto): opomnik ostane na uri in zazvoni na tvojem zapestju.",
+          "<strong>Ura + e-pošta s koledarjem (.ics)</strong>: zazvoni na uri <em>in</em> prejmeš e-poštno sporočilo s koledarsko datoteko za odpiranje.",
+          "<strong>Samo e-pošta s koledarjem (.ics)</strong>: na uri ne zazvoni nič, vse gre po e-pošti. Če sporočila ni mogoče poslati (ni naslova ali pošiljanje zavrnjeno), opomnik ostane na uri: nikoli se ne izgubi neopazno."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "3. E-poštni naslov za opomnike",
+        "paragraphs": [
+          "Nastavitev <strong>E-poštni naslov za opomnike</strong> je nabiralnik, ki prejme koledarsko datoteko. Pusti jo prazno, če želiš uporabiti <strong>e-poštni naslov za zapiske</strong>, tistega, ki se uporablja za dnevni pregled: to je predvidena nadomestna možnost.",
+          "Za prejem opomnika dostopna koda za pošto ni potrebna: dovolj je naslov. Koda se uporablja le za branje neprebrane e-pošte v dnevnem pregledu.",
+          "Ko mora naslov prvič prejeti opomnik, najprej dobi potrditveno e-poštno sporočilo: odpri povezavo v njem, veljavna je 30&nbsp;minut. Dokler tega ne storiš, se na ta naslov ne pošlje noben opomnik in opomnik ostane na uri; ura ti nato sporoči, naj odpreš prejeto povezavo. Pri spremembi naslova je potrebna ponovna potrditev.",
+          "Ko je opomnik ustvarjen, ti ura pove, kaj se je zgodilo: e-pošta je bila poslana ali pa razlog, zakaj ni bila. Nikoli ti ni treba ugibati."
+        ]
+      },
+      {
+        "h2": "4. Zakaj lahko opomnik zamudi nekaj minut",
+        "paragraphs": [
+          "To je pravilo podjetja Garmin, ne odločitev pomočnika. Za varčevanje z baterijo ura Garmin aplikaciji ne dovoli, da se v ozadju prebudi, kadar koli želi: to dovoli le približno vsakih 5&nbsp;minut.",
+          "V praksi:",
+          "Pri opomniku, ki je oddaljen manj kot 5&nbsp;minut, aplikacija to sporoči: »<em>Manj kot 5&nbsp;min: lahko zazvoni do 5&nbsp;min pozneje</em>«. Pri nečem pomembnem pusti majhno rezervo."
+        ],
+        "bullets": [
+          "Aplikacija je še odprta na zaslonu: opomnik prispe v nekaj sekundah.",
+          "Aplikacija je zaprta: ura se prebudi po svojem urniku in opomnik lahko zazvoni do 5&nbsp;minut pozneje."
+        ],
+        "bullets_after": 2
+      },
+      {
+        "h2": "5. Spreminjanje ali preklic opomnika",
+        "paragraphs": [
+          "Ni treba preklicati in začeti znova. Povej le, kar želiš zdaj: »<em>Raje me opomni ob&nbsp;19.00, naj pokličem Pavla</em>«. Opomnik se premakne na nov čas, nikoli se ne podvoji; v e-poštnem načinu se koledarski dogodek posodobi, ne ustvari se znova.",
+          "Če želiš odstraniti en opomnik: »<em>Prekliči opomnik, da moram poklicati Pavla</em>«. Če jih želiš izbrisati vse naenkrat: »<em>Prekliči vse moje opomnike</em>«. Za preklic mora biti ura posodobljena: če tvoja ura še ni prejela najnovejše različice aplikacije, jo najprej posodobi.",
+          "V načinu <strong>samo e-pošta</strong> ura ne hrani ničesar: storitev Voxwrist si opomnik zapomni, da ga je mogoče preklicati z glasom. Ponujati ga preneha, ko je zazvonil, ta seznam pa se izbriše najpozneje po 40 dneh. Tvoj koledar nato prejme preklic tega dogodka; če tvoj koledar ne obdeluje preklicev vabil, dogodek izbriši ročno."
+        ]
+      },
+      {
+        "h2": "6. Če e-pošta ne prispe",
+        "paragraphs": [
+          "E-poštni opomnik lahko spodleti: manjkajoč naslov, zavrnjen naslov, dosežena dnevna omejitev pošiljanja, kratkotrajno nedostopna e-poštna storitev ali koledarska datoteka, ki je ni mogoče ustvariti.",
+          "V vsakem primeru opomnik ostane na uri, ura pa prikaže »<em>Opomnik ohranjen</em>« z razlogom v preprostih besedah. Popravi naslov v nastavitvah: že shranjeni opomnik ti bo vseeno zazvonil na zapestju."
+        ]
+      },
+      {
+        "h2": "7. Kje najdeš nastavitve",
+        "paragraphs": [
+          "V aplikaciji Garmin Connect v telefonu: <strong>tvoja ura</strong> › <strong>Aplikacije Connect IQ</strong> › <strong>Voxwrist Ask</strong> › <strong>Nastavitve</strong>.",
+          "Na uri ni treba nič tipkati."
+        ],
+        "bullets": [
+          "<strong>Glasovni opomniki</strong> in <strong>E-poštni naslov za opomnike</strong>: ta vodnik.",
+          "<strong>Tvoj e-poštni naslov</strong> in njegova dostopna koda: dnevni pregled (samo branje) in nadomestna možnost za opomnike.",
+          "<strong>AI-ključ</strong>: tvoj lasten, OpenAI, Google Gemini ali Groq (zadnja dva sta brezplačna).",
+          "<strong>Glasnost odgovora</strong>: tukaj ali s tipkama UP / DOWN, medtem ko pomočnik govori."
+        ],
+        "bullets_after": 1
+      },
+      {
+        "h2": "8. Glasnost, AI-ključi in lokalni strežnik",
+        "paragraphs": []
+      }
+    ],
+    "s8_h3_volume": "Glasnost odgovora",
+    "s8_volume_bullets": [
+      "Glasnost je privzeto nastavljena na najvišjo raven: zvočnik ure Garmin je majhen.",
+      "Medtem ko pomočnik govori: <strong>UP</strong> / <strong>DOWN</strong> na uri, ki izmenjuje Tiho, Običajno, Glasno.",
+      "Ali v nastavitvah: <strong>Glasnost odgovora</strong>."
+    ],
+    "s8_h3_keys": "AI-ključi",
+    "s8_keys_bullets": [
+      "Potrebuješ vsaj en ključ, ki razume govor: Google Gemini, Groq ali OpenAI.",
+      "Če želiš odgovor slišati na glas, potrebuješ ključ OpenAI ali Google Gemini.",
+      "Ključ vneseš v nastavitvah aplikacije. Ostane tvoj: ta vodnik ga nikoli ne zahteva."
+    ],
+    "s8_h3_url": "URL, združljiv z OpenAI (lokalni strežnik)",
+    "s8_url_bullets": [
+      "Napredna nastavitev <strong>URL, združljiv z OpenAI</strong>: na primer <code>http://192.168.1.10:11434/v1</code> za Ollamo ali naslov tvojega LiteLLM / LocalAI.",
+      "Izpolni tudi polje za ključ OpenAI: ustrezna je poljubna vrednost, ki jo tvoj strežnik sprejme.",
+      "Posrednik (relay) ne more doseči zasebnega naslova v tvojem omrežju. Če želiš ostati lokalno, zaženi posrednika tudi v svojem omrežju ali pa svoj strežnik izpostavi za tunelom HTTPS."
+    ],
+    "back_home": "← Nazaj na domačo stran",
+    "privacy": "Zasebnost",
+    "footer": "Voxwrist ni povezan s podjetji Garmin, OpenAI, Anthropic ali Meta. Garmin, fēnix, Forerunner, Venu in Connect IQ so blagovne znamke podjetja Garmin Ltd.",
+    "lang_switch": "Français"
+  },
+  "privacy": {
+    "title": "Voxwrist — Zasebnost",
+    "h1": "Zasebnost",
+    "version_line": "Voxwrist Notes 2.1 in Voxwrist Ask 2.0 · posrednik 2.5 · 10. november 2026",
+    "h2_principles": "Načela",
+    "principles_p": "Lastne AI-ključe prineseš ti. Posrednik (relay) Voxwrist samo posreduje: zvoka, besedil, ključev ali poverilnic nikoli ne zapiše na disk in ne vodi dnevnikov dostopa (samo kratkotrajne anonimne tehnične vrstice: trajanje, velikosti, uporabljeni model; brez naslova IP, identifikatorja ali vsebine). Brez računov, oglasov, sledilnikov, analitike in preprodaje.",
+    "h2_notes": "Voxwrist Notes",
+    "notes_bullets": [
+      "<strong>Zvok</strong>: snema se samo, ko pritisneš START, pošlje se prek telefona (Garmin Connect) posredniku po HTTPS, za prepis se posreduje storitvi, katere ključ si vnesel (OpenAI, sicer Groq, sicer Google Gemini), nato pa se izbriše iz pomnilnika. Posrednik zvoka nikoli sam ne prepisuje in ne shranjuje.",
+      "<strong>Besedilo</strong>: pošlje se nazaj na uro in na izbrani cilj: tvoj <strong>e-poštni naslov</strong> (prek našega ponudnika e-pošte Brevo), <strong>Notion</strong> ali <strong>Todoist</strong> z tvojim žetonom ali povezavo, ki si jo nastavil. V pomnilniku ostane največ 10 minut, kolikor ure potrebuje, da ga prevzame.",
+      "<strong>E-pošta</strong>: pošilja se samo na naslov, nastavljen v nastavitvah ure, z dnevno omejitvijo. Vsako sporočilo vsebuje povezavo za odjavo; če jo uporabiš, posrednik obdrži le zgoščeno vrednost SHA-256 naslova, da mu nikoli več ne piše."
+    ],
+    "h2_ask": "Voxwrist Ask",
+    "ask_bullets": [
+      "<strong>Vprašanje</strong>: zvok s tvojim ključem prepiše OpenAI, sicer Groq, sicer Google Gemini (če imaš samo ključ Gemini, gre zvok k Gemini, ki ga prepiše in odgovori v enem klicu); besedilo se s tvojim ključem pošlje AI-ju, ki odgovori: Anthropic Claude, če si ga izbral, sicer OpenAI, Google Gemini ali Groq; odgovor na glas prebere OpenAI (ali Google Gemini), če imaš enega od teh ključev, sicer se prikaže samo kot besedilo.",
+      "<strong>Pogovor</strong>: zadnjih 6 izmenjav ostane v pomnilniku največ 10 minut, da so mogoča dodatna vprašanja, nato se izbrišejo. Govorjeni odgovor se v pomnilniku hrani največ 10 minut.",
+      "<strong>Dnevni pregled</strong>: vreme pride z ure (Garmin) ali, če vneseš mesto, iz storitve Open-Meteo. Če navedeš zasebno povezavo iCal, posrednik ob vsaki osvežitvi prebere tvoj koledar za ta dan, ne da bi ga shranjeval. Če nastaviš nabiralnik IMAP, ga posrednik odpre samo za branje in prebere le število neprebranih sporočil ter pošiljatelja in zadevo zadnjih 3; vsebine sporočil nikoli ne bere in ničesar ne shranjuje. Uporabi geslo aplikacije, ki ga je mogoče preklicati.",
+      "<strong>Opomniki</strong>: besedilo in čas opomnika ostaneta na uri z nastavitvijo »samo ura«. Pri katerem koli e-poštnem cilju (»ura + e-pošta s koledarjem« ali »samo e-pošta s koledarjem«) besedilo in čas opomnika gresta prek posrednika, ki sestavi koledarsko datoteko, nato pa prek našega ponudnika e-pošte (Brevo), ki jo pošlje na e-poštni naslov za opomnike (ali na naslov za zapiske, če je prvi prazen). Posrednik opomnik obdrži samo v načinu samo e-pošta in le zato, da ga je mogoče preklicati z glasom: ponujati ga preneha, ko je zazvonil, seznam pa poteče najpozneje po 40 dneh. V tvoj koledar se ne doda nič, razen če datoteko odpreš in potrdiš."
+    ],
+    "h2_common": "Skupno obema aplikacijama",
+    "common_bullets": [
+      "<strong>Ključi in poverilnice</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): vnesejo se v Garmin Connect, Garmin jih shrani v nastavitvah aplikacije na tvoji uri, z vsako zahtevo se pošljejo posredniku in se uporabijo samo za klic ustrezne storitve v tvojem imenu.",
+      "<strong>Identifikator ure</strong>: uporablja se samo za omejevanje hitrosti (zahteve na uro/dan) in za rezervacijo tvojih odgovorov zate; v pomnilniku se hrani samo zgoščena vrednost.",
+      "<strong>Gostovanje</strong>: Voxwrist Notes in Voxwrist Ask do različice 2.0.2 uporabljata posrednika, ki ga gosti izdajatelj na osebnem strežniku v Franciji, izpostavljenem prek Tailscale Funnel. Od različice Voxwrist Ask 2.0.3 posrednik teče pri podjetju Vercel Inc. (ZDA), ki gosti tudi to spletno mesto, v regiji Pariz (Francija): zvok ostane v začasnem predpomnilniku, dokler ni prepisan, nato se izbriše (največ 10 minut); govorjeni odgovor tam ostane največ 10 minut; ključ, potreben za ta glas, se hrani šifriran največ 3 minute in se izbriše takoj, ko je glas pripravljen. Tehnični dnevniki Vercel hranijo metapodatke (zahtevana pot, statusna koda, čas, naslov IP), nikoli zvoka, besedila ali ključev.",
+      "<strong>Statistika</strong> (Voxwrist Ask 2.0.3 in novejši): da bi vedeli, koliko ur uporablja aplikacijo, posrednik največ enkrat na dan zabeleži, da je ura odprla aplikacijo, da je ključ nastavljen in da je bilo na vprašanje odgovorjeno, in sicer kot šifriran prstni odtis, ki se obnavlja vsak mesec. Ure ali osebe ni mogoče identificirati; ne hrani se nobena vsebina, ključ, naslov IP ali natančen čas.",
+      "<strong>Tretje osebe</strong> po lastnih pogojih in samo, kadar jih uporabljaš: Vercel (Ask 2.0.3 in novejši), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (pošiljanje e-pošte), Notion, Todoist, ntfy.sh (če izbereš ntfy), Open-Meteo, storitev za tvojo lastno povezavo, tvoj ponudnik koledarja ali e-pošte.",
+      "<strong>Brezplačne stopnje</strong>: z brezplačnim ključem tvoji podatki potujejo prek računa, ki si ga odprl pri tem ponudniku, in zanje veljajo njegovi pogoji. Google navaja, da se vsebina, poslana v brezplačni Gemini API, lahko uporablja za izboljšanje njegovih izdelkov in jo lahko berejo človeški pregledovalci, razen za uporabnike v EGP, Švici in Združenem kraljestvu, kjer veljajo pogoji za podatke plačljive storitve (<a href=\"https://ai.google.dev/gemini-api/terms\">pogoji Gemini API</a>). Groq: <a href=\"https://groq.com/privacy-policy\">pravilnik o zasebnosti</a>. Z brezplačnim ključem ne narekuj občutljivih informacij."
+    ],
+    "h2_choices": "Tvoje možnosti",
+    "choices_p": "Za ustavitev vsega izbriši ključe v nastavitvah ali odstrani aplikacijo; čakajoči zapiski in opomniki se ob odstranitvi izbrišejo. Stik: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "lang_switch": "Français"
+  },
+  "store": {
+    "notes_title": "Voxwrist Notes",
+    "notes_short": "Narekuj zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.",
+    "notes_long": "Narekuj zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.\n\nVoxwrist Notes posname tvoj glas z mikrofonom ure, ga da prepisati z TVOJIM lastnim ključem API (OpenAI ali brezplačni ključ Groq ali Google Gemini), prikaže besedilo na uri in ga pošlje, kamor želiš:\n• E-pošta (privzeto): vnesi samo svoj naslov;\n• Notion: nova stran (ali vrstica zbirke podatkov);\n• Todoist: nova naloga;\n• Drugo (povezava): za napredne uporabnike (Zapier, Make, n8n …).\n\nNarejeno za zapestje: en velik gumb, jasna stanja (pripravljeno, snemanje, pošiljanje, poslano, napaka z vzrokom in rešitvijo), angleščina in francoščina, brez tipkovnice, brez dolgega pritiska.\nBrez povezave? Zapisek se hrani na uri (do 5) in se samodejno pošlje, ko je telefon spet na voljo.\n\nNastavitve (aplikacija Garmin Connect › Aplikacije Connect IQ › Voxwrist Notes › Nastavitve): en ključ za prepis: Groq (brezplačno, console.groq.com), Google Gemini (brezplačno, aistudio.google.com) ali OpenAI (približno 0,006 USD na minuto zvoka), cilj, tvoj e-poštni naslov ali žeton Notion + povezava do strani ali žeton Todoist, jezik, največje trajanje.\n\nVsako e-poštno sporočilo ima povezavo za odjavo. Posrednik Voxwrist zvoka, besedil in ključev nikoli ne shranjuje. Brez računa, brez oglasov, brez sledilnikov.\nZahteva uro Garmin z mikrofonom (Connect IQ 6.0.3+), seznanjeno z aplikacijo Garmin Connect.",
+    "ask_title": "Voxwrist Ask",
+    "ask_short": "AI-glasovni pomočnik na zapestju: vprašaj karkoli, poslušaj odgovor ter preveri e-pošto, koledar in vreme.",
+    "ask_long": "AI-glasovni pomočnik na zapestju: vprašaj karkoli, poslušaj odgovor ter preveri e-pošto, koledar in vreme.\n\nPritisni START, govori, pritisni START: odgovor se prikaže na zaslonu in prebere na glas (s ključem OpenAI ali Gemini).\n\nKAJ POČNE VOXWRIST ASK\n• AI-glasovni pomočnik: z glasom postavi katero koli vprašanje in prejmi odgovor na zaslonu in na glas.\n• Dnevni pregled ob zagonu: vreme za tvoje mesto, preostali današnji dogodki v koledarju, število neprebranih e-poštnih sporočil z zadnjimi pošiljatelji in zadevami.\n• Glasovni opomniki: »opomni me ob 18.00, naj pokličem Pavla«. Trije cilji: samo ura, ura + e-pošta s koledarjem (.ics) ali samo e-pošta s koledarjem. E-poštni naslov za opomnike nastaviš v Garmin Connect (privzeto naslov za zapiske) in ga enkrat potrdiš s povezavo, poslano po e-pošti. Premik ali preklic z glasom, tudi v e-poštnem načinu; če e-pošte ni mogoče poslati, opomnik ostane na uri. Opomnik, ki naj bi zazvonil zelo kmalu, lahko zazvoni do 5 minut pozneje: to je Garminova omejitev za aplikacije v ozadju.\n• Dodatna vprašanja: kar nadaljuj (»pa jutri?«), brez ponavljanja.\n• Animirana krogla, ki posluša, razmišlja in govori; daj ji ime in barvo (Aurore, Lagon, Braise).\n• Največ 2 pritiska, brez tipkovnice, brez dolgega pritiska.\n\nDELUJE Z TVOJO E-POŠTO, KOLEDARJEM IN VREMENOM\nNeobvezne nastavitve (aplikacija Garmin Connect › Aplikacije Connect IQ › Voxwrist Ask › Nastavitve):\n• Vreme: vnesi svoje mesto (na primer Pariz).\n• Koledar: prilepi zasebno povezavo iCal svojega koledarja Google, iCloud ali Outlook.\n• E-pošta: tvoj naslov in geslo aplikacije (dostop IMAP samo za branje). Deluje z Gmailom, iCloudom, Yahoojem, Orange in Free. Pošta Outlook/Hotmail ni podprta.\n\nTVOJ AI-KLJUČ, BREZPLAČEN ALI PLAČLJIV\n• Google Gemini: brezplačno (aistudio.google.com), odgovori in glas, kadar je na voljo.\n• Groq: brezplačno (console.groq.com), odgovori na zaslonu.\n• OpenAI: najboljši glas, nekaj centov na dan.\n• Anthropic Claude: za odgovore, s ključem Gemini, Groq ali OpenAI za razumevanje tvojega glasu.\nBrez ključa OpenAI ali Gemini se odgovori prikažejo, ne preberejo na glas.\n\nZASEBNOST\n• Posrednik Voxwrist zvoka, besedil in ključev nikoli ne shranjuje.\n• Nabiralnik je samo za branje. Opomniki: če izbereš katerega koli od e-poštnih ciljev, prek posrednika in naše storitve za pošiljanje gresta samo besedilo in čas opomnika; v tvoj koledar se ne doda nič, razen če datoteko odpreš in potrdiš.\n• Brez računa, brez oglasov.\n\nZahteva uro Garmin z mikrofonom, seznanjeno z aplikacijo Garmin Connect."
+  }
+}
