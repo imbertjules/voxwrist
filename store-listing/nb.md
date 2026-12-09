@@ -4,11 +4,11 @@
 
 **Short description**
 
-Dikter et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.
+Snakk inn et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.
 
 **Long description**
 
-Dikter et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.
+Snakk inn et notat fra håndleddet med to trykk: START, snakk, START. Det havner i innboksen din.
 
 Voxwrist Notes tar opp stemmen din med klokkens mikrofon, får den transkribert med DIN egen API-nøkkel (OpenAI, eller en gratis Groq- eller Google Gemini-nøkkel), viser teksten på klokken og sender den dit du vil:
 • E-post (standard): skriv bare inn adressen din;

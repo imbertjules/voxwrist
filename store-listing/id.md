@@ -4,11 +4,11 @@
 
 **Short description**
 
-Dikte catatan dari pergelangan tanganmu dengan dua kali tekan: START, bicara, START. Catatan masuk ke kotak masukmu.
+Ucapkan catatan dari pergelangan tanganmu dengan dua kali tekan: START, bicara, START. Catatan masuk ke kotak masukmu.
 
 **Long description**
 
-Dikte catatan dari pergelangan tanganmu dengan dua kali tekan: START, bicara, START. Catatan masuk ke kotak masukmu.
+Ucapkan catatan dari pergelangan tanganmu dengan dua kali tekan: START, bicara, START. Catatan masuk ke kotak masukmu.
 
 Voxwrist Notes merekam suaramu dengan mikrofon jam tangan, mentranskripsikannya menggunakan kunci API MILIKMU sendiri (OpenAI, atau kunci Groq atau Google Gemini yang gratis), menampilkan teks di jam tangan, dan mengirimkannya ke tempat yang kamu mau:
 • Email (default): cukup masukkan alamatmu;
@@ -39,7 +39,7 @@ Tekan START, bicara, tekan START: jawaban muncul di layar dan dibacakan dengan s
 APA YANG DILAKUKAN VOXWRIST ASK
 • Asisten suara AI: ajukan pertanyaan apa pun dengan suara, dapatkan jawabannya di layar dan dengan suara.
 • Ringkasan harian saat dibuka: cuaca untuk kotamu, sisa acara kalender hari ini, jumlah email yang belum dibaca beserta pengirim dan subjek terbaru.
-• Pengingat suara: "ingatkan aku jam 18.00 untuk menelepon Paul". Tiga tujuan: hanya jam tangan, jam tangan + email kalender (.ics), atau hanya email kalender. Alamat email pengingat diatur di Garmin Connect (secara default alamat catatan) dan dikonfirmasi sekali lewat tautan yang dikirim melalui email. Pindahkan atau batalkan dengan suara, termasuk dalam mode email; jika email tidak dapat dikirim, pengingat tetap di jam tangan. Pengingat yang jatuh tempo sangat dekat bisa berbunyi terlambat hingga 5 menit: itu batas Garmin untuk aplikasi latar belakang.
+• Pengingat suara: "ingatkan aku jam 18.00 untuk menelepon Paul". Tiga tujuan: hanya jam tangan, jam tangan + email kalender (.ics), atau hanya email kalender. Alamat email pengingat diatur di Garmin Connect (secara default alamat catatan) dan dikonfirmasi sekali lewat tautan yang dikirim melalui email. Pindahkan atau batalkan dengan suara, termasuk dalam mode email; jika email tidak dapat dikirim, pengingat tetap di jam tangan. Pengingat yang waktunya sangat dekat bisa berbunyi terlambat hingga 5 menit: itu batas Garmin untuk aplikasi latar belakang.
 • Pertanyaan lanjutan: teruskan saja ("besok bagaimana?") tanpa mengulang.
 • Bola animasi yang mendengarkan, berpikir, dan berbicara; beri nama dan warna (Aurore, Lagon, Braise).
 • Maksimal 2 kali tekan, tanpa keyboard, tanpa tekan lama.

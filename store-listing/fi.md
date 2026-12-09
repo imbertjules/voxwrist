@@ -19,7 +19,7 @@ Voxwrist Notes tallentaa äänesi kellon mikrofonilla, litteroi sen SINUN omalla
 Tehty ranteeseen: yksi iso painike, selkeät tilat (valmis, tallennus, lähetys, lähetetty, virhe syineen ja korjausohjeineen), englanti ja ranska, ei näppäimistöä, ei pitkää painallusta.
 Ei verkkoyhteyttä? Muistiinpano säilyy kellossa (enintään 5) ja lähetetään automaattisesti, kun puhelin on taas tavoitettavissa.
 
-Asetukset (Garmin Connect -sovellus › Connect IQ apps › Voxwrist Notes › Asetukset): yksi litterointiavain: Groq (ilmainen, console.groq.com), Google Gemini (ilmainen, aistudio.google.com) tai OpenAI (noin $0.006 äänminuutilta), kohde, sähköpostiosoitteesi tai Notion-tunnus + sivun linkki tai Todoist-tunnus, kieli, enimmäiskesto.
+Asetukset (Garmin Connect -sovellus › Connect IQ apps › Voxwrist Notes › Asetukset): yksi litterointiavain: Groq (ilmainen, console.groq.com), Google Gemini (ilmainen, aistudio.google.com) tai OpenAI (noin 0,006 $ äänminuutilta), kohde, sähköpostiosoitteesi tai Notion-tunnus + sivun linkki tai Todoist-tunnus, kieli, enimmäiskesto.
 
 Jokaisessa sähköpostissa on peruutuslinkki. Voxwrist-relay ei koskaan tallenna ääntä, tekstiä tai avaimia. Ei tiliä, ei mainoksia, ei seuraimia.
 Vaatii mikrofonilla varustetun Garmin-kellon (Connect IQ 6.0.3+), joka on yhdistetty Garmin Connect -sovellukseen.

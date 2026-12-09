@@ -19,7 +19,7 @@ Voxwrist Notes nahraje tvůj hlas mikrofonem hodinek, nechá ho přepsat pomocí
 Postaveno pro zápěstí: jedno velké tlačítko, jasné stavy (připraveno, nahrávání, odesílání, odesláno, chyba s příčinou a řešením), angličtina a francouzština, žádná klávesnice, žádné dlouhé stisknutí.
 Offline? Poznámka zůstane v hodinkách (až 5) a odešle se automaticky, jakmile bude telefon zase po ruce.
 
-Nastavení (aplikace Garmin Connect › Connect IQ apps › Voxwrist Notes › Nastavení): jeden přepisovací klíč: Groq (zdarma, console.groq.com), Google Gemini (zdarma, aistudio.google.com) nebo OpenAI (asi $0.006 za minutu zvuku), cíl, tvoje e-mailová adresa nebo token Notionu + odkaz na stránku či token Todoistu, jazyk, maximální délka.
+Nastavení (aplikace Garmin Connect › Connect IQ apps › Voxwrist Notes › Nastavení): jeden přepisovací klíč: Groq (zdarma, console.groq.com), Google Gemini (zdarma, aistudio.google.com) nebo OpenAI (asi 0,006 USD za minutu zvuku), cíl, tvoje e-mailová adresa nebo token Notionu + odkaz na stránku či token Todoistu, jazyk, maximální délka.
 
 Každý e-mail obsahuje odkaz pro odhlášení. Zvuk, texty ani klíče relay Voxwrist nikdy neukládá. Žádný účet, žádné reklamy, žádné trackery.
 Vyžaduje hodinky Garmin s mikrofonem (Connect IQ 6.0.3+) spárované s aplikací Garmin Connect.
@@ -28,11 +28,11 @@ Vyžaduje hodinky Garmin s mikrofonem (Connect IQ 6.0.3+) spárované s aplikac�
 
 **Short description**
 
-Hlasový AI asistent na zápěstí: ptej se na cokoli, poslouchej odpověď a zjisti své e-maily, kalendář a počasí.
+Hlasový AI asistent na zápěstí: ptej se na cokoli, poslouchej odpověď a zkontroluj e-maily, kalendář a počasí.
 
 **Long description**
 
-Hlasový AI asistent na zápěstí: ptej se na cokoli, poslouchej odpověď a zjisti své e-maily, kalendář a počasí.
+Hlasový AI asistent na zápěstí: ptej se na cokoli, poslouchej odpověď a zkontroluj e-maily, kalendář a počasí.
 
 Stiskni START, mluv, stiskni START: odpověď se zobrazí na displeji a přečte se nahlas (s klíčem OpenAI nebo Gemini).
 
@@ -40,7 +40,7 @@ CO VOXWRIST ASK UMÍ
 • Hlasový AI asistent: polož jakoukoli otázku hlasem a získej odpověď na displeji i nahlas.
 • Denní přehled při spuštění: počasí pro tvé město, zbývající dnešní události v kalendáři, počet nepřečtených e-mailů s posledními odesílateli a předměty.
 • Hlasové připomínky: "připomeň mi v 18:00, že mám zavolat Pavlovi". Tři cíle: jen hodinky, hodinky + e-mail s kalendářem (.ics) nebo jen e-mail s kalendářem. E-mail pro připomínky se nastavuje v Garmin Connect (ve výchozím stavu e-mail pro poznámky) a jednorázově se potvrzuje odkazem zaslaným e-mailem. Přesun nebo zrušení hlasem, včetně e-mailového režimu; pokud e-mail nelze odeslat, připomínka zůstane v hodinkách. Připomínka s blízkým termínem může zazvonit až o 5 minut později: to je limit Garminu pro aplikace na pozadí.
-• Doplňující otázky: pokračuj ("a zítra?"), aniž by ses opakoval.
+• Doplňující otázky: pokračuj ("a zítra?"), bez nutnosti se opakovat.
 • Animovaná koule, která poslouchá, přemýšlí a mluví; dej jí jméno a barvu (Aurore, Lagon, Braise).
 • Maximálně 2 stisknutí, žádná klávesnice, žádné dlouhé stisknutí.
 

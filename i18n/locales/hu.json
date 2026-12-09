@@ -11,7 +11,7 @@
     "ask_bullets": [
       "START, tedd fel a kérdésed, START: az MI-asszisztens <strong>hangosan és a kijelzőn</strong> válaszol. Folytasd nyugodtan: „és holnap?”.",
       "<strong>Napi összefoglaló</strong>: időjárás, közelgő események (a naptáradból származó privát iCal-link), olvasatlan e-mailek (a címed + opcionálisan egy postafiók-hozzáférési kód, csak olvasásra).",
-      "<strong>Hangos emlékeztetők</strong>: „emlékeztess 18 órakor, hogy hívjam fel Pált” — csak az órán, az órán + naptáras e-mailben, vagy csak e-mailben.",
+      "<strong>Hangvezérelt emlékeztetők</strong>: „emlékeztess 18 órakor, hogy hívjam fel Pált” — csak az órán, az órán + naptáras e-mailben, vagy csak e-mailben.",
       "Animált gömb, amely hallgat, gondolkodik és beszél; a nevét és a színét te választod. Az MI-kulcsot is te választod: OpenAI- (vagy Google Gemini-) kulccsal a válasz hangosan elhangzik; más kulccsal (ingyenes Groq, Anthropic Claude) a kijelzőn jelenik meg."
     ],
     "ask_guide_prefix": "<strong>Emlékeztető-útmutató</strong>",
@@ -53,7 +53,7 @@
       {
         "h2": "2. Az emlékeztetők három célhelye",
         "paragraphs": [
-          "A beállításokban a <strong>Hangos emlékeztetők</strong> három lehetőséget kínál:",
+          "A beállításokban a <strong>Hangvezérelt emlékeztetők</strong> három lehetőséget kínál:",
           "A naptárfájl egy kis, az e-mailhez csatolt fájl: megnyitod, megnyílik a naptárad, megerősíted, és az esemény bekerül. Te döntesz, abban a pillanatban. Nincs automatikus szinkronizálás és nincs állandó kapcsolat egyetlen konkrét naptárral sem: a fájl azzal a naptárral működik, amelyet már használsz."
         ],
         "bullets": [
@@ -68,7 +68,7 @@
         "paragraphs": [
           "Az <strong>Emlékeztetők e-mail-címe</strong> beállítás azt a postafiókot jelöli, amely a naptárfájlt megkapja. Hagyd üresen, ha a <strong>jegyzetek e-mail-címét</strong> szeretnéd használni, vagyis azt, amelyet a napi összefoglaló is használ: ez a szándékos tartalék.",
           "Emlékeztető fogadásához nincs szükség postafiók-hozzáférési kódra: elég a cím. A kód csak az olvasatlan e-mailjeid elolvasására szolgál a napi összefoglalóban.",
-          "Amikor egy cím először fogad emlékeztetőt, előbb megerősítő e-mailt kap: nyisd meg a benne lévő hivatkozást, amely 30&nbsp;percig érvényes. Amíg ezt nem teszed meg, a címre nem megy emlékeztető, és az emlékeztető az órán marad; az óra ilyenkor azt mondja, hogy nyisd meg a kapott hivatkozást. A cím módosítása újra átmegy ezen a megerősítésen.",
+          "Amikor egy cím először fogad emlékeztetőt, előbb megerősítő e-mailt kap: nyisd meg a benne lévő hivatkozást, amely 30&nbsp;percig érvényes. Amíg ezt nem teszed meg, a címre nem megy emlékeztető, és az emlékeztető az órán marad; az óra ilyenkor azt mondja, hogy nyisd meg a kapott hivatkozást. Cím módosításakor a megerősítést újra el kell végezni.",
           "Az emlékeztető létrehozásakor az óra közli, mi történt: az e-mail elment, vagy hogy miért nem. Soha nem kell találgatnod."
         ]
       },
@@ -96,7 +96,7 @@
       {
         "h2": "6. Ha az e-mail nem érkezik meg",
         "paragraphs": [
-          "Az e-mailes emlékeztető meghiúsulhat: hiányzó cím, elutasított cím, elérte a napi küldési korlátot, az e-mail-szolgáltatás átmenetileg nem elérhető, vagy a naptárfájl nem állítható elő.",
+          "Az e-mailes emlékeztető meghiúsulhat: hiányzó cím, elutasított cím, elért napi küldési korlát, az e-mail-szolgáltatás átmenetileg nem elérhető, vagy a naptárfájl nem állítható elő.",
           "Minden esetben az emlékeztető az órán marad, és az óra a „<em>Emlékeztető megtartva</em>” üzenetet mutatja az okkal, érthető szavakkal. Javítsd ki a címet a beállításokban: a már eltárolt emlékeztető továbbra is csörögni fog a csuklódon."
         ]
       },
@@ -107,7 +107,7 @@
           "Az órán semmit sem kell gépelned."
         ],
         "bullets": [
-          "<strong>Hangos emlékeztetők</strong> és <strong>Emlékeztetők e-mail-címe</strong>: ez az útmutató.",
+          "<strong>Hangvezérelt emlékeztetők</strong> és <strong>Emlékeztetők e-mail-címe</strong>: ez az útmutató.",
           "<strong>Az e-mail-címed</strong> és a hozzáférési kódja: a napi összefoglaló (csak olvasásra) és az emlékeztetők tartaléka.",
           "<strong>MI-kulcs</strong>: a saját kulcsod, OpenAI, Google Gemini vagy Groq (az utóbbi kettő ingyenes).",
           "<strong>Válasz hangereje</strong>: itt, vagy a FEL / LE gombokkal, miközben az asszisztens beszél."
@@ -122,7 +122,7 @@
     "s8_h3_volume": "Válasz hangereje",
     "s8_volume_bullets": [
       "A hangerő alapértelmezés szerint maximumon van: a Garmin óra hangszórója kicsi.",
-      "Amíg az asszisztens beszél: <strong>FEL</strong> / <strong>LE</strong> az órán, körbeforogva Halk, Normál, Hangos között.",
+      "Amíg az asszisztens beszél: <strong>FEL</strong> / <strong>LE</strong> az órán, sorban váltva: Halk, Normál, Hangos.",
       "Vagy a beállításokban: <strong>Válasz hangereje</strong>."
     ],
     "s8_h3_keys": "MI-kulcsok",
@@ -135,7 +135,7 @@
     "s8_url_bullets": [
       "Speciális beállítás: <strong>OpenAI-kompatibilis URL</strong>, például <code>http://192.168.1.10:11434/v1</code> Ollamához, vagy a saját LiteLLM / LocalAI címe.",
       "Töltsd ki az OpenAI-kulcs mezőt is: bármilyen érték megfelel, amelyet a szervered elfogad.",
-      "A relay nem éri el a hálózatod egy privát címét. Ha helyi szeretnél maradni, futtasd a relayt is a saját hálózatodon, vagy tedd elérhetővé a szervered HTTPS-alagút mögött."
+      "A relay nem éri el a hálózatod egy privát címét. Ha helyben szeretnél maradni, futtasd a relayt is a saját hálózatodon, vagy tedd elérhetővé a szervered HTTPS-alagút mögött."
     ],
     "back_home": "← Vissza a főoldalra",
     "privacy": "Adatvédelem",
@@ -147,7 +147,7 @@
     "h1": "Adatvédelem",
     "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. november 10.",
     "h2_principles": "Alapelvek",
-    "principles_p": "A saját MI-kulcsaidat te hozod. A Voxwrist relay csak továbbít: soha nem ír lemezre hangot, szöveget, kulcsot vagy hitelesítő adatot, és nem vezet hozzáférési naplót (csak rövid életű, névtelen technikai sorokat: időtartamok, méretek, használt modell; nincs IP-cím, azonosító vagy tartalom). Nincs fiók, hirdetés, nyomkövető, analitika és újraértékesítés.",
+    "principles_p": "A saját MI-kulcsaidat te adod meg. A Voxwrist relay csak továbbít: soha nem ír lemezre hangot, szöveget, kulcsot vagy hitelesítő adatot, és nem vezet hozzáférési naplót (csak rövid életű, névtelen technikai sorokat: időtartamok, méretek, használt modell; nincs IP-cím, azonosító vagy tartalom). Nincs fiók, hirdetés, nyomkövető, analitika és újraértékesítés.",
     "h2_notes": "Voxwrist Notes",
     "notes_bullets": [
       "<strong>Hang</strong>: csak akkor készül felvétel, amikor megnyomod a START gombot; a telefonodon (Garmin Connect) keresztül HTTPS-en jut el a relayhez, átíratásra továbbítjuk ahhoz a szolgáltatáshoz, amelynek a kulcsát megadtad (OpenAI, egyébként Groq, egyébként Google Gemini), majd törlődik a memóriából. A relay maga soha nem ír át és nem tárol hangot.",
@@ -157,14 +157,14 @@
     "h2_ask": "Voxwrist Ask",
     "ask_bullets": [
       "<strong>Kérdés</strong>: a hangot a te kulcsoddal az OpenAI írja át, egyébként a Groq, egyébként a Google Gemini (ha csak Gemini-kulcsod van, a hang a Geminihez megy, amely egyetlen hívásban átír és válaszol); a szöveg a te kulcsoddal a válaszoló MI-hez kerül: Anthropic Claude, ha ezt választottad, egyébként OpenAI, Google Gemini vagy Groq; a választ az OpenAI (vagy a Google Gemini) olvassa fel hangosan, ha az egyik ilyen kulcsod megvan, egyébként csak szövegként jelenik meg.",
-      "<strong>Beszélgetés</strong>: az utolsó 6 forduló legfeljebb 10 percig marad a memóriában a követő kérdések lehetővé tételéhez, majd törlődik. A felolvasott válasz legfeljebb 10 percig marad a memóriában.",
+      "<strong>Beszélgetés</strong>: az utolsó 6 forduló legfeljebb 10 percig marad a memóriában a továbbkérdezés lehetővé tételéhez, majd törlődik. A felolvasott válasz legfeljebb 10 percig marad a memóriában.",
       "<strong>Napi összefoglaló</strong>: az időjárás az órából (Garmin) származik, vagy ha megadsz egy várost, az Open-Meteóból. Ha privát iCal-linket adsz meg, a relay minden frissítéskor beolvassa a naptárad aznapi eseményeit, tárolás nélkül. Ha IMAP-postafiókot állítasz be, a relay csak olvasásra nyitja meg, és csak az olvasatlan üzenetek számát, valamint a legutóbbi 3 feladóját és tárgyát olvassa; soha nem olvassa az üzenetek törzsét, és semmit sem tárol. Használj visszavonható alkalmazásjelszót.",
-      "<strong>Emlékeztetők</strong>: az emlékeztető szövege és időpontja a „csak óra” beállítással az órán marad. Bármelyik e-mailes célhellyel („óra + naptáras e-mail” vagy „csak naptáras e-mail”) az emlékeztető szövege és időpontja a relayen megy át, amely előállítja a naptárfájlt, majd az e-mail-szolgáltatónkon (Brevo), amely elküldi az emlékeztetők e-mail-címére (vagy a jegyzetek címére, ha az üres). A relay csak csak e-mail módban őriz meg emlékeztetőt, és csak azért, hogy hanggal törölhető legyen: miután megszólalt, többé nem ajánlja fel, és a lista legfeljebb 40 nap után lejár. Semmi sem kerül a naptáradba, hacsak nem nyitod meg a fájlt és nem erősíted meg."
+      "<strong>Emlékeztetők</strong>: az emlékeztető szövege és időpontja a „csak óra” beállítással az órán marad. Bármelyik e-mailes célhellyel („óra + naptáras e-mail” vagy „csak naptáras e-mail”) az emlékeztető szövege és időpontja a relayen megy át, amely előállítja a naptárfájlt, majd az e-mail-szolgáltatónkon (Brevo), amely elküldi az emlékeztetők e-mail-címére (vagy a jegyzetek címére, ha az üres). A relay csak „csak e-mail” módban őriz meg emlékeztetőt, és csak azért, hogy hanggal törölhető legyen: miután megszólalt, többé nem ajánlja fel, és a lista legfeljebb 40 nap után lejár. Semmi sem kerül a naptáradba, hacsak nem nyitod meg a fájlt és nem erősíted meg."
     ],
     "h2_common": "Mindkét alkalmazásra közös",
     "common_bullets": [
       "<strong>Kulcsok és hitelesítő adatok</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): a Garmin Connectben adod meg őket, a Garmin tárolja az órád alkalmazásbeállításaiban, minden kéréssel együtt elküldjük a relaynek, és csak arra használjuk őket, hogy a megfelelő szolgáltatást meghívjuk helyetted.",
-      "<strong>Óraazonosító</strong>: csak a kérések korlátozására (óránként/naponta) és arra szolgál, hogy a válaszaidat neked tartsa fenn; a memóriában csak egy hash marad.",
+      "<strong>Óraazonosító</strong>: csak a kérések korlátozására (óránként/naponta) és a válaszaid neked való fenntartására szolgál; a memóriában csak egy hash marad.",
       "<strong>Tárhely</strong>: a Voxwrist Notes és a Voxwrist Ask a 2.0.2-es verzióig a kiadó által egy franciaországi személyes szerveren üzemeltetett relayt használja, amely Tailscale Funnelen keresztül érhető el. A Voxwrist Ask 2.0.3 óta a relay a Vercel Inc. (USA) szolgáltatásán fut, amely ezt az oldalt is kiszolgálja, a párizsi (Franciaország) régióban: a hang átmeneti gyorsítótárban marad az átírásig, majd törlődik (legfeljebb 10 perc); a felolvasott válasz legfeljebb 10 percig marad ott; a hanghoz szükséges kulcsot titkosítva őrizzük legfeljebb 3 percig, és törüljük, amint a hang elkészült. A Vercel technikai naplói metaadatokat őriznek (kért útvonal, állapotkód, idő, IP-cím), soha nem a hangot, a szöveget vagy a kulcsokat.",
       "<strong>Statisztika</strong> (Voxwrist Ask 2.0.3 és újabb): annak megállapítására, hogy hány óra használja az alkalmazást, a relay legfeljebb naponta egyszer rögzíti, hogy egy óra megnyitotta az alkalmazást, hogy be van állítva kulcs, és hogy egy kérdésre válasz született, havonta megújított titkosított ujjlenyomat formájában. Az óra vagy a személy nem azonosítható; tartalom, kulcs, IP-cím és pontos időpont nem kerül megőrzésre.",
       "<strong>Harmadik felek</strong>, a saját feltételeik szerint és csak akkor, ha használod őket: Vercel (Ask 2.0.3 és újabb), OpenAI, Anthropic, Groq, Google (Gemini API), Brevo (e-mailek küldése), Notion, Todoist, ntfy.sh (ha az ntfy-t választod), Open-Meteo, a saját hivatkozásod mögötti szolgáltatás, a naptár- vagy e-mail-szolgáltatód.",
@@ -180,6 +180,6 @@
     "notes_long": "Diktálj jegyzetet a csuklódról két gombnyomással: START, beszélj, START. A postaládádba érkezik.\n\nA Voxwrist Notes az óra mikrofonjával rögzíti a hangodat, a SAJÁT API-kulcsoddal átíratja (OpenAI, vagy ingyenes Groq- vagy Google Gemini-kulcs), megjeleníti a szöveget az órán, és oda küldi, ahová szeretnéd:\n• E-mail (alapértelmezett): csak add meg a címedet;\n• Notion: új oldal (vagy adatbázissor);\n• Todoist: új feladat;\n• Egyéb (hivatkozás): haladó felhasználóknak (Zapier, Make, n8n …).\n\nA csuklóra tervezve: egy nagy gomb, egyértelmű állapotok (kész, felvétel, küldés, elküldve, hiba okkal és megoldással), angol és francia nyelv, billentyűzet nélkül, hosszú nyomás nélkül.\nKapcsolat nélkül? A jegyzet az órán marad (legfeljebb 5), és automatikusan elküldjük, amint a telefon újra elérhető.\n\nBeállítások (Garmin Connect alkalmazás › Connect IQ apps › Voxwrist Notes › Beállítások): egy átírási kulcs: Groq (ingyenes, console.groq.com), Google Gemini (ingyenes, aistudio.google.com) vagy OpenAI (kb. $0.006 hangpercenként), célhely, az e-mail-címed vagy a Notion-token + oldalhivatkozás vagy a Todoist-token, nyelv, maximális időtartam.\n\nMinden e-mail tartalmaz leiratkozási hivatkozást. A Voxwrist relay soha nem tárol hangot, szöveget vagy kulcsot. Nincs fiók, nincs hirdetés, nincs nyomkövető.\nMikrofonnal rendelkező Garmin órát igényel (Connect IQ 6.0.3+), amely párosítva van a Garmin Connect alkalmazással.",
     "ask_title": "Voxwrist Ask",
     "ask_short": "MI-hangasszisztens a csuklódon: kérdezz bármit, hallgasd meg a választ, és nézd meg az e-mailjeidet, a naptáradat és az időjárást.",
-    "ask_long": "MI-hangasszisztens a csuklódon: kérdezz bármit, hallgasd meg a választ, és nézd meg az e-mailjeidet, a naptáradat és az időjárást.\n\nNyomd meg a START gombot, beszélj, nyomd meg a START gombot: a válasz megjelenik a kijelzőn, és hangosan felolvassa (OpenAI- vagy Gemini-kulccsal).\n\nMIT TUD A VOXWRIST ASK\n• MI-hangasszisztens: tegyél fel bármilyen kérdést hanggal, és a választ megkapod a kijelzőn és hangosan is.\n• Napi összefoglaló induláskor: időjárás a városodra, a mai nap hátralévő naptáresményei, olvasatlan e-mailek száma a legutóbbi feladókkal és tárgyakkal.\n• Hangos emlékeztetők: \"emlékeztess 18 órakor, hogy hívjam fel Pált\". Három célhely: csak óra, óra + naptáras e-mail (.ics) vagy csak naptáras e-mail. Az emlékeztetők e-mail-címét a Garmin Connectben állítod be (alapértelmezés szerint a jegyzetek címe), és egyszer meg kell erősíteni egy e-mailben küldött hivatkozással. Hanggal áthelyezheted vagy törölheted, e-mail módban is; ha az e-mail nem küldhető el, az emlékeztető az órán marad. A nagyon hamar esedékes emlékeztető legfeljebb 5 percet késhet: ez a Garmin korlátja a háttérben futó alkalmazásokra.\n• Követő kérdések: folytasd (\"és holnap?\") ismétlés nélkül.\n• Animált gömb, amely hallgat, gondolkodik és beszél; adj neki nevet és színt (Aurore, Lagon, Braise).\n• Legfeljebb 2 gombnyomás, billentyűzet nélkül, hosszú nyomás nélkül.\n\nAZ E-MAILJEIDDEL, A NAPTÁRADDAL ÉS AZ IDŐJÁRÁSSAL MŰKÖDIK\nOpcionális beállítások (Garmin Connect alkalmazás › Connect IQ apps › Voxwrist Ask › Beállítások):\n• Időjárás: add meg a városodat (például Budapest).\n• Naptár: illeszd be a Google-, iCloud- vagy Outlook-naptárad privát iCal-linkjét.\n• E-mail: a címed és egy alkalmazásjelszó (csak olvasásra szolgáló IMAP-hozzáférés). Működik Gmaillel, iClouddal, Yahooval, Orange-dzsal és Free-vel. Az Outlook/Hotmail levelezés nem támogatott.\n\nAZ MI-KULCSOD, INGYENES VAGY FIZETŐS\n• Google Gemini: ingyenes (aistudio.google.com), válaszok, és hang, ha elérhető.\n• Groq: ingyenes (console.groq.com), válaszok a kijelzőn.\n• OpenAI: a legjobb hang, napi néhány cent.\n• Anthropic Claude: válaszokhoz, Gemini-, Groq- vagy OpenAI-kulccsal, amely megérti a hangodat.\nOpenAI- vagy Gemini-kulcs nélkül a válaszok megjelennek, de nem hangzanak el.\n\nADATVÉDELEM\n• A Voxwrist relay soha nem tárol hangot, szöveget vagy kulcsot.\n• A postafiók csak olvasható. Emlékeztetők: ha bármelyik e-mailes célhelyet választod, csak az emlékeztető szövege és időpontja megy át a relayen és a küldő szolgáltatásunkon; semmi sem kerül a naptáradba, hacsak nem nyitod meg a fájlt és nem erősíted meg.\n• Nincs fiók, nincs hirdetés.\n\nMikrofonnal rendelkező Garmin órát igényel, amely párosítva van a Garmin Connect alkalmazással."
+    "ask_long": "MI-hangasszisztens a csuklódon: kérdezz bármit, hallgasd meg a választ, és nézd meg az e-mailjeidet, a naptáradat és az időjárást.\n\nNyomd meg a START gombot, beszélj, nyomd meg a START gombot: a válasz megjelenik a kijelzőn, és hangosan fel is olvassa az asszisztens (OpenAI- vagy Gemini-kulccsal).\n\nMIT TUD A VOXWRIST ASK\n• MI-hangasszisztens: tegyél fel bármilyen kérdést hanggal, és a választ megkapod a kijelzőn és hangosan is.\n• Napi összefoglaló induláskor: időjárás a városodra, a mai nap hátralévő naptáresményei, olvasatlan e-mailek száma a legutóbbi feladókkal és tárgyakkal.\n• Hangvezérelt emlékeztetők: \"emlékeztess 18 órakor, hogy hívjam fel Pált\". Három célhely: csak óra, óra + naptáras e-mail (.ics) vagy csak naptáras e-mail. Az emlékeztetők e-mail-címét a Garmin Connectben állítod be (alapértelmezés szerint a jegyzetek címe), és egyszer meg kell erősíteni egy e-mailben küldött hivatkozással. Hanggal áthelyezheted vagy törölheted, e-mail módban is; ha az e-mail nem küldhető el, az emlékeztető az órán marad. A nagyon hamar esedékes emlékeztető legfeljebb 5 percet késhet: ez a Garmin korlátja a háttérben futó alkalmazásokra.\n• Továbbkérdezés: folytasd (\"és holnap?\") ismétlés nélkül.\n• Animált gömb, amely hallgat, gondolkodik és beszél; adj neki nevet és színt (Aurore, Lagon, Braise).\n• Legfeljebb 2 gombnyomás, billentyűzet nélkül, hosszú nyomás nélkül.\n\nAZ E-MAILJEIDDEL, A NAPTÁRADDAL ÉS AZ IDŐJÁRÁSSAL MŰKÖDIK\nOpcionális beállítások (Garmin Connect alkalmazás › Connect IQ apps › Voxwrist Ask › Beállítások):\n• Időjárás: add meg a városodat (például Budapest).\n• Naptár: illeszd be a Google-, iCloud- vagy Outlook-naptárad privát iCal-linkjét.\n• E-mail: a címed és egy alkalmazásjelszó (csak olvasásra szolgáló IMAP-hozzáférés). Működik Gmaillel, iClouddal, Yahooval, Orange-dzsal és Free-vel. Az Outlook/Hotmail levelezés nem támogatott.\n\nAZ MI-KULCSOD, INGYENES VAGY FIZETŐS\n• Google Gemini: ingyenes (aistudio.google.com), válaszok, és hang, ha elérhető.\n• Groq: ingyenes (console.groq.com), válaszok a kijelzőn.\n• OpenAI: a legjobb hang, napi néhány cent.\n• Anthropic Claude: válaszokhoz, Gemini-, Groq- vagy OpenAI-kulccsal, amely megérti a hangodat.\nOpenAI- vagy Gemini-kulcs nélkül a válaszok megjelennek, de nem hangzanak el.\n\nADATVÉDELEM\n• A Voxwrist relay soha nem tárol hangot, szöveget vagy kulcsot.\n• A postafiók csak olvasható. Emlékeztetők: ha bármelyik e-mailes célhelyet választod, csak az emlékeztető szövege és időpontja megy át a relayen és a küldő szolgáltatásunkon; semmi sem kerül a naptáradba, hacsak nem nyitod meg a fájlt és nem erősíted meg.\n• Nincs fiók, nincs hirdetés.\n\nMikrofonnal rendelkező Garmin órát igényel, amely párosítva van a Garmin Connect alkalmazással."
   }
 }

@@ -38,7 +38,7 @@ Stlač START, hovor, stlač START: odpoveď sa zobrazí na displeji a prečíta 
 
 ČO VOXWRIST ASK ROBÍ
 • AI hlasový asistent: polož hlasom akúkoľvek otázku a získaj odpoveď na displeji aj nahlas.
-• Denný prehľad po spustení: počasie vo tvojom meste, zvyšné dnešné udalosti v kalendári, počet neprečítaných e-mailov s poslednými odosielateľmi a predmetmi.
+• Denný prehľad po spustení: počasie v tvojom meste, zvyšné dnešné udalosti v kalendári, počet neprečítaných e-mailov s poslednými odosielateľmi a predmetmi.
 • Hlasové pripomienky: „pripomeň mi o 18:00, aby som zavolal Paulovi“. Tri cieľové miesta: iba hodinky, hodinky + e-mail s kalendárom (.ics) alebo iba e-mail s kalendárom. E-mailová adresa pre pripomienky sa nastavuje v Garmin Connect (predvolene adresa pre poznámky) a raz sa potvrdzuje odkazom zaslaným e-mailom. Presunúť alebo zrušiť sa dá hlasom, aj v e-mailovom režime; ak sa e-mail nedá odoslať, pripomienka zostane v hodinkách. Pripomienka s veľmi blízkym termínom môže zazvoniť až o 5 minút neskôr: to je limit spoločnosti Garmin pre aplikácie na pozadí.
 • Doplňujúce otázky: pokračuj ďalej („a zajtra?“) bez opakovania.
 • Animovaná guľa, ktorá počúva, premýšľa a hovorí; daj jej meno a farbu (Aurore, Lagon, Braise).

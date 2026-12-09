@@ -38,7 +38,7 @@ Pressione START, fale, pressione START: a resposta aparece na tela e é lida em 
 
 O QUE O VOXWRIST ASK FAZ
 • Assistente de voz com IA: faça qualquer pergunta por voz e receba a resposta na tela e em voz alta.
-• Resumo diário ao abrir: previsão do tempo da sua cidade, compromissos de hoje que ainda faltam na agenda, número de e-mails não lidos com os últimos remetentes e assuntos.
+• Resumo diário ao abrir: previsão do tempo da sua cidade, compromissos de hoje que ainda restam na agenda, número de e-mails não lidos com os últimos remetentes e assuntos.
 • Lembretes por voz: “me lembre às 18h de ligar para o Paul”. Três destinos: só relógio, relógio + e-mail de agenda (.ics) ou só e-mail de agenda. O endereço de e-mail dos lembretes é definido no Garmin Connect (por padrão, o das notas) e confirmado uma única vez por um link enviado por e-mail. Mude ou cancele por voz, inclusive no modo e-mail; se o e-mail não puder ser enviado, o lembrete fica no relógio. Um lembrete para daqui a muito pouco tempo pode tocar até 5 minutos atrasado: esse é o limite da Garmin para apps em segundo plano.
 • Perguntas de acompanhamento: continue a conversa (“e amanhã?”) sem se repetir.
 • Uma esfera animada que ouve, pensa e fala; dê a ela um nome e uma cor (Aurore, Lagon, Braise).

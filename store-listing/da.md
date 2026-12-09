@@ -19,7 +19,7 @@ Voxwrist Notes optager din stemme med urets mikrofon, får den transskriberet me
 Lavet til håndleddet: én stor knap, tydelige tilstande (klar, optager, sender, sendt, fejl med årsag og løsning), engelsk og fransk, intet tastatur, intet langt tryk.
 Offline? Noten bliver på uret (op til 5) og sendes automatisk, når telefonen er tilbage.
 
-Indstillinger (Garmin Connect-appen › Connect IQ apps › Voxwrist Notes › Indstillinger): én transskriptionsnøgle: Groq (gratis, console.groq.com), Google Gemini (gratis, aistudio.google.com) eller OpenAI (ca. $0.006 pr. lydminut), destination, din mailadresse eller Notion-token + sidelink eller Todoist-token, sprog, maks. varighed.
+Indstillinger (Garmin Connect-appen › Connect IQ apps › Voxwrist Notes › Indstillinger): én transskriptionsnøgle: Groq (gratis, console.groq.com), Google Gemini (gratis, aistudio.google.com) eller OpenAI (ca. 0,006 USD pr. lydminut), destination, din mailadresse eller Notion-token + sidelink eller Todoist-token, sprog, maks. varighed.
 
 Hver mail har et afmeldingslink. Lyd, tekst og nøgler gemmes aldrig af Voxwrist-relayet. Ingen konto, ingen reklamer, ingen trackere.
 Kræver et Garmin-ur med mikrofon (Connect IQ 6.0.3+) parret med Garmin Connect-appen.

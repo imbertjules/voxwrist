@@ -4,11 +4,11 @@
 
 **Short description**
 
-Nareči zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.
+Narekuj zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.
 
 **Long description**
 
-Nareči zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.
+Narekuj zapisek z zapestja z dvema pritiskoma: START, govori, START. Pristane v tvojem nabiralniku.
 
 Voxwrist Notes posname tvoj glas z mikrofonom ure, ga da prepisati z TVOJIM lastnim ključem API (OpenAI ali brezplačni ključ Groq ali Google Gemini), prikaže besedilo na uri in ga pošlje, kamor želiš:
 • E-pošta (privzeto): vnesi samo svoj naslov;
@@ -39,7 +39,7 @@ Pritisni START, govori, pritisni START: odgovor se prikaže na zaslonu in preber
 KAJ POČNE VOXWRIST ASK
 • AI-glasovni pomočnik: z glasom postavi katero koli vprašanje in prejmi odgovor na zaslonu in na glas.
 • Dnevni pregled ob zagonu: vreme za tvoje mesto, preostali današnji dogodki v koledarju, število neprebranih e-poštnih sporočil z zadnjimi pošiljatelji in zadevami.
-• Glasovni opomniki: »opomni me ob 18.00, naj pokličem Pavla«. Trije cilji: samo ura, ura + e-pošta s koledarjem (.ics) ali samo e-pošta s koledarjem. E-poštni naslov za opomnike nastaviš v Garmin Connect (privzeto naslov za zapiske) in ga enkrat potrdiš s povezavo, poslano po e-pošti. Premik ali preklic z glasom, tudi v e-poštnem načinu; če e-pošte ni mogoče poslati, opomnik ostane na uri. Opomnik, ki je zapadel zelo kmalu, lahko zazvoni do 5 minut pozneje: to je Garminova omejitev za aplikacije v ozadju.
+• Glasovni opomniki: »opomni me ob 18.00, naj pokličem Pavla«. Trije cilji: samo ura, ura + e-pošta s koledarjem (.ics) ali samo e-pošta s koledarjem. E-poštni naslov za opomnike nastaviš v Garmin Connect (privzeto naslov za zapiske) in ga enkrat potrdiš s povezavo, poslano po e-pošti. Premik ali preklic z glasom, tudi v e-poštnem načinu; če e-pošte ni mogoče poslati, opomnik ostane na uri. Opomnik, ki naj bi zazvonil zelo kmalu, lahko zazvoni do 5 minut pozneje: to je Garminova omejitev za aplikacije v ozadju.
 • Dodatna vprašanja: kar nadaljuj (»pa jutri?«), brez ponavljanja.
 • Animirana krogla, ki posluša, razmišlja in govori; daj ji ime in barvo (Aurore, Lagon, Braise).
 • Največ 2 pritiska, brez tipkovnice, brez dolgega pritiska.

@@ -21,7 +21,7 @@ Bez veze? Bilješka ostaje na satu (do 5) i šalje se automatski čim telefon op
 
 Postavke (aplikacija Garmin Connect › Connect IQ apps › Voxwrist Notes › Postavke): jedan ključ za transkripciju: Groq (besplatno, console.groq.com), Google Gemini (besplatno, aistudio.google.com) ili OpenAI (oko $0.006 po minuti zvuka), odredište, tvoja adresa e-pošte ili Notion token + poveznica stranice ili Todoist token, jezik, najdulje trajanje.
 
-Svaka e-poruka ima poveznicu za odjavu. Voxwrist relay nikada ne pohranjuje zvuk, tekst ni ključeve. Bez računa, bez oglasa, bez tragača.
+Svaka e-poruka ima poveznicu za odjavu. Voxwrist relay nikada ne pohranjuje zvuk, tekst ni ključeve. Bez računa, bez oglasa, bez alata za praćenje.
 Zahtijeva Garmin sat s mikrofonom (Connect IQ 6.0.3+) uparen s aplikacijom Garmin Connect.
 
 ## Voxwrist Ask

@@ -39,7 +39,7 @@ Tekan START, bercakap, tekan START: jawapan muncul pada skrin dan dibacakan deng
 APA YANG VOXWRIST ASK BOLEH LAKUKAN
 • Pembantu suara AI: tanya sebarang soalan melalui suara, dapatkan jawapan pada skrin dan dengan lantang.
 • Ringkasan harian semasa dilancarkan: cuaca untuk bandar anda, baki acara kalendar hari ini, bilangan e-mel belum dibaca bersama pengirim dan subjek terkini.
-• Peringatan suara: "ingatkan saya pada pukul 6 petang untuk menelefon Paul". Tiga destinasi: jam sahaja, jam + e-mel kalendar (.ics), atau e-mel kalendar sahaja. Alamat e-mel peringatan ditetapkan dalam Garmin Connect (alamat nota secara lalai) dan disahkan sekali melalui pautan yang dihantar melalui e-mel. Alihkan atau batalkan melalui suara, termasuk dalam mod e-mel; jika e-mel tidak dapat dihantar, peringatan kekal pada jam. Peringatan yang tiba tidak lama lagi mungkin berbunyi lewat sehingga 5 minit: itulah had Garmin untuk aplikasi latar belakang.
+• Peringatan suara: "ingatkan saya pada pukul 6 petang untuk menelefon Paul". Tiga destinasi: jam sahaja, jam + e-mel kalendar (.ics), atau e-mel kalendar sahaja. Alamat e-mel peringatan ditetapkan dalam Garmin Connect (alamat nota secara lalai) dan disahkan sekali melalui pautan yang dihantar melalui e-mel. Alihkan atau batalkan melalui suara, termasuk dalam mod e-mel; jika e-mel tidak dapat dihantar, peringatan kekal pada jam. Peringatan yang dijadualkan terlalu hampir mungkin berbunyi lewat sehingga 5 minit: itulah had Garmin untuk aplikasi latar belakang.
 • Soalan susulan: teruskan bertanya ("esok pula?") tanpa mengulang diri anda.
 • Orb beranimasi yang mendengar, berfikir dan bercakap; beri nama dan warna kepadanya (Aurore, Lagon, Braise).
 • Maksimum 2 tekanan, tanpa papan kekunci, tanpa tekan lama.

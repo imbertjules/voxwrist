@@ -34,13 +34,13 @@ MI-hangasszisztens a csuklódon: kérdezz bármit, hallgasd meg a választ, és 
 
 MI-hangasszisztens a csuklódon: kérdezz bármit, hallgasd meg a választ, és nézd meg az e-mailjeidet, a naptáradat és az időjárást.
 
-Nyomd meg a START gombot, beszélj, nyomd meg a START gombot: a válasz megjelenik a kijelzőn, és hangosan felolvassa (OpenAI- vagy Gemini-kulccsal).
+Nyomd meg a START gombot, beszélj, nyomd meg a START gombot: a válasz megjelenik a kijelzőn, és hangosan fel is olvassa az asszisztens (OpenAI- vagy Gemini-kulccsal).
 
 MIT TUD A VOXWRIST ASK
 • MI-hangasszisztens: tegyél fel bármilyen kérdést hanggal, és a választ megkapod a kijelzőn és hangosan is.
 • Napi összefoglaló induláskor: időjárás a városodra, a mai nap hátralévő naptáresményei, olvasatlan e-mailek száma a legutóbbi feladókkal és tárgyakkal.
-• Hangos emlékeztetők: "emlékeztess 18 órakor, hogy hívjam fel Pált". Három célhely: csak óra, óra + naptáras e-mail (.ics) vagy csak naptáras e-mail. Az emlékeztetők e-mail-címét a Garmin Connectben állítod be (alapértelmezés szerint a jegyzetek címe), és egyszer meg kell erősíteni egy e-mailben küldött hivatkozással. Hanggal áthelyezheted vagy törölheted, e-mail módban is; ha az e-mail nem küldhető el, az emlékeztető az órán marad. A nagyon hamar esedékes emlékeztető legfeljebb 5 percet késhet: ez a Garmin korlátja a háttérben futó alkalmazásokra.
-• Követő kérdések: folytasd ("és holnap?") ismétlés nélkül.
+• Hangvezérelt emlékeztetők: "emlékeztess 18 órakor, hogy hívjam fel Pált". Három célhely: csak óra, óra + naptáras e-mail (.ics) vagy csak naptáras e-mail. Az emlékeztetők e-mail-címét a Garmin Connectben állítod be (alapértelmezés szerint a jegyzetek címe), és egyszer meg kell erősíteni egy e-mailben küldött hivatkozással. Hanggal áthelyezheted vagy törölheted, e-mail módban is; ha az e-mail nem küldhető el, az emlékeztető az órán marad. A nagyon hamar esedékes emlékeztető legfeljebb 5 percet késhet: ez a Garmin korlátja a háttérben futó alkalmazásokra.
+• Továbbkérdezés: folytasd ("és holnap?") ismétlés nélkül.
 • Animált gömb, amely hallgat, gondolkodik és beszél; adj neki nevet és színt (Aurore, Lagon, Braise).
 • Legfeljebb 2 gombnyomás, billentyűzet nélkül, hosszú nyomás nélkül.
 
