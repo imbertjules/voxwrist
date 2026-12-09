@@ -122,7 +122,7 @@
     "s8_h3_volume": "Vastauksen äänenvoimakkuus",
     "s8_volume_bullets": [
       "Äänenvoimakkuus on oletuksena maksimissa: Garmin-kellon kaiutin on pieni.",
-      "Avustajan puhuessa: <strong>UP</strong> / <strong>DOWN</strong> kellossa vaihtaa tasoa: Hiljainen, Normaali, Kova.",
+      "Avustajan puhuessa: <strong>YLÖS</strong> / <strong>ALAS</strong> kellossa vaihtaa tasoa: Hiljainen, Normaali, Kova.",
       "Tai asetuksissa: <strong>Vastauksen äänenvoimakkuus</strong>."
     ],
     "s8_h3_keys": "Tekoälyavaimet",
