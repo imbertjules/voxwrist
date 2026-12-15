@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité des applications — Studio Lisible</title>
+<meta name="description" content="Politique de confidentialité des applications mobiles et Wear OS publiées par Studio Lisible (Jules Imbert) : données traitées, permissions, publicité.">
+<style>
+  :root { --fond: #fff; --texte: #000; --doux: #555; --trait: #000; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #000; --texte: #fff; --doux: #aaa; --trait: #fff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 80px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin: 48px 0 8px; padding-top: 16px; border-top: 2px solid var(--trait); }
+  h3 { font-size: 15px; margin: 20px 0 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .04em; }
+  p, li { margin: 6px 0; }
+  .meta { color: var(--doux); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+  nav ul { list-style: none; padding: 0; columns: 2; }
+  a { color: inherit; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+  @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Confidentialité des applications</h1>
+<p class="meta">Éditeur : Studio Lisible (Jules Imbert) · Contact : <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Mise à jour : 11 décembre 2026 · <a href="#en">English version</a></p>
+
+<p>Cette page décrit, application par application, les données que chaque application traite, où elles sont gardées et ce qui sort de l’appareil. Elle couvre les applications Android, Wear OS et Fire TV listées ci-dessous.</p>
+
+<h2 id="commun">Règles communes</h2>
+<ul>
+  <li>Aucune de ces applications ne demande de compte, de nom ou d’adresse e-mail.</li>
+  <li>L’éditeur ne reçoit aucune donnée des applications : il n’exploite aucun serveur pour elles.</li>
+  <li>Les données saisies restent dans l’espace privé de l’application, sur votre appareil. Désinstaller l’application les efface.</li>
+  <li>Aucune donnée n’est vendue ni cédée.</li>
+  <li>Une seule application affiche de la publicité : Outils Archi. Ses règles sont détaillées dans sa section.</li>
+  <li>Vos droits (accès, rectification, effacement, opposition) s’exercent à l’adresse <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</li>
+</ul>
+
+<nav aria-label="Applications">
+<ul>
+  <li><a href="#carnet-de-recus">Carnet de reçus</a></li>
+  <li><a href="#convertisseur-metier">Convertisseur métier</a></li>
+  <li><a href="#minuteur-de-sessions">Minuteur de sessions</a></li>
+  <li><a href="#radio-salon">Radio Salon</a></li>
+  <li><a href="#kit-de-terrain">Kit de Terrain</a></li>
+  <li><a href="#cadrans">Cadrans Wear OS</a></li>
+  <li><a href="#outils-archi">Outils Archi</a></li>
+  <li><a href="#simulateur-solaire">Simulateur solaire</a></li>
+  <li><a href="#boite-a-outils">La boîte à outils des accrocheurs</a></li>
+</ul>
+</nav>
+
+<h2 id="carnet-de-recus">Carnet de reçus</h2>
+<p class="meta">Android · fr.carnetderecus.app</p>
+<h3>Données</h3>
+<p>Les reçus que vous saisissez : date, fournisseur, montant, taux de TVA, catégorie, note et photo du ticket. Ils sont enregistrés dans une base locale. Les photos sont réduites à 1600 pixels et gardées dans le dossier privé de l’application.</p>
+<h3>Permission</h3>
+<p><code>CAMERA</code> : photographier un ticket. Si vous la refusez, vous pouvez choisir une image déjà présente sur l’appareil. L’application n’a pas accès à Internet.</p>
+<h3>Ce qui sort de l’appareil</h3>
+<p>Rien, sauf le fichier CSV que vous exportez vous-même, à l’endroit que vous choisissez.</p>
+
+<h2 id="convertisseur-metier">Convertisseur métier</h2>
+<p class="meta">Android · fr.convertisseur.metier</p>
+<p>Aucune permission, aucun accès à Internet. Les valeurs saisies dans les convertisseurs restent sur l’appareil. Rien ne sort de l’appareil.</p>
+
+<h2 id="minuteur-de-sessions">Minuteur de sessions</h2>
+<p class="meta">Android · fr.minuteurdesessions.app</p>
+<h3>Données</h3>
+<p>Vos sessions (début, durée, type) et vos réglages, enregistrés sur l’appareil pour calculer les statistiques.</p>
+<h3>Permissions</h3>
+<p><code>POST_NOTIFICATIONS</code> : afficher le temps restant et l’alerte de fin. <code>FOREGROUND_SERVICE</code> : garder le décompte actif quand l’application est fermée. L’application n’a pas accès à Internet.</p>
+<h3>Ce qui sort de l’appareil</h3>
+<p>Rien.</p>
+
+<h2 id="radio-salon">Radio Salon</h2>
+<p class="meta">Fire TV · fr.usine.radiosalontv</p>
+<h3>Données</h3>
+<p>Vos favoris et le réglage du minuteur de sommeil, gardés sur l’appareil.</p>
+<h3>Accès à Internet</h3>
+<p>L’application interroge deux annuaires publics, sans identifiant ni compte : <code>radio-browser.info</code> pour la liste des radios et l’annuaire des podcasts d’Apple (<code>itunes.apple.com</code>) pour les émissions. Le son est ensuite lu directement depuis le serveur de chaque radio ou podcast. Comme pour toute connexion, ces services reçoivent l’adresse IP de l’appareil. Leurs propres politiques s’appliquent.</p>
+<p>Aucune publicité, aucune mesure d’audience.</p>
+
+<h2 id="kit-de-terrain">Kit de Terrain</h2>
+<p class="meta">Wear OS · com.poignet.terrain</p>
+<h3>Données</h3>
+<p>Les scores, doses, listes et journaux que vous tenez dans les neuf outils, gardés dans la montre.</p>
+<h3>Permissions</h3>
+<ul>
+  <li><code>ACCESS_FINE_LOCATION</code> et <code>ACCESS_COARSE_LOCATION</code> : lire la dernière position connue de la montre pour calculer les heures de lever et de coucher du soleil et le dénivelé. La position n’est ni enregistrée ni transmise.</li>
+</ul>
+<p>La dictée d’une note ne demande aucune permission à l’application : elle passe par le service de reconnaissance vocale de la montre (Google sur la plupart des modèles), selon ses propres règles. Le texte obtenu reste dans l’application.</p>
+<p>Le score d’un match en cours est enregistré dans la montre pour être retrouvé à la réouverture.</p>
+<p>L’application n’a pas accès à Internet. Rien ne sort de la montre.</p>
+
+<h2 id="cadrans">Cadrans Wear OS</h2>
+<p class="meta">Wear OS · Pastel Blocks Watch Face (com.voxwrist.pastel), Memphis Watch Face — Blocks (com.voxwrist.memphis), Black Gold Watch Face (com.voxwrist.noiror), Roman Numerals — Blue (com.voxwrist.bleuromain), Synthwave Sun Watch Face (com.voxwrist.synthwave)</p>
+<p>Ces cadrans ne contiennent aucun code et ne demandent aucune permission. Selon le cadran, ils affichent l’heure, la date, la batterie et le nombre de pas fournis par la montre elle-même, et rien d’autre. Aucune donnée n’est enregistrée ni transmise.</p>
+
+<h2 id="outils-archi">Outils Archi</h2>
+<p class="meta">Android · com.outilsarchi.app</p>
+<h3>Données saisies</h3>
+<p>Les cotes, échelles et textes de cartouche que vous saisissez restent sur l’appareil. L’export PNG est enregistré là où vous le choisissez.</p>
+<h3>Publicité</h3>
+<p>L’application affiche une bannière Google AdMob. Dans l’Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de consentement (Google User Messaging Platform) s’affiche avant toute annonce. Sans consentement, aucune annonce personnalisée n’est demandée.</p>
+<p>Lorsqu’une annonce est demandée, Google peut traiter l’identifiant publicitaire de l’appareil, l’adresse IP, le modèle de l’appareil et des informations sur l’interaction avec l’annonce, selon <a href="https://policies.google.com/technologies/ads?hl=fr">ses règles publicitaires</a> et <a href="https://policies.google.com/privacy?hl=fr">sa politique de confidentialité</a>.</p>
+<p>Le bouton « Choix publicitaires », en bas de l’application, permet de modifier ou de retirer votre consentement à tout moment. Vous pouvez aussi réinitialiser l’identifiant publicitaire dans les réglages Android (Google &gt; Annonces).</p>
+<h3>Permissions</h3>
+<p><code>INTERNET</code> et <code>ACCESS_NETWORK_STATE</code> pour charger les annonces. <code>AD_ID</code> et les permissions <code>ACCESS_ADSERVICES_*</code> sont ajoutées par le SDK Google Mobile Ads.</p>
+
+<h2 id="simulateur-solaire">Simulateur solaire 2026</h2>
+<p class="meta">Android · com.app.simulateur_solaire_2026</p>
+<p>Les valeurs saisies pour le dimensionnement restent sur l’appareil. L’application ne contacte aucun service externe : les calculs sont faits sur le téléphone. Aucune publicité, aucune mesure d’audience.</p>
+
+<h2 id="boite-a-outils">La boîte à outils des accrocheurs</h2>
+<p class="meta">Android · com.app.la_boite_a_outils_des_accrocheurs</p>
+<p>L’inventaire des tableaux (nom, dimensions, attache, hauteur visée) est enregistré dans le stockage local de l’application. Les calculs sont faits sur le téléphone. L’application ne contient aucune publicité. Aucune donnée n’est transmise à l’éditeur.</p>
+
+<h2 id="en" lang="en">English version</h2>
+<div lang="en">
+<p class="meta">Publisher: Studio Lisible (Jules Imbert) · Contact: <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Updated: 11 December 2026</p>
+<ul>
+  <li>No app asks for an account, a name or an email address. The publisher runs no server for these apps and receives no data from them.</li>
+  <li>Data you enter stays in the app’s private storage on your device and is deleted when you uninstall the app. No data is sold or shared.</li>
+  <li><strong>Receipt Book</strong>: receipts and their photos are stored on the device. The <code>CAMERA</code> permission is used to photograph receipts. No internet access. The only thing that leaves the device is the CSV file you export yourself.</li>
+  <li><strong>Trade Converter</strong>: no permissions, no internet access, nothing leaves the device.</li>
+  <li><strong>Session Timer</strong>: sessions and settings are stored on the device. Notifications and a foreground service keep the countdown running. No internet access.</li>
+  <li><strong>Radio Salon</strong> (Fire TV): queries the public directories radio-browser.info and Apple Podcasts, then streams audio from each station’s or podcast’s server. These services receive the device’s IP address. No ads, no analytics.</li>
+  <li><strong>Field Kit</strong> (Wear OS): location is used only to compute sunrise, sunset and elevation, and is neither stored nor sent. Voice notes go through the watch’s own speech recognition service; the app itself has no microphone permission. No internet access.</li>
+  <li><strong>Watch faces</strong> (Wear OS: Pastel Blocks Watch Face, Memphis Watch Face — Blocks, Black Gold Watch Face, Roman Numerals — Blue, Synthwave Sun Watch Face; packages com.voxwrist.pastel, .memphis, .noiror, .bleuromain, .synthwave): no code, no permissions. Depending on the face, they display time, date, battery and steps provided by the watch, and nothing else.</li>
+  <li><strong>Outils Archi</strong>: shows a Google AdMob banner. In the EEA, the UK and Switzerland, a Google consent form is shown before any ad request. You can change your choice at any time with the “Choix publicitaires” button. Google may process the advertising ID, IP address and device information under its own policies.</li>
+  <li><strong>Solar Simulator</strong> and <strong>Picture Hanger’s Toolbox</strong>: calculations run on the device, data stays on the device. No ads.</li>
+  <li>To exercise your rights, write to <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a>.</li>
+</ul>
+</div>
+
+</main>
+</body>
+</html>
