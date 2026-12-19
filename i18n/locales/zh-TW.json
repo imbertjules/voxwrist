@@ -170,6 +170,15 @@
       "<strong>第三方</strong>，依其自身條款，且僅在你使用時才涉及：Vercel（Ask 2.0.3 及更新版本）、OpenAI、Anthropic、Groq、Google（Gemini API）、Brevo（寄送郵件）、Notion、Todoist、ntfy.sh（若你選擇 ntfy）、Open-Meteo、你自己連結背後的服務，以及你的行事曆或郵件服務供應商。",
       "<strong>免費方案</strong>：使用免費金鑰時，你的資料會經過你在該供應商開設的帳號，並依其條款處理。Google 表示，傳送到免費版 Gemini API 的內容可能被用來改進其產品，並可能由人工審查人員檢視，歐洲經濟區、瑞士與英國的使用者除外，這些地區適用付費服務的資料條款（<a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API 條款</a>）。Groq：<a href=\"https://groq.com/privacy-policy\">隱私權政策</a>。使用免費金鑰時，請避免口述敏感資訊。"
     ],
+    "h2_garmin": "Garmin 應用程式",
+    "garmin_bullets": [
+      "<strong>範圍</strong>：本節涵蓋 Notes 與 Ask 以外的 Voxwrist Garmin 應用程式：Padel Pro、Padel Score Keeper（商店項目「Padel Score Keeper &amp; Tennis」）以及錶面。沒有 Voxwrist 帳戶。發行者並未為這些板網球應用程式或已發布的錶面營運伺服器，也不從它們接收任何資料。",
+      "<strong>Padel Pro 與 Padel Score Keeper — 權限</strong>：Fit、FitContributor 與 Sensor。沒有 Communications 或 Background。程式碼不會直接呼叫 Toybox.Sensor；平均心率從手錶的活動資訊讀取。",
+      "<strong>比賽與 Garmin Connect</strong>：第一分時，應用程式開啟一次活動工作階段。運動項目依設定為板網球（若手錶認得該項目，否則為網球）或網球。若你儲存比賽，工作階段會留在手錶上：運動項目、盤數比分以及雙方盤數。同步到 Garmin Connect 遵循手錶的一般行為。若你重設比賽，工作階段會被捨棄。手錶也會顯示從目前活動讀取的平均心率與卡路里。",
+      "<strong>留在手錶上的內容</strong>：目前比賽、設定（運動項目、金球、搶七、超級搶七）以及最近 10 場比賽的紀錄（日期、比分、時長、平均心率、勝方、得分百分比、發球得分、雙誤）。Padel Pro 還保存 Americano 循環賽、擊球統計、得分紀錄、隊名、最多 5 組預設以及最近 50 場比賽的彙整。這些資料留在應用程式儲存空間。解除安裝應用程式會將其刪除。",
+      "<strong>錶面 — 感測器</strong>：視錶面而定，顯示手錶提供的電量、步數、心率、卡路里或距離。多個錶面宣告 SensorHistory，並讀取氣壓及／或溫度紀錄；釣魚錶面還讀取氣壓趨勢與海拔。LCD Retro 與 Voxwrist Violet 讀取步數與心率紀錄。黑金、藍色羅馬與祖母綠錶面宣告 SensorHistory；其程式碼含有氣壓與溫度讀取，目前顯示讀取電量（黑金、藍色羅馬）或不呼叫這些讀取（祖母綠）。部分錶面也會讀取手錶上既有的天氣狀況。這些讀取用於顯示。",
+      "<strong>錶面 — 網路</strong>：已發布的 Matchday Football 錶面沒有 Communications 或 Background 權限，也不發出網路請求；它讀取步數與電量。同一錶面的另一份原始碼（並非商店發布的那份）宣告了 Communications 與 Background：背景服務最多每 5 分鐘將所選球隊識別碼傳送到中繼 URL，以讀取下一場比賽時間。該原始碼目前寫明的位址是虛構的除錯位址。所檢查的其他錶面既沒有 Communications，也沒有 Background。"
+    ],
     "h2_choices": "你的選擇",
     "choices_p": "在設定中刪除金鑰或解除安裝應用程式，即可停止一切；解除安裝時，待處理的筆記與提醒會被清除。聯絡方式：<a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>。",
     "lang_switch": "Français"

@@ -125,6 +125,7 @@ def build_privacy(loc, meta, assets="../"):
     notes_li = "".join(f"<li>{x}</li>" for x in p["notes_bullets"])
     ask_li = "".join(f"<li>{x}</li>" for x in p["ask_bullets"])
     common_li = "".join(f"<li>{x}</li>" for x in p["common_bullets"])
+    garmin_li = "".join(f"<li>{x}</li>" for x in p["garmin_bullets"])
     return f"""<!doctype html><html lang="{meta['html']}"{dir_attr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{p['title']}</title><link rel="stylesheet" href="{assets}style.css"></head><body><main>
 {switch}
@@ -142,6 +143,10 @@ def build_privacy(loc, meta, assets="../"):
 <h2>{p['h2_common']}</h2>
 <ul>
 {common_li}
+</ul>
+<h2>{p['h2_garmin']}</h2>
+<ul>
+{garmin_li}
 </ul>
 <h2>{p['h2_choices']}</h2><p>{p['choices_p']}</p>
 </main></body></html>

@@ -63,6 +63,20 @@ for meta in langs:
     listing = os.path.join(ROOT, "store-listing", f"{code}.md")
     ck(f"store-listing/{code}.md exists", os.path.isfile(listing))
 
+    loc_path = os.path.join(I18N, "locales", f"{code}.json")
+    if os.path.isfile(loc_path):
+        loc = json.load(open(loc_path, encoding="utf-8"))
+        priv = loc.get("privacy", {})
+        ck(f"{code} privacy has h2_garmin", isinstance(priv.get("h2_garmin"), str) and priv["h2_garmin"])
+        bullets = priv.get("garmin_bullets")
+        ck(f"{code} privacy has 6 garmin_bullets", isinstance(bullets, list) and len(bullets) == 6)
+        page = os.path.join(ROOT, code, "privacy.html")
+        if os.path.isfile(page) and isinstance(priv.get("h2_garmin"), str):
+            html = open(page, encoding="utf-8").read()
+            ck(f"{code}/privacy.html contains garmin heading", f"<h2>{priv['h2_garmin']}</h2>" in html)
+            ck(f"{code}/privacy.html contains FitContributor", "FitContributor" in html)
+            ck(f"{code}/privacy.html contains Matchday Football", "Matchday Football" in html)
+
 ck("locale file for each lang", all(
     os.path.isfile(os.path.join(I18N, "locales", f"{meta['code']}.json"))
     for meta in langs

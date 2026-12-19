@@ -143,6 +143,10 @@ ck('confidentialite : texte et heure du rappel', 'texte et l\'heure du rappel' i
 ck('confidentialite : phrase fausse supprimee', 'stockés uniquement sur la montre' not in pv)
 ck('confidentialite : pas de version non publiee affirmee', 'Ask 2.0.6' not in pv)
 ck('confidentialite : EN coherent', 'reminder text and time go through the relay' in pv)
+ck('confidentialite : section Applis Garmin FR', '<h2>Applis Garmin</h2>' in pv)
+ck('confidentialite : section Garmin apps EN', '<h2>Garmin apps</h2>' in pv)
+ck('confidentialite : permissions padel FitContributor', 'FitContributor' in pv)
+ck('confidentialite : Matchday Football reseau factuel', 'Matchday Football' in pv and 'Communications' in pv)
 
 # rewrite vercel
 vz = read('vercel.json')
