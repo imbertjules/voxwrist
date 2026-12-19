@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacy",
     "h1": "Privacy",
-    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 10 november 2026",
+    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 19 december 2026",
     "h2_principles": "Uitgangspunten",
     "principles_p": "Je brengt je eigen AI-sleutels mee. De Voxwrist-relay stuurt alleen door: hij schrijft nooit audio, teksten, sleutels of inloggegevens naar schijf en bewaart geen toegangslogs (alleen kortlevende, anonieme technische regels: duur, grootte, gebruikt model; geen IP-adres, identificatie of inhoud). Geen accounts, advertenties, trackers, analyses of doorverkoop.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Herinneringen</strong>: de tekst en het tijdstip van de herinnering blijven op het horloge bij de instelling “alleen horloge”. Bij een van beide e-mailbestemmingen (“horloge + agenda-e-mail” of “alleen agenda-e-mail”) lopen de tekst en het tijdstip van de herinnering via de relay, die het agendabestand maakt, en daarna via onze e-mailprovider (Brevo), die het verstuurt naar het e-mailadres voor herinneringen (of naar het adres voor notities als dat leeg is). De relay bewaart een herinnering alleen in de modus alleen e-mail, en alleen om hem met je stem te kunnen annuleren: hij biedt hem niet meer aan zodra hij is afgegaan en de lijst verloopt uiterlijk na 40 dagen. Er wordt niets aan je agenda toegevoegd tenzij je het bestand opent en bevestigt."
     ],
     "h2_common": "Gemeenschappelijk voor beide apps",
+    "h2_garmin": "Garmin Connect IQ-apps",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: houdt punten en sets bij (padel, tennis) en registreert de sessie op je horloge; punten en sets worden toegevoegd als aangepaste velden van de activiteit, die in je Garmin Connect-account komt. Instellingen, teamnamen en wedstrijdgeschiedenis blijven op het horloge. Opgegeven machtigingen: Fit, FitContributor, Sensor. Er wordt niets naar de uitgever gestuurd; de app vraagt geen internettoegang.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (gratis):zelfde principe als Padel Pro — punten, sets en geregistreerde sessie op het horloge, geschiedenis op het horloge. Opgegeven machtigingen: Fit, FitContributor, Sensor. Er wordt niets naar de uitgever gestuurd; de app vraagt geen internettoegang.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: houden hun gegevens in de app-opslag op het horloge. Metal Detecting Log legt zijn sessie, met de GPS-track, vast als een activiteit die in je Garmin Connect-account komt; Bird Life List leest de positie van het horloge om die aan een waarneming te koppelen. Medication &amp; Pill Reminder gebruikt de Background-toestemming om meldingen te activeren. Opgegeven toestemmingen: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), geen (Baby Tracker). Er wordt niets naar de uitgever gestuurd; geen van deze apps vraagt om internettoegang.",
+      "<strong>Wijzerplaten</strong> — {faces}: ze tonen de tijd, de datum en de metingen die het horloge levert (stappen, hartslag, batterij…). Sommige vragen de machtiging SensorHistory (sensorhistorie). Ze schrijven niets en vragen geen internettoegang.",
+      "<strong>Gegevensvelden</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: ze verschijnen tijdens een activiteit en voegen hun metingen (resterend daglicht, afstand, tempo, helling, VAM, split, cadans) toe aan de aangepaste velden van de activiteit (machtiging FitContributor; Trail leest ook je hartslagzones, machtiging UserProfile). Er wordt niets naar de uitgever gestuurd; de app vraagt geen internettoegang."
+    ],
     "common_bullets": [
       "<strong>Sleutels en inloggegevens</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): ingevoerd in Garmin Connect, door Garmin opgeslagen in de app-instellingen op je horloge, bij elk verzoek naar de relay gestuurd en alleen gebruikt om namens jou de betreffende dienst aan te roepen.",
       "<strong>Horloge-identificatie</strong>: wordt alleen gebruikt om het aantal verzoeken te beperken (per uur/dag) en om je antwoorden voor jou te reserveren; in het geheugen wordt alleen een hash bewaard.",

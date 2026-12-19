@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Prywatność",
     "h1": "Prywatność",
-    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · przekaźnik 2.5 · 10 listopada 2026",
+    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · przekaźnik 2.5 · 19 grudnia 2026",
     "h2_principles": "Zasady",
     "principles_p": "Używasz własnych kluczy AI. Przekaźnik Voxwrist tylko przekazuje dane dalej: nigdy nie zapisuje na dysku nagrań, tekstów, kluczy ani danych uwierzytelniających i nie przechowuje logów dostępu (tylko krótkotrwałe, anonimowe wpisy techniczne: czasy trwania, rozmiary, użyty model; bez adresu IP, identyfikatora ani treści). Bez kont, reklam, trackerów, analityki i odsprzedaży danych.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Przypomnienia</strong>: tekst i godzina przypomnienia pozostają na zegarku przy ustawieniu „tylko zegarek”. Przy każdym z miejsc docelowych e-mail („zegarek + e-mail z kalendarzem” lub „tylko e-mail z kalendarzem”) tekst i godzina przypomnienia przechodzą przez przekaźnik, który tworzy plik kalendarza, a następnie przez naszego dostawcę poczty (Brevo), który wysyła go na adres e-mail do przypomnień (lub na adres do notatek, jeśli tamten jest pusty). Przekaźnik przechowuje przypomnienie tylko w trybie tylko e-mail i wyłącznie po to, aby można je było anulować głosem: przestaje je oferować, gdy zadzwoniło, a lista wygasa najpóźniej po 40 dniach. Nic nie jest dodawane do Twojego kalendarza, dopóki nie otworzysz pliku i nie potwierdzisz."
     ],
     "h2_common": "Wspólne dla obu aplikacji",
+    "h2_garmin": "Aplikacje Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: liczy punkty i sety (padel, tenis) i zapisuje sesję w zegarku; punkty i sety są dodawane jako pola niestandardowe aktywności, która trafia do Twojego konta Garmin Connect. Ustawienia, nazwy drużyn i historia meczów zostają w zegarku. Zadeklarowane uprawnienia: Fit, FitContributor, Sensor. Nic nie jest wysyłane do wydawcy; aplikacja nie prosi o dostęp do internetu.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (bezpłatna): ta sama zasada co Padel Pro — punkty, sety i zapisana sesja w zegarku, historia w zegarku. Zadeklarowane uprawnienia: Fit, FitContributor, Sensor. Nic nie jest wysyłane do wydawcy; aplikacja nie prosi o dostęp do internetu.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: przechowują dane w pamięci aplikacji na zegarku. Metal Detecting Log zapisuje sesję wraz ze śladem GPS jako aktywność, która trafia do Twojego konta Garmin Connect; Bird Life List odczytuje pozycję zegarka, aby dołączyć ją do obserwacji. Medication &amp; Pill Reminder używa uprawnienia Background do wyzwalania przypomnień. Zadeklarowane uprawnienia: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), brak (Baby Tracker). Do wydawcy nic nie jest wysyłane; żadna z tych aplikacji nie prosi o dostęp do Internetu.",
+      "<strong>Tarcze zegarka</strong> — {faces}: pokazują godzinę, datę i pomiary udostępniane przez zegarek (kroki, tętno, bateria…). Niektóre deklarują uprawnienie SensorHistory (historia czujników). Niczego nie zapisują i nie proszą o dostęp do internetu.",
+      "<strong>Pola danych</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: pojawiają się podczas aktywności i dodają swoje pomiary (pozostały czas dnia, dystans, tempo, nachylenie, VAM, split, kadencja) do pól niestandardowych aktywności (uprawnienie FitContributor; Trail czyta też Twoje strefy tętna, uprawnienie UserProfile). Nic nie jest wysyłane do wydawcy; aplikacja nie prosi o dostęp do internetu."
+    ],
     "common_bullets": [
       "<strong>Klucze i dane uwierzytelniające</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): wpisywane w Garmin Connect, przechowywane przez Garmin w ustawieniach aplikacji na Twoim zegarku, wysyłane do przekaźnika z każdym żądaniem i używane wyłącznie do wywołania odpowiedniej usługi w Twoim imieniu.",
       "<strong>Identyfikator zegarka</strong>: używany wyłącznie do ograniczania liczby żądań (na godzinę/dzień) i do zarezerwowania odpowiedzi tylko dla Ciebie; w pamięci przechowywany jest tylko skrót.",

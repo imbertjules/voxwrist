@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacidad",
     "h1": "Privacidad",
-    "version_line": "Voxwrist Notes 2.1 y Voxwrist Ask 2.0 · relay 2.5 · 10 de noviembre de 2026",
+    "version_line": "Voxwrist Notes 2.1 y Voxwrist Ask 2.0 · relay 2.5 · 19 de diciembre de 2026",
     "h2_principles": "Principios",
     "principles_p": "Tú aportas tus propias claves de IA. El relay de Voxwrist solo reenvía: nunca escribe en disco audio, textos, claves ni credenciales, y no guarda registros de acceso (solo líneas técnicas anónimas y de corta duración: duraciones, tamaños, modelo utilizado; ni IP, ni identificador, ni contenido). Sin cuentas, anuncios, rastreadores, analíticas ni reventa.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Recordatorios</strong>: el texto y la hora del recordatorio se quedan en el reloj con el ajuste “solo reloj”. Con cualquiera de los dos destinos por correo (“reloj + correo de calendario” o “solo correo de calendario”), el texto y la hora del recordatorio pasan por el relay, que genera el archivo de calendario, y después por nuestro proveedor de correo (Brevo), que lo envía a la dirección de correo de recordatorios (o a la de las notas si esta está vacía). El relay conserva un recordatorio solo en el modo solo correo, y únicamente para poder cancelarlo por voz: deja de ofrecerlo una vez que ha sonado y la lista caduca como máximo a los 40 días. No se añade nada a tu calendario a menos que abras el archivo y lo confirmes."
     ],
     "h2_common": "Común a ambas apps",
+    "h2_garmin": "Aplicaciones Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: cuenta los puntos y los sets (pádel, tenis) y registra la sesión en el reloj; los puntos y los sets se añaden como campos personalizados de la actividad, que llega a tu cuenta de Garmin Connect. Los ajustes, los nombres de equipo y el historial de partidos se quedan en el reloj. Permisos declarados: Fit, FitContributor, Sensor. No se envía nada al editor; la app no pide acceso a Internet.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (gratuita): mismo principio que Padel Pro — puntos, sets y sesión registrada en el reloj, historial en el reloj. Permisos declarados: Fit, FitContributor, Sensor. No se envía nada al editor; la app no pide acceso a Internet.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: guardan sus datos en el almacenamiento de la aplicación en el reloj. Metal Detecting Log registra su sesión, con su recorrido GPS, como una actividad que llega a tu cuenta de Garmin Connect; Bird Life List lee la posición del reloj para adjuntarla a una observación. Medication &amp; Pill Reminder usa el permiso Background para activar los avisos. Permisos declarados: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ninguno (Baby Tracker). No se envía nada al editor; ninguna de estas aplicaciones solicita acceso a Internet.",
+      "<strong>Esferas de reloj</strong> — {faces}: muestran la hora, la fecha y las medidas que ofrece el reloj (pasos, frecuencia cardíaca, batería…). Algunas declaran el permiso SensorHistory (historial de sensores). No escriben nada y no piden acceso a Internet.",
+      "<strong>Campos de datos</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: aparecen durante una actividad y añaden sus medidas (luz diurna restante, distancia, ritmo, pendiente, VAM, parcial, cadencia) a los campos personalizados de la actividad (permiso FitContributor; Trail también lee tus zonas de frecuencia cardíaca, permiso UserProfile). No se envía nada al editor; la app no pide acceso a Internet."
+    ],
     "common_bullets": [
       "<strong>Claves y credenciales</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): se introducen en Garmin Connect, Garmin las guarda en los ajustes de la app en tu reloj, se envían al relay con cada solicitud y se usan únicamente para llamar por ti al servicio correspondiente.",
       "<strong>Identificador del reloj</strong>: se usa solo para limitar las solicitudes (por hora/día) y para reservarte tus respuestas; en memoria solo se conserva un hash.",

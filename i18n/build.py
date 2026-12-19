@@ -118,8 +118,55 @@ def build_guide(loc, meta, assets="../"):
 """
 
 
+# Noms des cadrans publiés (fiches Store, ordre d'affichage de docs/ETAT-STORE.md côté
+# garmin-central). Noms propres, non traduits : insérés dans la puce « Cadrans ».
+GARMIN_FACES = [
+    "Carbon Gears Watch Face",
+    "Particle Seconds Watch Face",
+    "Radar Sweep Watch Face",
+    "Aurora Watch Face — Progress Rings",
+    "Big Digits Watch Face — Huge Time",
+    "Black & Gold Luxury Analog Watch Face",
+    "Camo Field: Camouflage Tactical Watch Face",
+    "Dual Time Zone Watch Face — World Time",
+    "Editorial Serif Watch Face",
+    "Egg Pan Watch Face — Steps Cook an Egg",
+    "Fishing Watch Face — Pike & Sun Peak",
+    "Flex Customizable Watch Face",
+    "Four Rings Data Watch Face",
+    "Matchday Football & Soccer Watch Face",
+    "Memphis Style Watch Face",
+    "Metrics Grid Data Watch Face",
+    "Monolith — Bold Minimal Watch Face",
+    "Neon Bay — Synthwave Sunset Watch Face",
+    "Night Instrument Analog Watch Face",
+    "Pastel Colour-Block Watch Face",
+    "Pike Bezel: AMOLED Fishing Watch Face",
+    "Pixel Arcade Watch Face",
+    "Reticle: Tactical Data Watch Face",
+    "Roman Numeral Blue Watch Face",
+    "Solar Arc Watch Face",
+    "LCD Retro — 80s Digital Watch Face",
+    "Synthwave Watch Face — Neon Sun",
+    "Tourbillon Watch Face — Emerald",
+    "Voxwrist Violet — Purple Watch Face",
+    "Y2K Neon Watch Face",
+    "Crystal Gem Watch Face",
+    "ECG Trace Watch Face",
+    "Liquid Gradient Watch Face",
+    "Lowpoly Mountain Watch Face",
+]
+
+
 def build_privacy(loc, meta, assets="../"):
     p = loc["privacy"]
+    garmin = ""
+    if p.get("h2_garmin"):
+        faces = ", ".join(GARMIN_FACES)
+        garmin_li = "".join(
+            f"<li>{x.replace('{faces}', faces)}</li>" for x in p["garmin_bullets"]
+        )
+        garmin = f'<h2>{p["h2_garmin"]}</h2>\n<ul>\n{garmin_li}\n</ul>\n'
     dir_attr = f' dir="{meta["dir"]}"' if meta.get("dir") == "rtl" else ""
     switch = f'<a class="lang" href="{assets}privacy.html">{p["lang_switch"]}</a>'
     notes_li = "".join(f"<li>{x}</li>" for x in p["notes_bullets"])
@@ -143,7 +190,7 @@ def build_privacy(loc, meta, assets="../"):
 <ul>
 {common_li}
 </ul>
-<h2>{p['h2_choices']}</h2><p>{p['choices_p']}</p>
+{garmin}<h2>{p['h2_choices']}</h2><p>{p['choices_p']}</p>
 </main></body></html>
 """
 

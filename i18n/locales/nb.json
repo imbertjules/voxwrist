@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Personvern",
     "h1": "Personvern",
-    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relé 2.5 · 10. november 2026",
+    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relé 2.5 · 19. desember 2026",
     "h2_principles": "Prinsipper",
     "principles_p": "Du tar med dine egne AI-nøkler. Voxwrist-reléet videresender bare: det skriver aldri lyd, tekster, nøkler eller legitimasjon til disk og beholder ingen tilgangslogger (bare kortvarige, anonyme tekniske linjer: varigheter, størrelser, modell som er brukt; ingen IP, identifikator eller innhold). Ingen kontoer, annonser, sporere, analyse eller videresalg.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Påminnelser</strong>: påminnelsens tekst og tidspunkt blir på klokken med innstillingen «bare klokke». Med en av e-postmottakerne («klokke + kalender-e-post» eller «bare kalender-e-post») går påminnelsens tekst og tidspunkt gjennom reléet, som bygger kalenderfilen, og deretter gjennom e-postleverandøren vår (Brevo), som sender den til e-postadressen for påminnelser (eller notatadressen hvis den er tom). Reléet beholder en påminnelse bare i modusen bare e-post, og bare slik at den kan avbrytes med stemmen: det slutter å tilby den når den har ringt, og listen utløper etter høyst 40 dager. Ingenting legges til i kalenderen din med mindre du åpner filen og bekrefter."
     ],
     "h2_common": "Felles for begge appene",
+    "h2_garmin": "Garmin Connect IQ-apper",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: teller poeng og sett (padel, tennis) og tar opp økten på klokken; poeng og sett legges til som egne felt i aktiviteten, som går til Garmin Connect-kontoen din. Innstillinger, lagnavn og kamphistorikk blir på klokken. Oppgitte tillatelser: Fit, FitContributor, Sensor. Ingenting sendes til utgiveren; appen ber ikke om internettilgang.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (gratis): samme prinsipp som Padel Pro — poeng, sett og opptatt økt på klokken, historikk på klokken. Oppgitte tillatelser: Fit, FitContributor, Sensor. Ingenting sendes til utgiveren; appen ber ikke om internettilgang.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: beholder dataene sine i app-lagringen på klokken. Metal Detecting Log registrerer økten, med GPS-sporet, som en aktivitet som havner i Garmin Connect-kontoen din; Bird Life List leser klokkens posisjon for å knytte den til en observasjon. Medication &amp; Pill Reminder bruker Background-tillatelsen til å utløse påminnelser. Erklærte tillatelser: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ingen (Baby Tracker). Ingenting sendes til utgiveren; ingen av disse appene ber om Internett-tilgang.",
+      "<strong>Urskiver</strong> — {faces}: de viser klokkeslett, dato og målingene klokken gir (skritt, puls, batteri…). Noen oppgir tillatelsen SensorHistory (sensorhistorikk). De skriver ingenting og ber ikke om internettilgang.",
+      "<strong>Datafelt</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: de vises under en aktivitet og legger målingene sine (gjenstående dagslys, distanse, tempo, stigning, VAM, split, kadence) til aktivitetens egne felt (tillatelsen FitContributor; Trail leser også pulssonene dine, tillatelsen UserProfile). Ingenting sendes til utgiveren; appen ber ikke om internettilgang."
+    ],
     "common_bullets": [
       "<strong>Nøkler og legitimasjon</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): skrives inn i Garmin Connect, lagres av Garmin i appinnstillingene på klokken din, sendes til reléet sammen med hver forespørsel og brukes bare til å kalle den aktuelle tjenesten på dine vegne.",
       "<strong>Klokkeidentifikator</strong>: brukes bare til hastighetsbegrensning (forespørsler per time/dag) og til å reservere svarene dine for deg; bare en hash lagres i minnet.",
