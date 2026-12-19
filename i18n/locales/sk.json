@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Súkromie",
     "h1": "Súkromie",
-    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 10. novembra 2026",
+    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 19. decembra 2026",
     "h2_principles": "Zásady",
     "principles_p": "Vlastné AI kľúče prinášaš ty. Relay Voxwrist iba prepája: nikdy nezapisuje zvuk, texty, kľúče ani prihlasovacie údaje na disk a neuchováva prístupové logy (iba krátkodobé anonymné technické riadky: trvanie, veľkosť, použitý model; žiadna IP adresa, identifikátor ani obsah). Žiadne účty, reklamy, sledovače, analytika ani predaj údajov.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Pripomienky</strong>: text a čas pripomienky zostávajú v hodinkách pri nastavení „iba hodinky“. Pri ktoromkoľvek e-mailovom cieli („hodinky + e-mail s kalendárom“ alebo „iba e-mail s kalendárom“) prechádzajú text a čas pripomienky cez relay, ktorý vytvorí súbor kalendára, a potom cez nášho poskytovateľa e-mailov (Brevo), ktorý ho odošle na e-mailovú adresu pre pripomienky (alebo na adresu pre poznámky, ak je táto prázdna). Relay si pripomienku ponecháva iba v režime iba e-mail, a to len preto, aby sa dala zrušiť hlasom: prestane ju ponúkať, keď zazvonila, a zoznam vyprší najneskôr po 40 dňoch. Do tvojho kalendára sa nič nepridá, kým súbor neotvoríš a nepotvrdíš."
     ],
     "h2_common": "Spoločné pre obe aplikácie",
+    "h2_garmin": "Aplikácie Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: počíta body a sety (padel, tenis) a zaznamenáva tréning do hodiniek; body a sety sa pridajú ako vlastné polia aktivity, ktorá sa uloží do vášho účtu Garmin Connect. Nastavenia, názvy tímov a história zápasov zostávajú v hodinkách. Deklarované povolenia: Fit, FitContributor, Sensor. Vydavateľovi sa nič neposiela; aplikácia nežiada prístup na internet.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (zdarma): rovnaký princíp ako Padel Pro — body, sety a zaznamenaný tréning v hodinkách, história v hodinkách. Deklarované povolenia: Fit, FitContributor, Sensor. Vydavateľovi sa nič neposiela; aplikácia nežiada prístup na internet.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: uchovávajú svoje dáta v úložisku aplikácie v hodinkách. Metal Detecting Log zaznamenáva svoju reláciu s GPS trasou ako aktivitu, ktorá príde do vášho účtu Garmin Connect; Bird Life List číta polohu hodiniek, aby ju pripojil k pozorovaniu. Medication &amp; Pill Reminder používa povolenie Background na spustenie upozornení. Deklarované povolenia: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), žiadne (Baby Tracker). Vydavateľovi sa nič neposiela; žiadna z týchto aplikácií nežiada prístup na internet.",
+      "<strong>Ciferníky</strong> — {faces}: zobrazujú čas, dátum a údaje poskytnuté hodinkami (kroky, tepová frekvencia, batéria…). Niektoré deklarujú povolenie SensorHistory (história senzorov). Nič nezapisujú a nežiadajú prístup na internet.",
+      "<strong>Dátové polia</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: zobrazujú sa počas aktivity a pridávajú svoje údaje (zvyšné denné svetlo, vzdialenosť, tempo, sklon, VAM, split, kadencia) do vlastných polí aktivity (povolenie FitContributor; Trail tiež číta vaše tepové zóny, povolenie UserProfile). Vydavateľovi sa nič neposiela; aplikácia nežiada prístup na internet."
+    ],
     "common_bullets": [
       "<strong>Kľúče a prihlasovacie údaje</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): zadávajú sa v Garmin Connect, Garmin ich ukladá v nastaveniach aplikácie v tvojich hodinkách, s každou požiadavkou sa odosielajú na relay a používajú sa iba na to, aby sa za teba zavolala príslušná služba.",
       "<strong>Identifikátor hodiniek</strong>: používa sa iba na obmedzenie frekvencie (požiadavky za hodinu/deň) a na vyhradenie tvojich odpovedí len pre teba; v pamäti sa uchováva iba hash.",

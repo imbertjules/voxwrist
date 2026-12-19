@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Zasebnost",
     "h1": "Zasebnost",
-    "version_line": "Voxwrist Notes 2.1 in Voxwrist Ask 2.0 · posrednik 2.5 · 10. november 2026",
+    "version_line": "Voxwrist Notes 2.1 in Voxwrist Ask 2.0 · posrednik 2.5 · 19. december 2026",
     "h2_principles": "Načela",
     "principles_p": "Lastne AI-ključe prineseš ti. Posrednik (relay) Voxwrist samo posreduje: zvoka, besedil, ključev ali poverilnic nikoli ne zapiše na disk in ne vodi dnevnikov dostopa (samo kratkotrajne anonimne tehnične vrstice: trajanje, velikosti, uporabljeni model; brez naslova IP, identifikatorja ali vsebine). Brez računov, oglasov, sledilnikov, analitike in preprodaje.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Opomniki</strong>: besedilo in čas opomnika ostaneta na uri z nastavitvijo »samo ura«. Pri katerem koli e-poštnem cilju (»ura + e-pošta s koledarjem« ali »samo e-pošta s koledarjem«) besedilo in čas opomnika gresta prek posrednika, ki sestavi koledarsko datoteko, nato pa prek našega ponudnika e-pošte (Brevo), ki jo pošlje na e-poštni naslov za opomnike (ali na naslov za zapiske, če je prvi prazen). Posrednik opomnik obdrži samo v načinu samo e-pošta in le zato, da ga je mogoče preklicati z glasom: ponujati ga preneha, ko je zazvonil, seznam pa poteče najpozneje po 40 dneh. V tvoj koledar se ne doda nič, razen če datoteko odpreš in potrdiš."
     ],
     "h2_common": "Skupno obema aplikacijama",
+    "h2_garmin": "Aplikacije Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: šteje točke in sete (padel, tenis) in zapiše vadbo na uri; točke in seti se dodajo kot polja po meri v aktivnosti, ki pride v vaš račun Garmin Connect. Nastavitve, imena ekip in zgodovina dvobojev ostanejo na uri. Prijavljena dovoljenja: Fit, FitContributor, Sensor. Izdajatelju se ne pošilja nič; aplikacija ne zahteva dostopa do interneta.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (brezplačna): enako kot Padel Pro — točke, seti in zabeležena vadba na uri, zgodovina na uri. Prijavljena dovoljenja: Fit, FitContributor, Sensor. Izdajatelju se ne pošilja nič; aplikacija ne zahteva dostopa do interneta.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: hranijo svoje podatke v shrambi aplikacije na uri. Metal Detecting Log zabeleži sejo z GPS sledjo kot aktivnost, ki pride v vaš račun Garmin Connect; Bird Life List prebere položaj ure, da ga priloži opazovanju. Medication &amp; Pill Reminder uporablja dovoljenje Background za sprožanje opozoril. Deklarirana dovoljenja: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), nobeno (Baby Tracker). Izdajatelju se ne pošilja nič; nobena od teh aplikacij ne zahteva dostopa do interneta.",
+      "<strong>Številčnice</strong> — {faces}: prikazujejo uro, datum in meritve, ki jih ponuja ura (koraki, srčni utrip, baterija…). Nekatere prijavijo dovoljenje SensorHistory (zgodovina senzorjev). Ničesar ne zapišejo in ne zahtevajo dostopa do interneta.",
+      "<strong>Podatkovna polja</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: prikažejo se med aktivnostjo in svoje meritve (preostala dnevna svetloba, razdalja, tempo, naklon, VAM, split, kadenca) dodajo poljem po meri v aktivnosti (dovoljenje FitContributor; Trail prebere tudi vaša območja srčnega utripa, dovoljenje UserProfile). Izdajatelju se ne pošilja nič; aplikacija ne zahteva dostopa do interneta."
+    ],
     "common_bullets": [
       "<strong>Ključi in poverilnice</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): vnesejo se v Garmin Connect, Garmin jih shrani v nastavitvah aplikacije na tvoji uri, z vsako zahtevo se pošljejo posredniku in se uporabijo samo za klic ustrezne storitve v tvojem imenu.",
       "<strong>Identifikator ure</strong>: uporablja se samo za omejevanje hitrosti (zahteve na uro/dan) in za rezervacijo tvojih odgovorov zate; v pomnilniku se hrani samo zgoščena vrednost.",

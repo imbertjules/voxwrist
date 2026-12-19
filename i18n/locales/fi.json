@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Tietosuoja",
     "h1": "Tietosuoja",
-    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 10. marraskuuta 2026",
+    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 19. joulukuuta 2026",
     "h2_principles": "Periaatteet",
     "principles_p": "Tuot omat tekoälyavaimesi. Voxwrist-relay vain välittää: se ei koskaan kirjoita ääntä, tekstejä, avaimia tai tunnuksia levylle eikä pidä käyttölokeja (vain lyhytikäisiä anonyymejä teknisiä rivejä: kestot, koot, käytetty malli; ei IP-osoitetta, tunnistetta eikä sisältöä). Ei tilejä, mainoksia, seuraimia, analytiikkaa eikä jälleenmyyntiä.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Muistutukset</strong>: muistutuksen teksti ja aika pysyvät kellossa ”vain kello” -asetuksella. Kummallakin sähköpostikohteella (”kello + kalenterisähköposti” tai ”vain kalenterisähköposti”) muistutuksen teksti ja aika kulkevat relayn kautta, joka muodostaa kalenteritiedoston, ja sen jälkeen sähköpostipalveluntarjoajamme (Brevo) kautta, joka lähettää sen muistutusten sähköpostiosoitteeseen (tai muistiinpanojen osoitteeseen, jos se on tyhjä). Relay säilyttää muistutuksen vain sähköpostitilassa ja vain siksi, että se voidaan peruuttaa äänellä: se lopettaa muistutuksen tarjoamisen, kun se on soinut, ja lista vanhenee viimeistään 40 päivän kuluttua. Kalenteriisi ei lisätä mitään, ellet avaa tiedostoa ja vahvista."
     ],
     "h2_common": "Yhteistä molemmille sovelluksille",
+    "h2_garmin": "Garmin Connect IQ -sovellukset",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: laskee pisteet ja erät (padel, tennis) ja tallentaa harjoituksen kelloosi; pisteet ja erät lisätään aktiviteetin mukautettuihin kenttiin, joka siirtyy Garmin Connect -tiliisi. Asetukset, joukkueiden nimet ja otteluhistoria pysyvät kellossa. Ilmoitetut käyttöoikeudet: Fit, FitContributor, Sensor. Julkaisijalle ei lähetetä mitään; sovellus ei pyydä internetyhteyttä.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (ilmainen): sama periaate kuin Padel Prossa — pisteet, erät ja tallennettu harjoitus kellossa, historia kellossa. Ilmoitetut käyttöoikeudet: Fit, FitContributor, Sensor. Julkaisijalle ei lähetetä mitään; sovellus ei pyydä internetyhteyttä.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: säilyttävät tietonsa sovelluksen tallennustilassa kellossa. Metal Detecting Log tallentaa istuntonsa GPS-jäljityksen kera aktiviteetiksi, joka päätyy Garmin Connect -tiliisi; Bird Life List lukee kellon sijainnin liittääkseen sen havaintoon. Medication &amp; Pill Reminder käyttää Background-lupaa hälytysten laukaisemiseen. Ilmoitetut luvat: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ei mitään (Baby Tracker). Julkaisijalle ei lähetetä mitään; mikään näistä sovelluksista ei pyydä internetyhteyttä.",
+      "<strong>Kellotaulut</strong> — {faces}: ne näyttävät ajan, päivämäärän ja kellon tarjoamat mittaukset (askeleet, syke, akku…). Jotkin ilmoittavat SensorHistory-käyttöoikeuden (anturihistoria). Ne eivät kirjoita mitään eivätkä pyydä internetyhteyttä.",
+      "<strong>Tietokentät</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: ne näkyvät aktiviteetin aikana ja lisäävät mittauksensa (jäljellä oleva päivänvalo, matka, vauhti, kaltevuus, VAM, split, kadenssi) aktiviteetin mukautettuihin kenttiin (FitContributor-käyttöoikeus; Trail lukee myös sykealueesi, UserProfile-käyttöoikeus). Julkaisijalle ei lähetetä mitään; sovellus ei pyydä internetyhteyttä."
+    ],
     "common_bullets": [
       "<strong>Avaimet ja tunnukset</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): syötetään Garmin Connectissa, Garmin tallentaa ne kellosi sovellusasetuksiin, ne lähetetään relaylle jokaisen pyynnön mukana ja niitä käytetään vain kyseisen palvelun kutsumiseen puolestasi.",
       "<strong>Kellon tunniste</strong>: käytetään vain pyyntöjen rajoittamiseen (tunnissa/päivässä) ja vastaustesi varaamiseen sinulle; muistissa säilytetään vain tiiviste.",

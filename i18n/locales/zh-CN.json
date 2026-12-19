@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — 隐私",
     "h1": "隐私",
-    "version_line": "Voxwrist Notes 2.1 和 Voxwrist Ask 2.0 · 中继 2.5 · 2026 年 11 月 10 日",
+    "version_line": "Voxwrist Notes 2.1 和 Voxwrist Ask 2.0 · 中继 2.5 · 2026 年 12 月 19 日",
     "h2_principles": "原则",
     "principles_p": "AI 密钥由你自带。Voxwrist 中继只负责转发：绝不会将音频、文字、密钥或凭据写入磁盘，也不保留访问日志（只有短期存在的匿名技术记录：时长、大小、所用模型；不含 IP、标识符或内容）。没有账户、广告、跟踪器、统计分析，也不转售数据。",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>提醒</strong>：在“仅手表”设置下，提醒的文字和时间保留在手表上。若选择任一邮件去向（“手表 + 日历邮件”或“仅日历邮件”），提醒的文字和时间会经过中继（由其生成日历文件），再经过我们的邮件服务商（Brevo），由其发送到提醒邮箱地址（如果该地址为空，则发送到笔记邮箱地址）。中继仅在仅邮件模式下保留提醒，且仅为了能够通过语音取消：提醒响过之后即不再提供，该列表最多保留 40 天后失效。除非你打开文件并确认，否则不会向你的日历添加任何内容。"
     ],
     "h2_common": "两款应用的共同事项",
+    "h2_garmin": "Garmin Connect IQ 应用",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>：记录板式和网球的得分与盘数，并把这次运动记录在手表上；得分和盘数作为活动的自定义字段加入，随活动进入你的 Garmin Connect 账户。设置、队伍名称和比赛历史保存在手表上。声明的权限：Fit、FitContributor、Sensor。不会向发布者发送任何内容；应用不请求互联网访问。",
+      "<strong>Padel Score Keeper &amp; Tennis</strong>（免费）：与 Padel Pro 相同——得分、盘数和运动记录保存在手表上，历史也保存在手表上。声明的权限：Fit、FitContributor、Sensor。不会向发布者发送任何内容；应用不请求互联网访问。",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>：数据保存在手表的应用存储中。Metal Detecting Log 将这次记录连同 GPS 轨迹保存为活动，进入你的 Garmin Connect 账户；Bird Life List 读取手表位置以附加到观察记录。Medication &amp; Pill Reminder 使用 Background 权限触发提醒。声明的权限：Background（Medication）、Positioning、Fit、FitContributor（Metal Detecting Log）、Positioning（Bird Life List）、无（Baby Tracker）。不会向发布者发送任何内容；这些应用都不请求互联网访问。",
+      "<strong>表盘</strong> — {faces}：显示时间、日期以及手表提供的测量值（步数、心率、电量等）。部分表盘声明 SensorHistory 权限（传感器历史）。它们不写入任何内容，也不请求互联网访问。",
+      "<strong>数据字段</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM：在活动期间显示，并把测量值（剩余日照、距离、配速、坡度、VAM、分段、踏频）加入活动的自定义字段（FitContributor 权限；Trail 还会读取你的心率区间，UserProfile 权限）。不会向发布者发送任何内容；应用不请求互联网访问。"
+    ],
     "common_bullets": [
       "<strong>密钥与凭据</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：在 Garmin Connect 中输入，由 Garmin 存储在手表的应用设置中，每次请求时发送到中继，且仅用于代你调用相应的服务。",
       "<strong>手表标识符</strong>：仅用于限制请求频率（每小时/每天的请求数）以及将你的回答专属于你；内存中只保留哈希值。",

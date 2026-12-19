@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privasi",
     "h1": "Privasi",
-    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · relay 2.5 · 10 November 2026",
+    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · relay 2.5 · 19 Desember 2026",
     "h2_principles": "Prinsip",
     "principles_p": "Kamu menyediakan kunci AI sendiri. Relay Voxwrist hanya meneruskan: relay tidak pernah menulis audio, teks, kunci, atau kredensial ke disk dan tidak menyimpan log akses (hanya baris teknis anonim berumur pendek: durasi, ukuran, model yang dipakai; tanpa IP, pengenal, atau isi). Tanpa akun, iklan, pelacak, analitik, atau penjualan kembali.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Pengingat</strong>: teks dan waktu pengingat tetap di jam tangan dengan pengaturan “hanya jam tangan”. Dengan salah satu tujuan email (“jam tangan + email kalender” atau “hanya email kalender”), teks dan waktu pengingat melewati relay, yang membuat file kalender, lalu melewati penyedia email kami (Brevo), yang mengirimkannya ke alamat email pengingat (atau ke alamat catatan jika yang itu kosong). Relay hanya menyimpan pengingat dalam mode hanya-email, dan hanya agar pengingat bisa dibatalkan dengan suara: relay berhenti menawarkannya setelah berbunyi, dan daftarnya kedaluwarsa paling lama setelah 40 hari. Tidak ada yang ditambahkan ke kalendermu kecuali kamu membuka file dan mengonfirmasi."
     ],
     "h2_common": "Berlaku untuk kedua aplikasi",
+    "h2_garmin": "Aplikasi Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: menghitung poin dan set (padel, tenis) dan merekam sesi di jam; poin dan set ditambahkan sebagai bidang khusus aktivitas, yang masuk ke akun Garmin Connect Anda. Pengaturan, nama tim, dan riwayat pertandingan tetap di jam. Izin yang dideklarasikan: Fit, FitContributor, Sensor. Tidak ada yang dikirim ke penerbit; aplikasi tidak meminta akses Internet.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (gratis): prinsip yang sama dengan Padel Pro — poin, set, dan sesi yang direkam di jam, riwayat di jam. Izin yang dideklarasikan: Fit, FitContributor, Sensor. Tidak ada yang dikirim ke penerbit; aplikasi tidak meminta akses Internet.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: menyimpan datanya di penyimpanan aplikasi pada jam. Metal Detecting Log mencatat sesinya, dengan jejak GPS-nya, sebagai aktivitas yang masuk ke akun Garmin Connect Anda; Bird Life List membaca posisi jam untuk melampirkannya ke sebuah pengamatan. Medication &amp; Pill Reminder menggunakan izin Background untuk memicu pengingat. Izin yang dideklarasikan: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), tidak ada (Baby Tracker). Tidak ada yang dikirim ke penerbit; aplikasi ini tidak meminta akses Internet.",
+      "<strong>Tampilan jam</strong> — {faces}: menampilkan waktu, tanggal, dan pengukuran yang disediakan jam (langkah, detak jantung, baterai…). Sebagian mendeklarasikan izin SensorHistory (riwayat sensor). Tidak menulis apa pun dan tidak meminta akses Internet.",
+      "<strong>Bidang data</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: muncul selama aktivitas dan menambahkan pengukurannya (sisa cahaya hari, jarak, laju, kemiringan, VAM, split, irama kayuh) ke bidang khusus aktivitas (izin FitContributor; Trail juga membaca zona detak jantung Anda, izin UserProfile). Tidak ada yang dikirim ke penerbit; aplikasi tidak meminta akses Internet."
+    ],
     "common_bullets": [
       "<strong>Kunci dan kredensial</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): dimasukkan di Garmin Connect, disimpan oleh Garmin di pengaturan aplikasi pada jam tanganmu, dikirim ke relay pada setiap permintaan, dan hanya digunakan untuk memanggil layanan terkait atas namamu.",
       "<strong>Pengenal jam tangan</strong>: hanya dipakai untuk pembatasan laju (permintaan per jam/hari) dan agar jawabanmu hanya dikirim kepadamu; hanya hash yang disimpan di memori.",

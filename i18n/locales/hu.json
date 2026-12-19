@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Adatvédelem",
     "h1": "Adatvédelem",
-    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. november 10.",
+    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. december 19.",
     "h2_principles": "Alapelvek",
     "principles_p": "A saját MI-kulcsaidat te adod meg. A Voxwrist relay csak továbbít: soha nem ír lemezre hangot, szöveget, kulcsot vagy hitelesítő adatot, és nem vezet hozzáférési naplót (csak rövid életű, névtelen technikai sorokat: időtartamok, méretek, használt modell; nincs IP-cím, azonosító vagy tartalom). Nincs fiók, hirdetés, nyomkövető, analitika és újraértékesítés.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Emlékeztetők</strong>: az emlékeztető szövege és időpontja a „csak óra” beállítással az órán marad. Bármelyik e-mailes célhellyel („óra + naptáras e-mail” vagy „csak naptáras e-mail”) az emlékeztető szövege és időpontja a relayen megy át, amely előállítja a naptárfájlt, majd az e-mail-szolgáltatónkon (Brevo), amely elküldi az emlékeztetők e-mail-címére (vagy a jegyzetek címére, ha az üres). A relay csak „csak e-mail” módban őriz meg emlékeztetőt, és csak azért, hogy hanggal törölhető legyen: miután megszólalt, többé nem ajánlja fel, és a lista legfeljebb 40 nap után lejár. Semmi sem kerül a naptáradba, hacsak nem nyitod meg a fájlt és nem erősíted meg."
     ],
     "h2_common": "Mindkét alkalmazásra közös",
+    "h2_garmin": "Garmin Connect IQ alkalmazások",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: pontokat és szetteket számol (padel, tenisz), és rögzíti az edzést az órán; a pontok és szettek az aktivitás egyéni mezőiként kerülnek a Garmin Connect-fiókodba. A beállítások, a csapatnevek és a mérkőzés-előzmények az órán maradnak. Deklarált engedélyek: Fit, FitContributor, Sensor. Semmi nem kerül a kiadóhoz; az alkalmazás nem kér internet-hozzáférést.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (ingyenes): ugyanaz az elv, mint a Padel Pro esetében — pontok, szettek és rögzített edzés az órán, előzmények az órán. Deklarált engedélyek: Fit, FitContributor, Sensor. Semmi nem kerül a kiadóhoz; az alkalmazás nem kér internet-hozzáférést.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: adataikat az alkalmazás tárhelyén, az órán tartják. A Metal Detecting Log a munkamenetét a GPS-nyomvonallal együtt aktivitásként rögzíti, amely a Garmin Connect-fiókodba kerül; a Bird Life List az óra pozícióját olvassa, hogy hozzárendelje egy megfigyeléshez. A Medication &amp; Pill Reminder a Background engedélyt használja az értesítések kiváltásához. Deklarált engedélyek: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), nincs (Baby Tracker). Semmi sem kerül a kiadóhoz; egyik alkalmazás sem kér internetelérést.",
+      "<strong>Számlapok</strong> — {faces}: az időt, a dátumot és az óra által szolgáltatott méréseket mutatják (lépések, pulzus, akkumulátor…). Néhányuk a SensorHistory engedélyt deklarálja (szenzorelőzmények). Nem írnak semmit, és nem kérnek internet-hozzáférést.",
+      "<strong>Adatmezők</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: aktivitás közben jelennek meg, és méréseiket (hátralévő nappali fény, távolság, tempó, lejtő, VAM, split, kadencia) hozzáadják az aktivitás egyéni mezőihez (FitContributor engedély; a Trail a pulzuszónáidat is olvassa, UserProfile engedély). Semmi nem kerül a kiadóhoz; az alkalmazás nem kér internet-hozzáférést."
+    ],
     "common_bullets": [
       "<strong>Kulcsok és hitelesítő adatok</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): a Garmin Connectben adod meg őket, a Garmin tárolja az órád alkalmazásbeállításaiban, minden kéréssel együtt elküldjük a relaynek, és csak arra használjuk őket, hogy a megfelelő szolgáltatást meghívjuk helyetted.",
       "<strong>Óraazonosító</strong>: csak a kérések korlátozására (óránként/naponta) és a válaszaid neked való fenntartására szolgál; a memóriában csak egy hash marad.",

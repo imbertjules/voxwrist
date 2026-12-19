@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privatliv",
     "h1": "Privatliv",
-    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relay 2.5 · 10. november 2026",
+    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relay 2.5 · 19. december 2026",
     "h2_principles": "Principper",
     "principles_p": "Du medbringer dine egne AI-nøgler. Voxwrist-relayet videresender kun: det skriver aldrig lyd, tekster, nøgler eller legitimationsoplysninger til disk og fører ingen adgangslogge (kun kortlivede anonyme tekniske linjer: varigheder, størrelser, anvendt model; ingen IP-adresse, identifikator eller indhold). Ingen konti, reklamer, trackere, analyser eller videresalg.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Påmindelser</strong>: påmindelsens tekst og tidspunkt bliver på uret med indstillingen „kun ur“. Med en af mailmulighederne („ur + kalendermail“ eller „kun kalendermail“) går påmindelsens tekst og tidspunkt gennem relayet, som opbygger kalenderfilen, og derefter gennem vores mailudbyder (Brevo), som sender den til mailadressen til påmindelser (eller til noteadressen, hvis den er tom). Relayet beholder kun en påmindelse i tilstanden kun mail, og kun for at den kan annulleres med stemmen: det holder op med at tilbyde den, når den har ringet, og listen udløber efter højst 40 dage. Intet føjes til din kalender, medmindre du åbner filen og bekræfter."
     ],
     "h2_common": "Fælles for begge apps",
+    "h2_garmin": "Garmin Connect IQ-apps",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: tæller point og sæt (padel, tennis) og optager sessionen på uret; point og sæt tilføjes som egne felter i aktiviteten, som går til din Garmin Connect-konto. Indstillinger, holdnavne og kamphistorik bliver på uret. Angivne tilladelser: Fit, FitContributor, Sensor. Intet sendes til udgiveren; appen beder ikke om internetadgang.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (gratis): samme princip som Padel Pro — point, sæt og optaget session på uret, historik på uret. Angivne tilladelser: Fit, FitContributor, Sensor. Intet sendes til udgiveren; appen beder ikke om internetadgang.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: opbevarer deres data i app-lageret på uret. Metal Detecting Log registrerer sin session med sit GPS-spor som en aktivitet, der havner i din Garmin Connect-konto; Bird Life List læser urets position for at knytte den til en observation. Medication &amp; Pill Reminder bruger Background-tilladelsen til at udløse alarmer. Erklærede tilladelser: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ingen (Baby Tracker). Der sendes intet til udgiveren; ingen af disse apps anmoder om internetadgang.",
+      "<strong>Urskiver</strong> — {faces}: de viser klokkeslæt, dato og de målinger, uret stiller til rådighed (skridt, puls, batteri…). Nogle angiver tilladelsen SensorHistory (sensorhistorik). De skriver intet og beder ikke om internetadgang.",
+      "<strong>Datafelter</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: de vises under en aktivitet og føjer deres målinger (resterende dagslys, distance, tempo, stigning, VAM, split, kadence) til aktivitetens egne felter (tilladelsen FitContributor; Trail læser også dine pulszoner, tilladelsen UserProfile). Intet sendes til udgiveren; appen beder ikke om internetadgang."
+    ],
     "common_bullets": [
       "<strong>Nøgler og legitimationsoplysninger</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): indtastes i Garmin Connect, gemmes af Garmin i appens indstillinger på dit ur, sendes til relayet med hver forespørgsel og bruges kun til at kalde den relevante tjeneste for dig.",
       "<strong>Urets identifikator</strong>: bruges kun til begrænsning af forespørgsler (pr. time/dag) og til at forbeholde dine svar til dig; kun en hash opbevares i hukommelsen.",

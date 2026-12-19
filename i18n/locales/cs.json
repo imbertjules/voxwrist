@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Soukromí",
     "h1": "Soukromí",
-    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 10. listopadu 2026",
+    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 19. prosince 2026",
     "h2_principles": "Zásady",
     "principles_p": "Své AI klíče přinášíš ty. Relay Voxwrist pouze předává: nikdy nezapisuje na disk zvuk, texty, klíče ani přihlašovací údaje a nevede přístupové logy (jen krátkodobé anonymní technické řádky: doby trvání, velikosti, použitý model; žádná IP adresa, identifikátor ani obsah). Žádné účty, reklamy, trackery, analytika ani přeprodej.",
     "h2_notes": "Voxwrist Notes",
@@ -162,6 +162,14 @@
       "<strong>Připomínky</strong>: text a čas připomínky zůstávají v&nbsp;hodinkách při nastavení „jen hodinky“. U&nbsp;kteréhokoli e-mailového cíle („hodinky + e-mail s&nbsp;kalendářem“ nebo „jen e-mail s&nbsp;kalendářem“) projdou text a čas připomínky přes relay, který sestaví kalendářový soubor, a poté přes našeho poskytovatele e-mailů (Brevo), který jej odešle na e-mail pro připomínky (nebo na adresu pro poznámky, pokud je ta prázdná). Relay si připomínku ponechává jen v&nbsp;režimu pouze e-mail, a to jen proto, aby šla zrušit hlasem: jakmile zazvoní, přestane ji nabízet a seznam vyprší nejpozději po 40 dnech. Do kalendáře se nic nepřidá, dokud soubor neotevřeš a nepotvrdíš."
     ],
     "h2_common": "Společné pro obě aplikace",
+    "h2_garmin": "Aplikace Garmin Connect IQ",
+    "garmin_bullets": [
+      "<strong>Padel Pro Score Keeper</strong>: počítá body a sety (padel, tenis) a zaznamenává trénink do hodinek; body a sety se přidají jako vlastní pole aktivity, která se uloží do vašeho účtu Garmin Connect. Nastavení, názvy týmů a historie zápasů zůstávají v hodinkách. Deklarovaná oprávnění: Fit, FitContributor, Sensor. Vydavateli se nic neposílá; aplikace nežádá přístup k internetu.",
+      "<strong>Padel Score Keeper &amp; Tennis</strong> (zdarma): stejný princip jako Padel Pro — body, sety a zaznamenaný trénink v hodinkách, historie v hodinkách. Deklarovaná oprávnění: Fit, FitContributor, Sensor. Vydavateli se nic neposílá; aplikace nežádá přístup k internetu.",
+      "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: data zůstávají v úložišti aplikace v hodinkách. Metal Detecting Log zaznamenává svou seanci včetně GPS trasy jako aktivitu, která se objeví ve vašem účtu Garmin Connect; Bird Life List čte polohu hodinek, aby ji připojil k pozorování. Medication &amp; Pill Reminder používá oprávnění Background ke spouštění upozornění. Deklarovaná oprávnění: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), žádná (Baby Tracker). Vydavateli se nic neodesílá; žádná z těchto aplikací nežádá přístup k internetu.",
+      "<strong>Ciferníky</strong> — {faces}: zobrazují čas, datum a údaje poskytnuté hodinkami (kroky, tepová frekvence, baterie…). Některé deklarují oprávnění SensorHistory (historie senzorů). Nic nezapisují a nežádají přístup k internetu.",
+      "<strong>Datová pole</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: zobrazují se během aktivity a přidávají své údaje (zbývající denní světlo, vzdálenost, tempo, sklon, VAM, split, kadence) do vlastních polí aktivity (oprávnění FitContributor; Trail také čte vaše tepové zóny, oprávnění UserProfile). Vydavateli se nic neposílá; aplikace nežádá přístup k internetu."
+    ],
     "common_bullets": [
       "<strong>Klíče a přihlašovací údaje</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): zadávají se v&nbsp;Garmin Connect, Garmin je ukládá v&nbsp;nastavení aplikace v&nbsp;tvých hodinkách, s&nbsp;každým požadavkem se posílají na relay a používají se jen k&nbsp;volání příslušné služby za tebe.",
       "<strong>Identifikátor hodinek</strong>: používá se pouze k&nbsp;omezení počtu požadavků (za hodinu/den) a k&nbsp;vyhrazení tvých odpovědí pro tebe; v&nbsp;paměti se drží jen hash.",
