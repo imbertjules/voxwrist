@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "לוחות שעון Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): שישה לוחות שעון לשעוני Wear OS, שפורסמו ב-Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): שישה לוחות שעון לשעוני Wear OS, מיועדים ל-Google Play.",
       "אלה לוחות שעון בפורמט Watch Face Format: שום קוד אינו פועל בשעון, אין בקשה להרשאות ואין גישה לרשת. הם אינם אוספים, אינם שומרים ואינם משדרים שום נתונים.",
       "הערכים המוצגים (צעדים, דופק, סוללה, תאריך, קומפליקציות נוספות שנבחרו בשעון) מסופקים על ידי השעון ונשארים בשעון.",
       "ההגדרות של מסך העריכה (ערכת נושא, אזור זמן…) נשמרות על ידי השעון.",

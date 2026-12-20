@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS számlapok",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): hat számlap Wear OS órákhoz, a Google Playen közzétéve.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): hat számlap Wear OS órákhoz, a Google Playre tervezve.",
       "Watch Face Format formátumú számlapok: semmilyen kód nem fut az órán, nem kérnek engedélyt, nincs hálózati hozzáférés. Nem gyűjtenek, nem tárolnak és nem továbbítanak semmilyen adatot.",
       "A megjelenített értékeket (lépések, pulzus, akkumulátor, dátum, az órán választott egyéb komplikációk) az óra szolgáltatja, és az órán maradnak.",
       "A szerkesztőképernyő beállításait (téma, időzóna…) az óra őrzi.",

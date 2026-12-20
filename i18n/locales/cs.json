@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Ciferníky Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest ciferníků pro hodinky Wear OS, publikovaných na Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest ciferníků pro hodinky Wear OS, plánovaných pro Google Play.",
       "Jsou to ciferníky ve formátu Watch Face Format: na hodinkách neběží žádný kód, nevyžadují žádná oprávnění a nemají přístup k síti. Neshromažďují, neukládají ani nepředávají žádná data.",
       "Zobrazené hodnoty (kroky, tepová frekvence, baterie, datum, další komplikace zvolené na hodinkách) poskytují hodinky a zůstávají v hodinkách.",
       "Nastavení obrazovky úprav (motiv, časové pásmo…) uchovávají hodinky.",

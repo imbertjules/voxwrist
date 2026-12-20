@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Tarcze Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sześć tarcz do zegarków Wear OS, opublikowanych w Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sześć tarcz do zegarków Wear OS, planowanych dla Google Play.",
       "To tarcze w formacie Watch Face Format: żaden kod nie jest uruchamiany na zegarku, nie są wymagane żadne uprawnienia, brak dostępu do sieci. Nie zbierają, nie przechowują ani nie przesyłają żadnych danych.",
       "Wyświetlane wartości (kroki, tętno, bateria, data, inne wybrane na zegarku komplikacje) pochodzą z zegarka i pozostają na zegarku.",
       "Ustawienia ekranu edycji (motyw, strefa czasowa…) są przechowywane przez zegarek.",

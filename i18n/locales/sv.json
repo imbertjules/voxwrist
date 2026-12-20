@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS-urtavlor",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sex urtavlor för Wear OS-klockor, publicerade på Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sex urtavlor för Wear OS-klockor, planerade för Google Play.",
       "Det är urtavlor i Watch Face Format: ingen kod körs på klockan, inga behörigheter begärs och ingen nätverksåtkomst. De samlar inte in, lagrar inte och överför inte några data.",
       "De värden som visas (steg, puls, batteri, datum, andra komplikationer som valts på klockan) tillhandahålls av klockan och stannar på klockan.",
       "Inställningarna för redigeringsskärmen (tema, tidszon…) behålls av klockan.",

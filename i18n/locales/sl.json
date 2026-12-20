@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Številčnice Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest številčnic za ure Wear OS, objavljenih v Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest številčnic za ure Wear OS, načrtovanih za Google Play.",
       "To so številčnice v obliki Watch Face Format: na uri se ne izvaja nobena koda, ne zahtevajo nobenih dovoljenj in nimajo dostopa do omrežja. Ne zbirajo, ne shranjujejo in ne posredujejo nobenih podatkov.",
       "Prikazane vrednosti (koraki, srčni utrip, baterija, datum, druge na uri izbrane komplikacije) zagotavlja ura in ostanejo na uri.",
       "Nastavitve zaslona za urejanje (tema, časovni pas…) hrani ura.",

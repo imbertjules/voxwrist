@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS 錶面",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime)、<strong>Monolith</strong> (com.voxwrist.wear.monolith)、<strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton)、<strong>Noir &amp; Or</strong> (com.voxwrist.noiror)、<strong>Synthwave</strong> (com.voxwrist.synthwave)、<strong>Éditorial</strong> (com.voxwrist.wear.editorial)：六款 Wear OS 手錶錶面，已在 Google Play 發佈。",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime)、<strong>Monolith</strong> (com.voxwrist.wear.monolith)、<strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton)、<strong>Noir &amp; Or</strong> (com.voxwrist.noiror)、<strong>Synthwave</strong> (com.voxwrist.synthwave)、<strong>Éditorial</strong> (com.voxwrist.wear.editorial)：六款 Wear OS 手錶錶面，計劃在 Google Play 發佈。",
       "這些錶面採用 Watch Face Format：手錶上不執行任何程式碼，不要求任何權限，也無法存取網路。它們不收集、不儲存，也不傳輸任何資料。",
       "顯示的數值（步數、心率、電量、日期以及在手錶上選擇的其他複雜功能）由手錶提供，並保留在手錶上。",
       "編輯畫面的設定（主題、時區…）由手錶儲存。",

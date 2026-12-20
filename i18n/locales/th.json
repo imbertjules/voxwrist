@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "หน้าปัดนาฬิกา Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): หน้าปัดนาฬิกาสำหรับนาฬิกา Wear OS หกแบบ เผยแพร่บน Google Play",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): หน้าปัดนาฬิกาสำหรับนาฬิกา Wear OS หกแบบ มีกำหนดเผยแพร่บน Google Play",
       "เป็นหน้าปัดนาฬิกาในรูปแบบ Watch Face Format ไม่มีโค้ดทำงานบนนาฬิกา ไม่มีการขอสิทธิ์ และไม่มีการเข้าถึงเครือข่าย ไม่เก็บรวบรวม ไม่จัดเก็บ และไม่ส่งข้อมูลใด ๆ",
       "ค่าที่แสดง (ก้าว อัตราการเต้นของหัวใจ แบตเตอรี่ วันที่ และคอมพลิเคชันอื่น ๆ ที่เลือกบนนาฬิกา) มาจากนาฬิกาและอยู่บนนาฬิกาเท่านั้น",
       "การตั้งค่าหน้าจอแก้ไข (ธีม เขตเวลา…) เก็บไว้บนนาฬิกา",
