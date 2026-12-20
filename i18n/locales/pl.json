@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Prywatność",
     "h1": "Prywatność",
-    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · przekaźnik 2.5 · 19 grudnia 2026",
+    "version_line": "Voxwrist Notes 2.1 i Voxwrist Ask 2.0 · przekaźnik 2.5 · 20 grudnia 2026",
     "h2_principles": "Zasady",
     "principles_p": "Używasz własnych kluczy AI. Przekaźnik Voxwrist tylko przekazuje dane dalej: nigdy nie zapisuje na dysku nagrań, tekstów, kluczy ani danych uwierzytelniających i nie przechowuje logów dostępu (tylko krótkotrwałe, anonimowe wpisy techniczne: czasy trwania, rozmiary, użyty model; bez adresu IP, identyfikatora ani treści). Bez kont, reklam, trackerów, analityki i odsprzedaży danych.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: przechowują dane w pamięci aplikacji na zegarku. Metal Detecting Log zapisuje sesję wraz ze śladem GPS jako aktywność, która trafia do Twojego konta Garmin Connect; Bird Life List odczytuje pozycję zegarka, aby dołączyć ją do obserwacji. Medication &amp; Pill Reminder używa uprawnienia Background do wyzwalania przypomnień. Zadeklarowane uprawnienia: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), brak (Baby Tracker). Do wydawcy nic nie jest wysyłane; żadna z tych aplikacji nie prosi o dostęp do Internetu.",
       "<strong>Tarcze zegarka</strong> — {faces}: pokazują godzinę, datę i pomiary udostępniane przez zegarek (kroki, tętno, bateria…). Niektóre deklarują uprawnienie SensorHistory (historia czujników). Niczego nie zapisują i nie proszą o dostęp do internetu.",
       "<strong>Pola danych</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: pojawiają się podczas aktywności i dodają swoje pomiary (pozostały czas dnia, dystans, tempo, nachylenie, VAM, split, kadencja) do pól niestandardowych aktywności (uprawnienie FitContributor; Trail czyta też Twoje strefy tętna, uprawnienie UserProfile). Nic nie jest wysyłane do wydawcy; aplikacja nie prosi o dostęp do internetu."
+    ],
+    "h2_wearos": "Tarcze Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sześć tarcz do zegarków Wear OS, opublikowanych w Google Play.",
+      "To tarcze w formacie Watch Face Format: żaden kod nie jest uruchamiany na zegarku, nie są wymagane żadne uprawnienia, brak dostępu do sieci. Nie zbierają, nie przechowują ani nie przesyłają żadnych danych.",
+      "Wyświetlane wartości (kroki, tętno, bateria, data, inne wybrane na zegarku komplikacje) pochodzą z zegarka i pozostają na zegarku.",
+      "Ustawienia ekranu edycji (motyw, strefa czasowa…) są przechowywane przez zegarek.",
+      "Do wydawcy nic nie jest wysyłane; kontakt to ten podany na tej stronie."
     ],
     "common_bullets": [
       "<strong>Klucze i dane uwierzytelniające</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): wpisywane w Garmin Connect, przechowywane przez Garmin w ustawieniach aplikacji na Twoim zegarku, wysyłane do przekaźnika z każdym żądaniem i używane wyłącznie do wywołania odpowiedniej usługi w Twoim imieniu.",

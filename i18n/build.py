@@ -167,6 +167,10 @@ def build_privacy(loc, meta, assets="../"):
             f"<li>{x.replace('{faces}', faces)}</li>" for x in p["garmin_bullets"]
         )
         garmin = f'<h2>{p["h2_garmin"]}</h2>\n<ul>\n{garmin_li}\n</ul>\n'
+    wearos = ""
+    if p.get("h2_wearos"):
+        wearos_li = "".join(f"<li>{x}</li>" for x in p["wearos_bullets"])
+        wearos = f'<h2>{p["h2_wearos"]}</h2>\n<ul>\n{wearos_li}\n</ul>\n'
     dir_attr = f' dir="{meta["dir"]}"' if meta.get("dir") == "rtl" else ""
     switch = f'<a class="lang" href="{assets}privacy.html">{p["lang_switch"]}</a>'
     notes_li = "".join(f"<li>{x}</li>" for x in p["notes_bullets"])
@@ -190,7 +194,7 @@ def build_privacy(loc, meta, assets="../"):
 <ul>
 {common_li}
 </ul>
-{garmin}<h2>{p['h2_choices']}</h2><p>{p['choices_p']}</p>
+{garmin}{wearos}<h2>{p['h2_choices']}</h2><p>{p['choices_p']}</p>
 </main></body></html>
 """
 

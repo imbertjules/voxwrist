@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacy",
     "h1": "Privacy",
-    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 19 december 2026",
+    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 20 december 2026",
     "h2_principles": "Uitgangspunten",
     "principles_p": "Je brengt je eigen AI-sleutels mee. De Voxwrist-relay stuurt alleen door: hij schrijft nooit audio, teksten, sleutels of inloggegevens naar schijf en bewaart geen toegangslogs (alleen kortlevende, anonieme technische regels: duur, grootte, gebruikt model; geen IP-adres, identificatie of inhoud). Geen accounts, advertenties, trackers, analyses of doorverkoop.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: houden hun gegevens in de app-opslag op het horloge. Metal Detecting Log legt zijn sessie, met de GPS-track, vast als een activiteit die in je Garmin Connect-account komt; Bird Life List leest de positie van het horloge om die aan een waarneming te koppelen. Medication &amp; Pill Reminder gebruikt de Background-toestemming om meldingen te activeren. Opgegeven toestemmingen: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), geen (Baby Tracker). Er wordt niets naar de uitgever gestuurd; geen van deze apps vraagt om internettoegang.",
       "<strong>Wijzerplaten</strong> — {faces}: ze tonen de tijd, de datum en de metingen die het horloge levert (stappen, hartslag, batterij…). Sommige vragen de machtiging SensorHistory (sensorhistorie). Ze schrijven niets en vragen geen internettoegang.",
       "<strong>Gegevensvelden</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: ze verschijnen tijdens een activiteit en voegen hun metingen (resterend daglicht, afstand, tempo, helling, VAM, split, cadans) toe aan de aangepaste velden van de activiteit (machtiging FitContributor; Trail leest ook je hartslagzones, machtiging UserProfile). Er wordt niets naar de uitgever gestuurd; de app vraagt geen internettoegang."
+    ],
+    "h2_wearos": "Wear OS-wijzerplaten",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): zes wijzerplaten voor Wear OS-horloges, gepubliceerd op Google Play.",
+      "Het zijn wijzerplaten in Watch Face Format: geen code die op het horloge draait, geen gevraagde machtigingen, geen netwerktoegang. Ze verzamelen, bewaren en verzenden geen gegevens.",
+      "De getoonde waarden (stappen, hartslag, batterij, datum, andere op het horloge gekozen complicaties) worden door het horloge geleverd en blijven op het horloge.",
+      "De instellingen van het bewerkscherm (thema, tijdzone…) worden door het horloge bewaard.",
+      "Er worden geen gegevens naar de uitgever gestuurd; het contact is het contact dat op deze pagina staat."
     ],
     "common_bullets": [
       "<strong>Sleutels en inloggegevens</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): ingevoerd in Garmin Connect, door Garmin opgeslagen in de app-instellingen op je horloge, bij elk verzoek naar de relay gestuurd en alleen gebruikt om namens jou de betreffende dienst aan te roepen.",

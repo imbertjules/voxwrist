@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Zasebnost",
     "h1": "Zasebnost",
-    "version_line": "Voxwrist Notes 2.1 in Voxwrist Ask 2.0 · posrednik 2.5 · 19. december 2026",
+    "version_line": "Voxwrist Notes 2.1 in Voxwrist Ask 2.0 · posrednik 2.5 · 20. december 2026",
     "h2_principles": "Načela",
     "principles_p": "Lastne AI-ključe prineseš ti. Posrednik (relay) Voxwrist samo posreduje: zvoka, besedil, ključev ali poverilnic nikoli ne zapiše na disk in ne vodi dnevnikov dostopa (samo kratkotrajne anonimne tehnične vrstice: trajanje, velikosti, uporabljeni model; brez naslova IP, identifikatorja ali vsebine). Brez računov, oglasov, sledilnikov, analitike in preprodaje.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: hranijo svoje podatke v shrambi aplikacije na uri. Metal Detecting Log zabeleži sejo z GPS sledjo kot aktivnost, ki pride v vaš račun Garmin Connect; Bird Life List prebere položaj ure, da ga priloži opazovanju. Medication &amp; Pill Reminder uporablja dovoljenje Background za sprožanje opozoril. Deklarirana dovoljenja: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), nobeno (Baby Tracker). Izdajatelju se ne pošilja nič; nobena od teh aplikacij ne zahteva dostopa do interneta.",
       "<strong>Številčnice</strong> — {faces}: prikazujejo uro, datum in meritve, ki jih ponuja ura (koraki, srčni utrip, baterija…). Nekatere prijavijo dovoljenje SensorHistory (zgodovina senzorjev). Ničesar ne zapišejo in ne zahtevajo dostopa do interneta.",
       "<strong>Podatkovna polja</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: prikažejo se med aktivnostjo in svoje meritve (preostala dnevna svetloba, razdalja, tempo, naklon, VAM, split, kadenca) dodajo poljem po meri v aktivnosti (dovoljenje FitContributor; Trail prebere tudi vaša območja srčnega utripa, dovoljenje UserProfile). Izdajatelju se ne pošilja nič; aplikacija ne zahteva dostopa do interneta."
+    ],
+    "h2_wearos": "Številčnice Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest številčnic za ure Wear OS, objavljenih v Google Play.",
+      "To so številčnice v obliki Watch Face Format: na uri se ne izvaja nobena koda, ne zahtevajo nobenih dovoljenj in nimajo dostopa do omrežja. Ne zbirajo, ne shranjujejo in ne posredujejo nobenih podatkov.",
+      "Prikazane vrednosti (koraki, srčni utrip, baterija, datum, druge na uri izbrane komplikacije) zagotavlja ura in ostanejo na uri.",
+      "Nastavitve zaslona za urejanje (tema, časovni pas…) hrani ura.",
+      "Založniku se nič ne pošlje; kontakt je tisti, ki je naveden na tej strani."
     ],
     "common_bullets": [
       "<strong>Ključi in poverilnice</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): vnesejo se v Garmin Connect, Garmin jih shrani v nastavitvah aplikacije na tvoji uri, z vsako zahtevo se pošljejo posredniku in se uporabijo samo za klic ustrezne storitve v tvojem imenu.",

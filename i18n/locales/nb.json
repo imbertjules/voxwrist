@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Personvern",
     "h1": "Personvern",
-    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relé 2.5 · 19. desember 2026",
+    "version_line": "Voxwrist Notes 2.1 og Voxwrist Ask 2.0 · relé 2.5 · 20. desember 2026",
     "h2_principles": "Prinsipper",
     "principles_p": "Du tar med dine egne AI-nøkler. Voxwrist-reléet videresender bare: det skriver aldri lyd, tekster, nøkler eller legitimasjon til disk og beholder ingen tilgangslogger (bare kortvarige, anonyme tekniske linjer: varigheter, størrelser, modell som er brukt; ingen IP, identifikator eller innhold). Ingen kontoer, annonser, sporere, analyse eller videresalg.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: beholder dataene sine i app-lagringen på klokken. Metal Detecting Log registrerer økten, med GPS-sporet, som en aktivitet som havner i Garmin Connect-kontoen din; Bird Life List leser klokkens posisjon for å knytte den til en observasjon. Medication &amp; Pill Reminder bruker Background-tillatelsen til å utløse påminnelser. Erklærte tillatelser: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ingen (Baby Tracker). Ingenting sendes til utgiveren; ingen av disse appene ber om Internett-tilgang.",
       "<strong>Urskiver</strong> — {faces}: de viser klokkeslett, dato og målingene klokken gir (skritt, puls, batteri…). Noen oppgir tillatelsen SensorHistory (sensorhistorikk). De skriver ingenting og ber ikke om internettilgang.",
       "<strong>Datafelt</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: de vises under en aktivitet og legger målingene sine (gjenstående dagslys, distanse, tempo, stigning, VAM, split, kadence) til aktivitetens egne felt (tillatelsen FitContributor; Trail leser også pulssonene dine, tillatelsen UserProfile). Ingenting sendes til utgiveren; appen ber ikke om internettilgang."
+    ],
+    "h2_wearos": "Wear OS-urskiver",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seks urskiver til Wear OS-klokker, publisert på Google Play.",
+      "De er urskiver i Watch Face Format: ingen kode kjører på klokken, ingen tillatelser bes om, ingen nettverkstilgang. De samler ikke inn, lagrer ikke og overfører ikke noen data.",
+      "Verdiene som vises (skritt, puls, batteri, dato, andre komplikasjoner valgt på klokken), leveres av klokken og blir på klokken.",
+      "Innstillingene for redigeringsskjermen (tema, tidssone…) beholdes av klokken.",
+      "Ingenting sendes til utgiveren; kontakten er den som står på denne siden."
     ],
     "common_bullets": [
       "<strong>Nøkler og legitimasjon</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): skrives inn i Garmin Connect, lagres av Garmin i appinnstillingene på klokken din, sendes til reléet sammen med hver forespørsel og brukes bare til å kalle den aktuelle tjenesten på dine vegne.",

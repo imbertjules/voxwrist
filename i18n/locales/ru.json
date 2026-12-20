@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Конфиденциальность",
     "h1": "Конфиденциальность",
-    "version_line": "Voxwrist Notes 2.1 и Voxwrist Ask 2.0 · релей 2.5 · 19 декабря 2026 г.",
+    "version_line": "Voxwrist Notes 2.1 и Voxwrist Ask 2.0 · релей 2.5 · 20 декабря 2026 г.",
     "h2_principles": "Принципы",
     "principles_p": "Вы используете собственные ИИ-ключи. Релей Voxwrist только пересылает данные: он никогда не записывает на диск аудио, тексты, ключи или учётные данные и не ведёт журналов доступа (только краткоживущие анонимные технические записи: длительность, размеры, использованная модель; без IP-адреса, идентификатора и содержимого). Никаких учётных записей, рекламы, трекеров, аналитики и перепродажи данных.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: хранят данные в хранилище приложения на часах. Metal Detecting Log записывает сеанс вместе с GPS-треком как занятие, которое попадает в ваш аккаунт Garmin Connect; Bird Life List читает позицию часов, чтобы привязать её к наблюдению. Medication &amp; Pill Reminder использует разрешение Background для запуска напоминаний. Заявленные разрешения: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), нет (Baby Tracker). Издателю ничего не отправляется; ни одно из этих приложений не запрашивает доступ к интернету.",
       "<strong>Циферблаты</strong> — {faces}: показывают время, дату и данные, которые предоставляют часы (шаги, пульс, батарея…). У некоторых заявлено разрешение SensorHistory (история датчиков). Они ничего не записывают и не запрашивают доступ к интернету.",
       "<strong>Поля данных</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: появляются во время занятия и добавляют свои измерения (оставшийся световой день, дистанция, темп, уклон, VAM, сплит, каденс) в пользовательские поля занятия (разрешение FitContributor; Trail также читает ваши пульсовые зоны, разрешение UserProfile). Издателю ничего не отправляется; приложение не запрашивает доступ к интернету."
+    ],
+    "h2_wearos": "Циферблаты Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): шесть циферблатов для часов Wear OS, опубликованных в Google Play.",
+      "Это циферблаты в формате Watch Face Format: на часах не выполняется код, не запрашиваются разрешения, нет доступа к сети. Они не собирают, не хранят и не передают никаких данных.",
+      "Отображаемые значения (шаги, пульс, заряд батареи, дата, другие выбранные на часах усложнения) предоставляются часами и остаются на часах.",
+      "Настройки экрана редактирования (тема, часовой пояс…) хранятся на часах.",
+      "Издателю ничего не отправляется; контакт указан на этой странице."
     ],
     "common_bullets": [
       "<strong>Ключи и учётные данные</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): вводятся в Garmin Connect, хранятся Garmin в настройках приложения на ваших часах, отправляются на релей с каждым запросом и используются только для обращения к нужному сервису от вашего имени.",

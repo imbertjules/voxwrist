@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Adatvédelem",
     "h1": "Adatvédelem",
-    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. december 19.",
+    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. december 20.",
     "h2_principles": "Alapelvek",
     "principles_p": "A saját MI-kulcsaidat te adod meg. A Voxwrist relay csak továbbít: soha nem ír lemezre hangot, szöveget, kulcsot vagy hitelesítő adatot, és nem vezet hozzáférési naplót (csak rövid életű, névtelen technikai sorokat: időtartamok, méretek, használt modell; nincs IP-cím, azonosító vagy tartalom). Nincs fiók, hirdetés, nyomkövető, analitika és újraértékesítés.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: adataikat az alkalmazás tárhelyén, az órán tartják. A Metal Detecting Log a munkamenetét a GPS-nyomvonallal együtt aktivitásként rögzíti, amely a Garmin Connect-fiókodba kerül; a Bird Life List az óra pozícióját olvassa, hogy hozzárendelje egy megfigyeléshez. A Medication &amp; Pill Reminder a Background engedélyt használja az értesítések kiváltásához. Deklarált engedélyek: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), nincs (Baby Tracker). Semmi sem kerül a kiadóhoz; egyik alkalmazás sem kér internetelérést.",
       "<strong>Számlapok</strong> — {faces}: az időt, a dátumot és az óra által szolgáltatott méréseket mutatják (lépések, pulzus, akkumulátor…). Néhányuk a SensorHistory engedélyt deklarálja (szenzorelőzmények). Nem írnak semmit, és nem kérnek internet-hozzáférést.",
       "<strong>Adatmezők</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: aktivitás közben jelennek meg, és méréseiket (hátralévő nappali fény, távolság, tempó, lejtő, VAM, split, kadencia) hozzáadják az aktivitás egyéni mezőihez (FitContributor engedély; a Trail a pulzuszónáidat is olvassa, UserProfile engedély). Semmi nem kerül a kiadóhoz; az alkalmazás nem kér internet-hozzáférést."
+    ],
+    "h2_wearos": "Wear OS számlapok",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): hat számlap Wear OS órákhoz, a Google Playen közzétéve.",
+      "Watch Face Format formátumú számlapok: semmilyen kód nem fut az órán, nem kérnek engedélyt, nincs hálózati hozzáférés. Nem gyűjtenek, nem tárolnak és nem továbbítanak semmilyen adatot.",
+      "A megjelenített értékeket (lépések, pulzus, akkumulátor, dátum, az órán választott egyéb komplikációk) az óra szolgáltatja, és az órán maradnak.",
+      "A szerkesztőképernyő beállításait (téma, időzóna…) az óra őrzi.",
+      "Semmit sem küldünk a kiadónak; a kapcsolat az ezen az oldalon megadott."
     ],
     "common_bullets": [
       "<strong>Kulcsok és hitelesítő adatok</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): a Garmin Connectben adod meg őket, a Garmin tárolja az órád alkalmazásbeállításaiban, minden kéréssel együtt elküldjük a relaynek, és csak arra használjuk őket, hogy a megfelelő szolgáltatást meghívjuk helyetted.",

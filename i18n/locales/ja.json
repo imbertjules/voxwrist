@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — プライバシー",
     "h1": "プライバシー",
-    "version_line": "Voxwrist Notes 2.1 および Voxwrist Ask 2.0 · リレー 2.5 · 2026年12月19日",
+    "version_line": "Voxwrist Notes 2.1 および Voxwrist Ask 2.0 · リレー 2.5 · 2026年12月20日",
     "h2_principles": "基本方針",
     "principles_p": "AIキーはお客様ご自身のものをお使いいただきます。Voxwristのリレーは転送するだけで、音声、テキスト、キー、認証情報をディスクに書き込むことはなく、アクセスログも保持しません（保持するのは、所要時間、サイズ、使用モデルなど、短期間のみ有効な匿名の技術的記録のみで、IPアドレス、識別子、内容は含みません）。アカウント、広告、トラッカー、アナリティクス、データの転売は一切ありません。",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>：データは時計内のアプリのストレージに保存されます。Metal Detecting Log はセッションを GPS トラックとともにアクティビティとして記録し、Garmin Connect アカウントに保存されます。Bird Life List は観察に位置を付けるため時計の位置を読み取ります。Medication &amp; Pill Reminder は Background 権限で通知を鳴らします。宣言している権限：Background（Medication）、Positioning、Fit、FitContributor（Metal Detecting Log）、Positioning（Bird Life List）、なし（Baby Tracker）。発行者には何も送信されません。これらのアプリはインターネットへのアクセスを要求しません。",
       "<strong>ウォッチフェイス</strong> — {faces}：時刻、日付、時計が提供する測定値（歩数、心拍数、バッテリーなど）を表示します。一部は SensorHistory 権限（センサー履歴）を宣言しています。何も書き込まず、インターネットへのアクセスも要求しません。",
       "<strong>データフィールド</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM：アクティビティ中に表示され、その測定値（残り日長時間、距離、ペース、傾斜、VAM、スプリット、ケイデンス）をアクティビティのカスタムフィールドに追加します（FitContributor 権限。Trail は心拍ゾーンも読み取り、UserProfile 権限）。発行者には何も送信されません。アプリはインターネットへのアクセスを要求しません。"
+    ],
+    "h2_wearos": "Wear OS ウォッチフェイス",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong>（com.voxwrist.wear.dualtime）、<strong>Monolith</strong>（com.voxwrist.wear.monolith）、<strong>Skeleton Gears</strong>（com.voxwrist.wear.skeleton）、<strong>Noir &amp; Or</strong>（com.voxwrist.noiror）、<strong>Synthwave</strong>（com.voxwrist.synthwave）、<strong>Éditorial</strong>（com.voxwrist.wear.editorial）：Google Play で公開している Wear OS ウォッチ向けの 6 つのウォッチフェイスです。",
+      "Watch Face Format のウォッチフェイスです。ウォッチ上でコードを実行せず、権限も要求せず、ネットワークにもアクセスしません。データの収集、保存、送信は一切行いません。",
+      "表示する値（歩数、心拍数、バッテリー、日付、ウォッチ上で選んだその他のコンプリケーション）はウォッチが提供し、ウォッチ内に残ります。",
+      "編集画面の設定（テーマ、タイムゾーンなど）はウォッチに保存されます。",
+      "発行者には何も送信されません。お問い合わせ先はこのページに記載のとおりです。"
     ],
     "common_bullets": [
       "<strong>キーと認証情報</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：Garmin Connectで入力し、Garminによってウォッチのアプリ設定に保存され、リクエストごとにリレーに送られ、お客様のために該当サービスを呼び出す目的にのみ使われます。",

@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacy",
     "h1": "Privacy",
-    "version_line": "Voxwrist Notes 2.1 e Voxwrist Ask 2.0 · relay 2.5 · 19 dicembre 2026",
+    "version_line": "Voxwrist Notes 2.1 e Voxwrist Ask 2.0 · relay 2.5 · 20 dicembre 2026",
     "h2_principles": "Principi",
     "principles_p": "Porti le tue chiavi IA. Il relay Voxwrist si limita a inoltrare: non scrive mai su disco audio, testi, chiavi o credenziali e non conserva log di accesso (solo righe tecniche anonime e di breve durata: durate, dimensioni, modello usato; nessun IP, identificativo o contenuto). Nessun account, pubblicità, tracker, analisi o rivendita.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: tengono i propri dati nello spazio dell'applicazione sull'orologio. Metal Detecting Log registra la sua sessione, con la traccia GPS, come un'attività che arriva nel tuo account Garmin Connect; Bird Life List legge la posizione dell'orologio per abbinarla a un'osservazione. Medication &amp; Pill Reminder usa il permesso Background per attivare gli avvisi. Permessi dichiarati: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), nessuno (Baby Tracker). Nulla viene inviato all'editore; nessuna di queste app richiede accesso a Internet.",
       "<strong>Quadranti</strong> — {faces}: mostrano l'ora, la data e le misure fornite dall'orologio (passi, frequenza cardiaca, batteria…). Alcuni dichiarano l'autorizzazione SensorHistory (storico dei sensori). Non scrivono nulla e non chiedono accesso a Internet.",
       "<strong>Campi dati</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: compaiono durante un'attività e aggiungono le loro misure (luce diurna rimanente, distanza, passo, pendenza, VAM, split, cadenza) ai campi personalizzati dell'attività (autorizzazione FitContributor; Trail legge anche le tue zone di frequenza cardiaca, autorizzazione UserProfile). Nulla viene inviato all'editore; l'app non chiede accesso a Internet."
+    ],
+    "h2_wearos": "Quadranti Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sei quadranti per orologi Wear OS, pubblicati su Google Play.",
+      "Sono quadranti in formato Watch Face Format: nessun codice eseguito sull'orologio, nessun permesso richiesto, nessun accesso alla rete. Non raccolgono, non memorizzano e non trasmettono dati.",
+      "I valori mostrati (passi, frequenza cardiaca, batteria, data, altre complicazioni scelte sull'orologio) sono forniti dall'orologio e restano sull'orologio.",
+      "Le impostazioni della schermata di modifica (tema, fuso orario…) sono conservate dall'orologio.",
+      "Nessun dato viene inviato all'editore; il contatto è quello indicato in questa pagina."
     ],
     "common_bullets": [
       "<strong>Chiavi e credenziali</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): inserite in Garmin Connect, conservate da Garmin nelle impostazioni dell'app sul tuo orologio, inviate al relay a ogni richiesta e usate solo per chiamare per te il servizio interessato.",
