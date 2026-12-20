@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS-wijzerplaten",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): zes wijzerplaten voor Wear OS-horloges, gepubliceerd op Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): zes wijzerplaten voor Wear OS-horloges, bedoeld voor Google Play.",
       "Het zijn wijzerplaten in Watch Face Format: geen code die op het horloge draait, geen gevraagde machtigingen, geen netwerktoegang. Ze verzamelen, bewaren en verzenden geen gegevens.",
       "De getoonde waarden (stappen, hartslag, batterij, datum, andere op het horloge gekozen complicaties) worden door het horloge geleverd en blijven op het horloge.",
       "De instellingen van het bewerkscherm (thema, tijdzone…) worden door het horloge bewaard.",

@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Циферблаты Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): шесть циферблатов для часов Wear OS, опубликованных в Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): шесть циферблатов для часов Wear OS, предназначенных для Google Play.",
       "Это циферблаты в формате Watch Face Format: на часах не выполняется код, не запрашиваются разрешения, нет доступа к сети. Они не собирают, не хранят и не передают никаких данных.",
       "Отображаемые значения (шаги, пульс, заряд батареи, дата, другие выбранные на часах усложнения) предоставляются часами и остаются на часах.",
       "Настройки экрана редактирования (тема, часовой пояс…) хранятся на часах.",

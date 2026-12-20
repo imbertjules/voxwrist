@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS-urskiver",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seks urskiver til Wear OS-klokker, publisert på Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seks urskiver til Wear OS-klokker, planlagt for Google Play.",
       "De er urskiver i Watch Face Format: ingen kode kjører på klokken, ingen tillatelser bes om, ingen nettverkstilgang. De samler ikke inn, lagrer ikke og overfører ikke noen data.",
       "Verdiene som vises (skritt, puls, batteri, dato, andre komplikasjoner valgt på klokken), leveres av klokken og blir på klokken.",
       "Innstillingene for redigeringsskjermen (tema, tidssone…) beholdes av klokken.",

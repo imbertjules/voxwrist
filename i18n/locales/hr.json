@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS brojčanici",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest brojčanika za Wear OS satove, objavljenih na Google Playu.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šest brojčanika za Wear OS satove, planiranih za Google Play.",
       "To su brojčanici u formatu Watch Face Format: nikakav kod se ne izvršava na satu, ne traže se nikakve dozvole i nema pristupa mreži. Ne prikupljaju, ne pohranjuju i ne šalju nikakve podatke.",
       "Prikazane vrijednosti (koraci, broj otkucaja srca, baterija, datum, druge komplikacije odabrane na satu) daje sat i ostaju na satu.",
       "Postavke zaslona za uređivanje (tema, vremenska zona…) čuva sat.",

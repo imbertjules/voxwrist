@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS-Zifferblätter",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sechs Zifferblätter für Wear OS-Uhren, veröffentlicht auf Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sechs Zifferblätter für Wear OS-Uhren, geplant für Google Play.",
       "Es handelt sich um Zifferblätter im Watch Face Format: kein auf der Uhr ausgeführter Code, keine angeforderten Berechtigungen, kein Netzwerkzugriff. Sie erheben, speichern und übertragen keine Daten.",
       "Die angezeigten Werte (Schritte, Herzfrequenz, Akkustand, Datum, weitere auf der Uhr gewählte Komplikationen) werden von der Uhr bereitgestellt und bleiben auf der Uhr.",
       "Die Einstellungen des Bearbeitungsbildschirms (Design, Zeitzone…) werden von der Uhr gespeichert.",

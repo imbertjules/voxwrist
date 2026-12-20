@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Esferas para Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seis esferas para relojes Wear OS, publicadas en Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seis esferas para relojes Wear OS, previstas para Google Play.",
       "Son esferas en formato Watch Face Format: ningún código se ejecuta en el reloj, no se pide ningún permiso y no hay acceso a la red. No recogen, almacenan ni transmiten ningún dato.",
       "Los valores mostrados (pasos, frecuencia cardíaca, batería, fecha, otras complicaciones elegidas en el reloj) los proporciona el reloj y permanecen en el reloj.",
       "Los ajustes de la pantalla de edición (tema, zona horaria…) los guarda el reloj.",

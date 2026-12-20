@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Mostradores Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seis mostradores para relógios Wear OS, publicados no Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): seis mostradores para relógios Wear OS, previstos para o Google Play.",
       "São mostradores no formato Watch Face Format: nenhum código executado no relógio, nenhuma permissão pedida, nenhum acesso à rede. Não recolhem, não guardam e não transmitem quaisquer dados.",
       "Os valores apresentados (passos, frequência cardíaca, bateria, data, outras complicações escolhidas no relógio) são fornecidos pelo relógio e ficam no relógio.",
       "As definições do ecrã de edição (tema, fuso horário…) ficam guardadas no relógio.",

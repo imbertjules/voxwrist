@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS watch faces",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): six watch faces for Wear OS watches, published on Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): six watch faces for Wear OS watches, planned for Google Play.",
       "They are watch faces in the Watch Face Format: no code runs on the watch, no permissions are requested, no network access. They collect, store and transmit no data.",
       "The displayed values (steps, heart rate, battery, date, other complications chosen on the watch) are provided by the watch and stay on the watch.",
       "The edit screen settings (theme, time zone…) are kept by the watch.",

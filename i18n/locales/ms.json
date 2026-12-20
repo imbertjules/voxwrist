@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Muka Jam Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): enam muka jam untuk jam tangan Wear OS, diterbitkan di Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): enam muka jam untuk jam tangan Wear OS, dirancang untuk Google Play.",
       "Ini ialah muka jam dalam format Watch Face Format: tiada kod dijalankan pada jam tangan, tiada kebenaran diminta, tiada akses rangkaian. Ia tidak mengumpul, menyimpan atau menghantar sebarang data.",
       "Nilai yang dipaparkan (langkah, kadar denyutan jantung, bateri, tarikh, komplikasi lain yang dipilih pada jam tangan) disediakan oleh jam tangan dan kekal pada jam tangan.",
       "Tetapan skrin sunting (tema, zon waktu…) disimpan oleh jam tangan.",

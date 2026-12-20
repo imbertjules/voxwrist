@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Προσόψεις Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): έξι προσόψεις για ρολόγια Wear OS, δημοσιευμένες στο Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): έξι προσόψεις για ρολόγια Wear OS, προγραμματισμένες για το Google Play.",
       "Είναι προσόψεις στη μορφή Watch Face Format: κανένας κώδικας δεν εκτελείται στο ρολόι, δεν ζητούνται άδειες και δεν υπάρχει πρόσβαση στο δίκτυο. Δεν συλλέγουν, δεν αποθηκεύουν και δεν μεταδίδουν κανένα δεδομένο.",
       "Οι τιμές που εμφανίζονται (βήματα, καρδιακοί παλμοί, μπαταρία, ημερομηνία, άλλες επιπλοκές που επιλέγονται στο ρολόι) παρέχονται από το ρολόι και παραμένουν στο ρολόι.",
       "Οι ρυθμίσεις της οθόνης επεξεργασίας (θέμα, ζώνη ώρας…) φυλάσσονται από το ρολόι.",

@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Wear OS -kellotaulut",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): kuusi Wear OS -kellojen kellotaulua, julkaistu Google Playssä.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): kuusi Wear OS -kellojen kellotaulua, suunniteltu Google Playhin.",
       "Ne ovat Watch Face Format -muotoisia kellotauluja: kellossa ei aja koodia, lupia ei pyydetä eikä verkkoyhteyttä ole. Ne eivät kerää, tallenna eivätkä välitä mitään tietoja.",
       "Näytettävät arvot (askeleet, syke, akku, päivämäärä, muut kellossa valitut komplikaatiot) tulevat kellosta ja jäävät kelloon.",
       "Muokkausnäkymän asetukset (teema, aikavyöhyke…) säilytetään kellossa.",

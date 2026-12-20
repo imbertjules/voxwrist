@@ -172,7 +172,7 @@
     ],
     "h2_wearos": "Quadranti Wear OS",
     "wearos_bullets": [
-      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sei quadranti per orologi Wear OS, pubblicati su Google Play.",
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sei quadranti per orologi Wear OS, previsti per Google Play.",
       "Sono quadranti in formato Watch Face Format: nessun codice eseguito sull'orologio, nessun permesso richiesto, nessun accesso alla rete. Non raccolgono, non memorizzano e non trasmettono dati.",
       "I valori mostrati (passi, frequenza cardiaca, batteria, data, altre complicazioni scelte sull'orologio) sono forniti dall'orologio e restano sull'orologio.",
       "Le impostazioni della schermata di modifica (tema, fuso orario…) sono conservate dall'orologio.",
