@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Datenschutz",
     "h1": "Datenschutz",
-    "version_line": "Voxwrist Notes 2.1 und Voxwrist Ask 2.0 · Relay 2.5 · 19. Dezember 2026",
+    "version_line": "Voxwrist Notes 2.1 und Voxwrist Ask 2.0 · Relay 2.5 · 20. Dezember 2026",
     "h2_principles": "Grundsätze",
     "principles_p": "Du bringst deine eigenen KI-Schlüssel mit. Das Voxwrist-Relay leitet nur weiter: Es schreibt niemals Audio, Texte, Schlüssel oder Zugangsdaten auf einen Datenträger und führt keine Zugriffsprotokolle (nur kurzlebige, anonyme technische Zeilen: Dauer, Größe, verwendetes Modell; keine IP-Adresse, Kennung oder Inhalte). Keine Konten, keine Werbung, keine Tracker, keine Analysen, kein Weiterverkauf.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: behalten ihre Daten im App-Speicher auf der Uhr. Metal Detecting Log zeichnet seine Sitzung samt GPS-Verlauf als Aktivität auf, die in deinem Garmin-Connect-Konto landet; Bird Life List liest die Position der Uhr, um sie einer Beobachtung zuzuordnen. Medication &amp; Pill Reminder nutzt die Berechtigung Background, um Erinnerungen auszulösen. Deklarierte Berechtigungen: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), keine (Baby Tracker). Nichts wird an den Herausgeber gesendet; keine dieser Apps fordert Internetzugang an.",
       "<strong>Zifferblätter</strong> — {faces}: Sie zeigen Uhrzeit, Datum und die von der Uhr gelieferten Werte (Schritte, Herzfrequenz, Akku …). Einige deklarieren die Berechtigung SensorHistory (Sensorverlauf). Sie schreiben nichts und fordern keinen Internetzugang an.",
       "<strong>Datenfelder</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: Sie erscheinen während einer Aktivität und fügen ihre Werte (verbleibendes Tageslicht, Distanz, Tempo, Steigung, VAM, Split, Trittfrequenz) den eigenen Feldern der Aktivität hinzu (Berechtigung FitContributor; Trail liest auch deine Herzfrequenzzonen, Berechtigung UserProfile). Nichts wird an den Herausgeber gesendet; die App fordert keinen Internetzugang an."
+    ],
+    "h2_wearos": "Wear OS-Zifferblätter",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): sechs Zifferblätter für Wear OS-Uhren, veröffentlicht auf Google Play.",
+      "Es handelt sich um Zifferblätter im Watch Face Format: kein auf der Uhr ausgeführter Code, keine angeforderten Berechtigungen, kein Netzwerkzugriff. Sie erheben, speichern und übertragen keine Daten.",
+      "Die angezeigten Werte (Schritte, Herzfrequenz, Akkustand, Datum, weitere auf der Uhr gewählte Komplikationen) werden von der Uhr bereitgestellt und bleiben auf der Uhr.",
+      "Die Einstellungen des Bearbeitungsbildschirms (Design, Zeitzone…) werden von der Uhr gespeichert.",
+      "Es werden keine Daten an den Herausgeber gesendet; die Kontaktangabe ist die auf dieser Seite."
     ],
     "common_bullets": [
       "<strong>Schlüssel und Zugangsdaten</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): werden in Garmin Connect eingegeben, von Garmin in den App-Einstellungen auf deiner Uhr gespeichert, mit jeder Anfrage an das Relay gesendet und nur verwendet, um den jeweiligen Dienst in deinem Auftrag aufzurufen.",

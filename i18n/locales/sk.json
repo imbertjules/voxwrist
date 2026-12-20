@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Súkromie",
     "h1": "Súkromie",
-    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 19. decembra 2026",
+    "version_line": "Voxwrist Notes 2.1 a Voxwrist Ask 2.0 · relay 2.5 · 20. decembra 2026",
     "h2_principles": "Zásady",
     "principles_p": "Vlastné AI kľúče prinášaš ty. Relay Voxwrist iba prepája: nikdy nezapisuje zvuk, texty, kľúče ani prihlasovacie údaje na disk a neuchováva prístupové logy (iba krátkodobé anonymné technické riadky: trvanie, veľkosť, použitý model; žiadna IP adresa, identifikátor ani obsah). Žiadne účty, reklamy, sledovače, analytika ani predaj údajov.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: uchovávajú svoje dáta v úložisku aplikácie v hodinkách. Metal Detecting Log zaznamenáva svoju reláciu s GPS trasou ako aktivitu, ktorá príde do vášho účtu Garmin Connect; Bird Life List číta polohu hodiniek, aby ju pripojil k pozorovaniu. Medication &amp; Pill Reminder používa povolenie Background na spustenie upozornení. Deklarované povolenia: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), žiadne (Baby Tracker). Vydavateľovi sa nič neposiela; žiadna z týchto aplikácií nežiada prístup na internet.",
       "<strong>Ciferníky</strong> — {faces}: zobrazujú čas, dátum a údaje poskytnuté hodinkami (kroky, tepová frekvencia, batéria…). Niektoré deklarujú povolenie SensorHistory (história senzorov). Nič nezapisujú a nežiadajú prístup na internet.",
       "<strong>Dátové polia</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: zobrazujú sa počas aktivity a pridávajú svoje údaje (zvyšné denné svetlo, vzdialenosť, tempo, sklon, VAM, split, kadencia) do vlastných polí aktivity (povolenie FitContributor; Trail tiež číta vaše tepové zóny, povolenie UserProfile). Vydavateľovi sa nič neposiela; aplikácia nežiada prístup na internet."
+    ],
+    "h2_wearos": "Ciferníky Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): šesť ciferníkov pre hodinky Wear OS, publikovaných na Google Play.",
+      "Sú to ciferníky vo formáte Watch Face Format: na hodinkách nebeží žiadny kód, nevyžadujú žiadne povolenia a nemajú prístup k sieti. Nezhromažďujú, neukladajú ani neprenášajú žiadne údaje.",
+      "Zobrazené hodnoty (kroky, tepová frekvencia, batéria, dátum, ďalšie komplikácie zvolené na hodinkách) poskytujú hodinky a zostávajú na hodinkách.",
+      "Nastavenia obrazovky úprav (téma, časové pásmo…) ukladajú hodinky.",
+      "Vydavateľovi sa nič neodosiela; kontakt je uvedený na tejto stránke."
     ],
     "common_bullets": [
       "<strong>Kľúče a prihlasovacie údaje</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): zadávajú sa v Garmin Connect, Garmin ich ukladá v nastaveniach aplikácie v tvojich hodinkách, s každou požiadavkou sa odosielajú na relay a používajú sa iba na to, aby sa za teba zavolala príslušná služba.",

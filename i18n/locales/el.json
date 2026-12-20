@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Απόρρητο",
     "h1": "Απόρρητο",
-    "version_line": "Voxwrist Notes 2.1 και Voxwrist Ask 2.0 · relay 2.5 · 19 Δεκεμβρίου 2026",
+    "version_line": "Voxwrist Notes 2.1 και Voxwrist Ask 2.0 · relay 2.5 · 20 Δεκεμβρίου 2026",
     "h2_principles": "Αρχές",
     "principles_p": "Φέρνεις εσύ τα δικά σου κλειδιά AI. Το relay της Voxwrist απλώς προωθεί: δεν γράφει ποτέ ήχο, κείμενα, κλειδιά ή διαπιστευτήρια στον δίσκο και δεν τηρεί αρχεία καταγραφής πρόσβασης (μόνο βραχύβιες ανώνυμες τεχνικές γραμμές: διάρκειες, μεγέθη, μοντέλο που χρησιμοποιήθηκε· καμία IP, αναγνωριστικό ή περιεχόμενο). Χωρίς λογαριασμούς, διαφημίσεις, ιχνηλάτες, αναλύσεις ή μεταπώληση.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: διατηρούν τα δεδομένα τους στον χώρο αποθήκευσης της εφαρμογής στο ρολόι. Το Metal Detecting Log καταγράφει τη συνεδρία του, με τη διαδρομή GPS, ως δραστηριότητα που καταλήγει στον λογαριασμό σας Garmin Connect· το Bird Life List διαβάζει τη θέση του ρολογιού για να τη συνδέσει με μια παρατήρηση. Το Medication &amp; Pill Reminder χρησιμοποιεί την άδεια Background για να ενεργοποιεί ειδοποιήσεις. Δηλωμένες άδειες: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), καμία (Baby Tracker). Τίποτα δεν αποστέλλεται στον εκδότη· καμία από αυτές τις εφαρμογές δεν ζητά πρόσβαση στο διαδίκτυο.",
       "<strong>Προσόψεις</strong> — {faces}: δείχνουν την ώρα, την ημερομηνία και τις μετρήσεις που παρέχει το ρολόι (βήματα, καρδιακοί παλμοί, μπαταρία…). Μερικές δηλώνουν το δικαίωμα SensorHistory (ιστορικό αισθητήρων). Δεν γράφουν τίποτα και δεν ζητούν πρόσβαση στο διαδίκτυο.",
       "<strong>Πεδία δεδομένων</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: εμφανίζονται κατά τη διάρκεια μιας δραστηριότητας και προσθέτουν τις μετρήσεις τους (υπόλοιπο φως ημέρας, απόσταση, ρυθμός, κλίση, VAM, split, cadence) στα προσαρμοσμένα πεδία της δραστηριότητας (δικαίωμα FitContributor· το Trail διαβάζει και τις ζώνες παλμών σας, δικαίωμα UserProfile). Τίποτα δεν αποστέλλεται στον εκδότη· η εφαρμογή δεν ζητά πρόσβαση στο διαδίκτυο."
+    ],
+    "h2_wearos": "Προσόψεις Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): έξι προσόψεις για ρολόγια Wear OS, δημοσιευμένες στο Google Play.",
+      "Είναι προσόψεις στη μορφή Watch Face Format: κανένας κώδικας δεν εκτελείται στο ρολόι, δεν ζητούνται άδειες και δεν υπάρχει πρόσβαση στο δίκτυο. Δεν συλλέγουν, δεν αποθηκεύουν και δεν μεταδίδουν κανένα δεδομένο.",
+      "Οι τιμές που εμφανίζονται (βήματα, καρδιακοί παλμοί, μπαταρία, ημερομηνία, άλλες επιπλοκές που επιλέγονται στο ρολόι) παρέχονται από το ρολόι και παραμένουν στο ρολόι.",
+      "Οι ρυθμίσεις της οθόνης επεξεργασίας (θέμα, ζώνη ώρας…) φυλάσσονται από το ρολόι.",
+      "Τίποτα δεν αποστέλλεται στον εκδότη· τα στοιχεία επικοινωνίας είναι αυτά που αναγράφονται σε αυτή τη σελίδα."
     ],
     "common_bullets": [
       "<strong>Κλειδιά και διαπιστευτήρια</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): εισάγονται στο Garmin Connect, αποθηκεύονται από τη Garmin στις ρυθμίσεις της εφαρμογής στο ρολόι σου, στέλνονται στο relay με κάθε αίτημα και χρησιμοποιούνται μόνο για να καλέσουν για λογαριασμό σου την αντίστοιχη υπηρεσία.",

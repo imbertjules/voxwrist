@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privasi",
     "h1": "Privasi",
-    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · geganti 2.5 · 19 Disember 2026",
+    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · geganti 2.5 · 20 Disember 2026",
     "h2_principles": "Prinsip",
     "principles_p": "Anda membawa kunci AI anda sendiri. Geganti (relay) Voxwrist hanya memajukan data: ia tidak pernah menulis audio, teks, kunci atau bukti kelayakan ke cakera dan tidak menyimpan log akses (hanya baris teknikal tanpa nama yang berumur pendek: tempoh, saiz, model yang digunakan; tiada IP, pengecam atau kandungan). Tiada akaun, iklan, penjejak, analitik atau penjualan semula.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: menyimpan data mereka dalam storan aplikasi pada jam tangan. Metal Detecting Log merekodkan sesinya, bersama jejak GPS, sebagai aktiviti yang masuk ke akaun Garmin Connect anda; Bird Life List membaca kedudukan jam tangan untuk melampirkannya pada pemerhatian. Medication &amp; Pill Reminder menggunakan kebenaran Background untuk mencetuskan makluman. Kebenaran yang diisytiharkan: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), tiada (Baby Tracker). Tiada apa dihantar kepada penerbit; tiada satu pun aplikasi ini meminta akses Internet.",
       "<strong>Muka jam</strong> — {faces}: memaparkan masa, tarikh dan ukuran yang disediakan oleh jam (langkah, kadar denyutan jantung, bateri…). Sesetengah mengisytiharkan kebenaran SensorHistory (sejarah penderia). Ia tidak menulis apa-apa dan tidak meminta akses Internet.",
       "<strong>Medan data</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: ia muncul semasa aktiviti dan menambah ukurannya (cahaya siang berbaki, jarak, rentak, cerun, VAM, split, irama) pada medan tersuai aktiviti (kebenaran FitContributor; Trail juga membaca zon denyutan jantung anda, kebenaran UserProfile). Tiada apa dihantar kepada penerbit; aplikasi tidak meminta akses Internet."
+    ],
+    "h2_wearos": "Muka Jam Wear OS",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): enam muka jam untuk jam tangan Wear OS, diterbitkan di Google Play.",
+      "Ini ialah muka jam dalam format Watch Face Format: tiada kod dijalankan pada jam tangan, tiada kebenaran diminta, tiada akses rangkaian. Ia tidak mengumpul, menyimpan atau menghantar sebarang data.",
+      "Nilai yang dipaparkan (langkah, kadar denyutan jantung, bateri, tarikh, komplikasi lain yang dipilih pada jam tangan) disediakan oleh jam tangan dan kekal pada jam tangan.",
+      "Tetapan skrin sunting (tema, zon waktu…) disimpan oleh jam tangan.",
+      "Tiada apa-apa dihantar kepada penerbit; kenalan ialah yang tertera pada halaman ini."
     ],
     "common_bullets": [
       "<strong>Kunci dan bukti kelayakan</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): dimasukkan dalam Garmin Connect, disimpan oleh Garmin dalam tetapan aplikasi pada jam anda, dihantar ke geganti bersama setiap permintaan dan digunakan hanya untuk memanggil perkhidmatan berkenaan bagi pihak anda.",

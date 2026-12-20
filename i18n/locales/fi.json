@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Tietosuoja",
     "h1": "Tietosuoja",
-    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 19. joulukuuta 2026",
+    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 20. joulukuuta 2026",
     "h2_principles": "Periaatteet",
     "principles_p": "Tuot omat tekoälyavaimesi. Voxwrist-relay vain välittää: se ei koskaan kirjoita ääntä, tekstejä, avaimia tai tunnuksia levylle eikä pidä käyttölokeja (vain lyhytikäisiä anonyymejä teknisiä rivejä: kestot, koot, käytetty malli; ei IP-osoitetta, tunnistetta eikä sisältöä). Ei tilejä, mainoksia, seuraimia, analytiikkaa eikä jälleenmyyntiä.",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>: säilyttävät tietonsa sovelluksen tallennustilassa kellossa. Metal Detecting Log tallentaa istuntonsa GPS-jäljityksen kera aktiviteetiksi, joka päätyy Garmin Connect -tiliisi; Bird Life List lukee kellon sijainnin liittääkseen sen havaintoon. Medication &amp; Pill Reminder käyttää Background-lupaa hälytysten laukaisemiseen. Ilmoitetut luvat: Background (Medication), Positioning, Fit, FitContributor (Metal Detecting Log), Positioning (Bird Life List), ei mitään (Baby Tracker). Julkaisijalle ei lähetetä mitään; mikään näistä sovelluksista ei pyydä internetyhteyttä.",
       "<strong>Kellotaulut</strong> — {faces}: ne näyttävät ajan, päivämäärän ja kellon tarjoamat mittaukset (askeleet, syke, akku…). Jotkin ilmoittavat SensorHistory-käyttöoikeuden (anturihistoria). Ne eivät kirjoita mitään eivätkä pyydä internetyhteyttä.",
       "<strong>Tietokentät</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM: ne näkyvät aktiviteetin aikana ja lisäävät mittauksensa (jäljellä oleva päivänvalo, matka, vauhti, kaltevuus, VAM, split, kadenssi) aktiviteetin mukautettuihin kenttiin (FitContributor-käyttöoikeus; Trail lukee myös sykealueesi, UserProfile-käyttöoikeus). Julkaisijalle ei lähetetä mitään; sovellus ei pyydä internetyhteyttä."
+    ],
+    "h2_wearos": "Wear OS -kellotaulut",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime), <strong>Monolith</strong> (com.voxwrist.wear.monolith), <strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton), <strong>Noir &amp; Or</strong> (com.voxwrist.noiror), <strong>Synthwave</strong> (com.voxwrist.synthwave), <strong>Éditorial</strong> (com.voxwrist.wear.editorial): kuusi Wear OS -kellojen kellotaulua, julkaistu Google Playssä.",
+      "Ne ovat Watch Face Format -muotoisia kellotauluja: kellossa ei aja koodia, lupia ei pyydetä eikä verkkoyhteyttä ole. Ne eivät kerää, tallenna eivätkä välitä mitään tietoja.",
+      "Näytettävät arvot (askeleet, syke, akku, päivämäärä, muut kellossa valitut komplikaatiot) tulevat kellosta ja jäävät kelloon.",
+      "Muokkausnäkymän asetukset (teema, aikavyöhyke…) säilytetään kellossa.",
+      "Julkaisijalle ei lähetetä mitään; yhteystieto on tällä sivulla ilmoitettu."
     ],
     "common_bullets": [
       "<strong>Avaimet ja tunnukset</strong> (OpenAI, Anthropic, Groq, Google Gemini, Notion, Todoist, IMAP): syötetään Garmin Connectissa, Garmin tallentaa ne kellosi sovellusasetuksiin, ne lähetetään relaylle jokaisen pyynnön mukana ja niitä käytetään vain kyseisen palvelun kutsumiseen puolestasi.",

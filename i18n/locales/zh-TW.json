@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — 隱私權",
     "h1": "隱私權",
-    "version_line": "Voxwrist Notes 2.1 與 Voxwrist Ask 2.0 · 中繼 2.5 · 2026 年 12 月 19 日",
+    "version_line": "Voxwrist Notes 2.1 與 Voxwrist Ask 2.0 · 中繼 2.5 · 2026 年 12 月 20 日",
     "h2_principles": "原則",
     "principles_p": "AI 金鑰由你自備。Voxwrist 中繼只負責轉送：絕不會將音訊、文字、金鑰或憑證寫入磁碟，也不保留存取紀錄（僅有短暫存在的匿名技術紀錄：時長、大小、所用模型；不含 IP、識別碼或內容）。沒有帳號、廣告、追蹤器、分析工具，也不轉售資料。",
     "h2_notes": "Voxwrist Notes",
@@ -169,6 +169,14 @@
       "<strong>Medication &amp; Pill Reminder, Metal Detecting Log — GPS Track, Baby Tracker — Bottles &amp; Naps, Bird Life List &amp; Sightings</strong>：資料保存在手錶的應用程式儲存空間中。Metal Detecting Log 將這次記錄連同 GPS 軌跡儲存為活動，進入你的 Garmin Connect 帳戶；Bird Life List 讀取手錶位置以附加到觀察紀錄。Medication &amp; Pill Reminder 使用 Background 權限觸發提醒。宣告的權限：Background（Medication）、Positioning、Fit、FitContributor（Metal Detecting Log）、Positioning（Bird Life List）、無（Baby Tracker）。不會向發佈者傳送任何內容；這些應用程式都不要求網際網路存取。",
       "<strong>錶面</strong> — {faces}：顯示時間、日期以及手錶提供的測量值（步數、心率、電量等）。部分錶面宣告 SensorHistory 權限（感測器歷史）。它們不寫入任何內容，也不要求網際網路存取。",
       "<strong>資料欄位</strong> — Hiking Field: Daylight Left, Rowing Data Field — Split &amp; Stroke Rate, Trail Running Data Field — GAP &amp; VAM：在活動期間顯示，並把測量值（剩餘日照、距離、配速、坡度、VAM、分段、踏頻）加入活動的自訂欄位（FitContributor 權限；Trail 還會讀取你的心率區間，UserProfile 權限）。不會向發佈者傳送任何內容；應用程式不要求網際網路存取。"
+    ],
+    "h2_wearos": "Wear OS 錶面",
+    "wearos_bullets": [
+      "<strong>Dual Time</strong> (com.voxwrist.wear.dualtime)、<strong>Monolith</strong> (com.voxwrist.wear.monolith)、<strong>Skeleton Gears</strong> (com.voxwrist.wear.skeleton)、<strong>Noir &amp; Or</strong> (com.voxwrist.noiror)、<strong>Synthwave</strong> (com.voxwrist.synthwave)、<strong>Éditorial</strong> (com.voxwrist.wear.editorial)：六款 Wear OS 手錶錶面，已在 Google Play 發佈。",
+      "這些錶面採用 Watch Face Format：手錶上不執行任何程式碼，不要求任何權限，也無法存取網路。它們不收集、不儲存，也不傳輸任何資料。",
+      "顯示的數值（步數、心率、電量、日期以及在手錶上選擇的其他複雜功能）由手錶提供，並保留在手錶上。",
+      "編輯畫面的設定（主題、時區…）由手錶儲存。",
+      "不會向發佈者傳送任何資料；聯絡方式請見本頁。"
     ],
     "common_bullets": [
       "<strong>金鑰與憑證</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：在 Garmin Connect 中輸入，由 Garmin 儲存在手錶的應用程式設定中，每次請求時傳送到中繼，且僅用於代你呼叫相應的服務。",
