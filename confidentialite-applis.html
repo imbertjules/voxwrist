@@ -45,7 +45,7 @@ _paq.push(['enableLinkTracking']);
 <main>
 
 <h1>Confidentialité des applications</h1>
-<p class="meta">Éditeur : Studio Lisible · Contact : <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Mise à jour : 18 décembre 2026 · <a href="#en">English version</a></p>
+<p class="meta">Éditeur : Studio Lisible · Contact : <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Mise à jour : 22 décembre 2026 · <a href="#en">English version</a></p>
 
 <p>Cette page décrit, application par application, les données que chaque application traite, où elles sont gardées et ce qui sort de l’appareil. Elle couvre les applications Android, Wear OS et Fire TV listées ci-dessous.</p>
 
@@ -109,7 +109,7 @@ _paq.push(['enableLinkTracking']);
 <p>Les scores, doses, listes et journaux que vous tenez dans les neuf outils, gardés dans la montre.</p>
 <h3>Permissions</h3>
 <ul>
-  <li><code>ACCESS_FINE_LOCATION</code> et <code>ACCESS_COARSE_LOCATION</code> : lire la dernière position connue de la montre pour calculer les heures de lever et de coucher du soleil et le dénivelé. La position n’est ni enregistrée ni transmise.</li>
+  <li><code>ACCESS_FINE_LOCATION</code> et <code>ACCESS_COARSE_LOCATION</code> : calculer les heures de lever et de coucher du soleil, et mesurer votre vitesse pour l’allure et le split. Le GPS n’est lu que lorsque l’écran de l’outil est ouvert. La position n’est ni enregistrée ni transmise.</li>
 </ul>
 <p>La dictée d’une note ne demande aucune permission à l’application : elle passe par le service de reconnaissance vocale de la montre (Google sur la plupart des modèles), selon ses propres règles. Le texte obtenu reste dans l’application.</p>
 <p>Le score d’un match en cours est enregistré dans la montre pour être retrouvé à la réouverture.</p>
@@ -135,12 +135,12 @@ _paq.push(['enableLinkTracking']);
 <p>Les valeurs saisies pour le dimensionnement restent sur l’appareil. L’application ne contacte aucun service externe : les calculs sont faits sur le téléphone. Aucune publicité, aucune mesure d’audience.</p>
 
 <h2 id="boite-a-outils">La boîte à outils des accrocheurs</h2>
-<p class="meta">Android · com.app.la_boite_a_outils_des_accrocheurs</p>
-<p>L’inventaire des tableaux (nom, dimensions, attache, hauteur visée) est enregistré dans le stockage local de l’application. Les calculs sont faits sur le téléphone. L’application ne contient aucune publicité. Aucune donnée n’est transmise à l’éditeur.</p>
+<p class="meta">Android · fr.accrocheurs.boiteoutils</p>
+<p>L’inventaire des tableaux (nom, dimensions, attache, hauteur visée) est enregistré dans le stockage local de l’application. Les calculs sont faits sur l’appareil. L’application n’a pas accès à Internet et ne contient aucune publicité. Une image ou un PDF ne sort de l’appareil que si vous le partagez vous-même. Aucune donnée n’est transmise à l’éditeur.</p>
 
 <h2 id="en" lang="en">English version</h2>
 <div lang="en">
-<p class="meta">Publisher: Studio Lisible · Contact: <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Updated: 18 December 2026</p>
+<p class="meta">Publisher: Studio Lisible · Contact: <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a> · Updated: 22 December 2026</p>
 <ul>
   <li>No app asks for an account, a name or an email address. The publisher runs no server for these apps and receives no data from them.</li>
   <li>Data you enter stays in the app’s private storage on your device and is deleted when you uninstall the app. No data is sold or shared.</li>
@@ -148,10 +148,11 @@ _paq.push(['enableLinkTracking']);
   <li><strong>Trade Converter</strong>: no permissions, no internet access, nothing leaves the device.</li>
   <li><strong>Session Timer</strong>: sessions and settings are stored on the device. Notifications and a foreground service keep the countdown running. No internet access.</li>
   <li><strong>Radio Salon</strong> (Fire TV): queries the public directories radio-browser.info and Apple Podcasts, then streams audio from each station’s or podcast’s server. These services receive the device’s IP address. No ads, no analytics.</li>
-  <li><strong>Field Kit</strong> (Wear OS): location is used only to compute sunrise, sunset and elevation, and is neither stored nor sent. Voice notes go through the watch’s own speech recognition service; the app itself has no microphone permission. No internet access.</li>
+  <li><strong>Field Kit</strong> (Wear OS): location is used only to compute sunrise and sunset and to measure your speed for pace and split, only while the tool is on screen. It is neither stored nor sent. Voice notes go through the watch’s own speech recognition service; the app itself has no microphone permission. No internet access.</li>
   <li><strong>Watch faces</strong> (Wear OS: Pastel Blocks Watch Face, Memphis Shapes Watch Face, Black Gold Watch Face, Blue Roman Watch Face, Synthwave Sun Watch Face, Arcade Watch Face, Editorial Watch Face, Emerald Watch Face, Fishing Watch Face and Y2K Watch Face; packages com.voxwrist.pastel, .memphis, .noiror, .bleuromain, .synthwave, com.voxwrist.wear.arcade, .editorial, .emeraude, .peche, .y2k): no code, no permissions. Depending on the face, they display time, date, battery and steps provided by the watch, and nothing else.</li>
   <li><strong>Outils Archi</strong>: shows a Google AdMob banner. In the EEA, the UK and Switzerland, a Google consent form is shown before any ad request. You can change your choice at any time with the “Choix publicitaires” button. Google may process the advertising ID, IP address and device information under its own policies.</li>
-  <li><strong>Solar Simulator</strong> and <strong>Picture Hanger’s Toolbox</strong>: calculations run on the device, data stays on the device. No ads.</li>
+  <li><strong>Solar Simulator</strong>: calculations run on the device, data stays on the device. No ads.</li>
+  <li><strong>Accrocheurs Toolkit</strong> (fr.accrocheurs.boiteoutils): frames and measurements are stored on the device. No internet access, no ads. An image or a PDF leaves the device only when you share it yourself.</li>
   <li>To exercise your rights, write to <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a>.</li>
 </ul>
 </div>
