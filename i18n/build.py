@@ -22,6 +22,28 @@ def load_locale(code):
         return json.load(f)
 
 
+SITE_SCRIPTS = """<script>
+var _paq = window._paq = window._paq || [];
+_paq.push(['disableCookies']);
+_paq.push(['trackPageView']);
+_paq.push(['enableLinkTracking']);
+(function(){var u="https://matomo.idfluent.com/";_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setSiteId','6']);var d=document,g=d.createElement('script'),s=d.getElementsByTagName('script')[0];g.async=true;g.src=u+'matomo.js';s.parentNode.insertBefore(g,s);})();
+</script>
+<script src="https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js" crossorigin="anonymous"></script>
+<script>
+  if (window.Sentry) {
+    Sentry.init({
+      dsn: "https://5783e5d272544c0a82db33d4092a54d9@o4512617199697920.ingest.de.sentry.io/4512630861332560",
+      environment: "production",
+      release: "voxwrist-site@2026-12-20",
+      tracesSampleRate: 0.1,
+      ignoreErrors: ["ResizeObserver loop limit exceeded", "Non-Error promise rejection captured"],
+    });
+  }
+</script>
+"""
+
+
 def ul_items(items):
     return "<ul class=\"steps\">" + "".join(f"<li>{x}</li>" for x in items) + "</ul>"
 
@@ -65,7 +87,7 @@ def build_index(loc, meta, assets="../"):
     return f"""<!doctype html><html lang="{meta['html']}"{dir_attr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{idx['title']}</title>
 <meta name="description" content="{idx['meta_description']}">
-<link rel="stylesheet" href="{css}"></head><body><main>
+<link rel="stylesheet" href="{css}">{SITE_SCRIPTS}</head><body><main>
 {switch}
 <section class="hero"><h1>Voxwrist</h1><p class="dim">{idx['hero_tagline']}</p></section>
 
@@ -106,7 +128,7 @@ def build_guide(loc, meta, assets="../"):
     return f"""<!doctype html><html lang="{meta['html']}"{dir_attr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{g['title']}</title>
 <meta name="description" content="{g['meta_description']}">
-<link rel="stylesheet" href="{assets}style.css"></head><body><main>
+<link rel="stylesheet" href="{assets}style.css">{SITE_SCRIPTS}</head><body><main>
 {switch}
 <h1>{g['h1']}</h1>
 <p class="dim">{g['subtitle']}</p>
@@ -177,11 +199,13 @@ def build_privacy(loc, meta, assets="../"):
     ask_li = "".join(f"<li>{x}</li>" for x in p["ask_bullets"])
     common_li = "".join(f"<li>{x}</li>" for x in p["common_bullets"])
     return f"""<!doctype html><html lang="{meta['html']}"{dir_attr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{p['title']}</title><link rel="stylesheet" href="{assets}style.css"></head><body><main>
+<title>{p['title']}</title><link rel="stylesheet" href="{assets}style.css">{SITE_SCRIPTS}</head><body><main>
 {switch}
 <h1>{p['h1']}</h1><p class="dim">{p['version_line']}</p>
 <h2>{p['h2_principles']}</h2>
 <p>{p['principles_p']}</p>
+<h2>{p['h2_site']}</h2>
+<p>{p['site_p']}</p>
 <h2>{p['h2_notes']}</h2>
 <ul>
 {notes_li}

@@ -38,16 +38,27 @@ Sans cette étape, Notes affiche « e-mail pas encore actif » quand la destinat
 - Notes pour le testeur : textes EN des sections. Le testeur a besoin d'une clé OpenAI ; tu peux créer une clé dédiée plafonnée à 1 $ (platform.openai.com › Limits), la donner dans les notes puis la révoquer après la revue.
 
 ## 4. Le relais (en ligne sur o2switch)
-- `https://voxwrist.convertisseur-heures-paie.fr` — o2switch, application Python Passenger, code de `main`
-  (2.5.11), e-mail actif. C'est l'**adresse par défaut des deux apps** à partir de Voxwrist Ask **2.0.8**.
-  Vérification : `GET /v1/health` → `"ok":true`, `"email":true`, `"ask":true`.
-- **Retirés** : `https://voxwrist.vercel.app` (Vercel, 2.5.5) et `https://jular.tail4e27eb.ts.net:10000`
-  (NAS, 2.1.0). Ils ne servent plus le produit : ils répondent seulement
-  `400 {"error":"relay_moved","msg":"Serveur changé : mettez l app à jour / Server moved: update the app in Connect IQ"}`,
-  que les montres déjà installées affichent. Extinction définitive après 30 jours sans appel.
+État mesuré le 22 décembre 2026 :
+- `https://voxwrist.convertisseur-heures-paie.fr` — o2switch (`server: o2switch-PowerBoost-v3`),
+  application Python Passenger, e-mail actif. C'est l'**adresse par défaut des deux apps** à partir de
+  Voxwrist Ask **2.0.8**. `GET /v1/health` → `200 {"ok":true,"v":"2.5.15","email":true,"ask":true}`.
+- **Le site** (`https://voxwrist.julesimbert.com/`) tourne chez le **même hébergeur** : `200`,
+  `server: o2switch-PowerBoost-v3`. Il n'est pas chez Vercel.
+- **Retiré** : `https://voxwrist.vercel.app` et `https://voxwrist-relay.vercel.app` répondent
+  `404 DEPLOYMENT_NOT_FOUND` (Vercel) : plus de redirection de transition, les versions qui pointent
+  encore dessus doivent être mises à jour.
+- `https://jular.tail4e27eb.ts.net:10000` (NAS) répond encore `200` sur `/v1/health` (`v: 2.5.3`,
+  `"email":false`) mais `404 {"detail":"Not Found"}` sur `/v1/ask`, `/v1/notes`, `/v1/config` :
+  ce n'est plus le relais du produit.
 - Mise à jour, retour arrière : `voxwrist-relay/deploy/NAS.md` (historique) et `voxwrist-relay/README.md`
   § « Relais public (production) ».
 - Le compteur anonyme de montres actives (`/v1/stats`, en-tête `X-Vox-Admin`) n'est pas encore exposé par le
-  relais hébergé : la page de confidentialité mentionne encore Vercel tant que la réponse de transition est
-  servie par Vercel (30 jours au plus).
+  relais hébergé.
+
+## 5. Mesure du site (Matomo et Sentry)
+- Les pages du site chargent Matomo (`matomo.idfluent.com`, site 6, `disableCookies`, `trackPageView`,
+  `enableLinkTracking`) et le SDK navigateur Sentry (`ingest.de.sentry.io`, région UE,
+  `tracesSampleRate: 0.1`). Rien de tout cela n'est demandé par les applis ni par les cadrans.
+- Ces deux outils ne sont pas retirés ni ajoutés ici : la page de confidentialité les décrit
+  (sections « Ce site » et « This website »).
 
