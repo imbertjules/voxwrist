@@ -40,8 +40,13 @@ Sans cette étape, Notes affiche « e-mail pas encore actif » quand la destinat
 ## 4. Le relais (en ligne sur o2switch)
 État mesuré le 22 décembre 2026 :
 - `https://voxwrist.convertisseur-heures-paie.fr` — o2switch (`server: o2switch-PowerBoost-v3`),
-  application Python Passenger, e-mail actif. C'est l'**adresse par défaut des deux apps** à partir de
-  Voxwrist Ask **2.0.8**. `GET /v1/health` → `200 {"ok":true,"v":"2.5.15","email":true,"ask":true}`.
+  application Python Passenger, e-mail actif. C'est l'**adresse par défaut de Voxwrist Ask** à partir de
+  la version **2.0.8** (`DEFAULT_RELAY` dans `source/Cfg.mc`).
+  `GET /v1/health` → `200 {"ok":true,"v":"2.5.15","email":true,"ask":true}`.
+- **Voxwrist Notes** : absent du catalogue Connect IQ le 22 décembre 2026 (fiche et API en 404 pour
+  l'UUID `51249208-8649-42a0-9b00-abebbbedab19`, absent de la liste des applis du compte développeur ;
+  seules Voxwrist Ask, en 2.0.10, et Voxwrist Violet y figurent). Son adresse par défaut actuelle n'est
+  donc pas vérifiable ici et n'est pas affirmée dans la page de confidentialité.
 - **Le site** (`https://voxwrist.julesimbert.com/`) tourne chez le **même hébergeur** : `200`,
   `server: o2switch-PowerBoost-v3`. Il n'est pas chez Vercel.
 - **Retiré** : `https://voxwrist.vercel.app` et `https://voxwrist-relay.vercel.app` répondent

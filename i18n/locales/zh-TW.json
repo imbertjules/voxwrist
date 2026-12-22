@@ -183,9 +183,9 @@
     "common_bullets": [
       "<strong>金鑰與憑證</strong>（OpenAI、Anthropic、Groq、Google Gemini、Notion、Todoist、IMAP）：在 Garmin Connect 中輸入，由 Garmin 儲存在手錶的應用程式設定中，每次請求時傳送到中繼，且僅用於代你呼叫相應的服務。",
       "<strong>手錶識別碼</strong>：僅用於限制請求頻率（每小時／每日的請求數），以及讓你的回答只提供給你；記憶體中只保留雜湊值。",
-      "<strong>代管</strong>：本網站代管於法國的 o2switch。Voxwrist 中繼執行於同一服務商，網址為 https://voxwrist.convertisseur-heures-paie.fr，自 Voxwrist Ask 2.0.8 起是兩個應用程式的預設位址。音訊在該處保存在暫時快取中直到轉錄完成，之後刪除（最多 10 分鐘）；語音回答在該處最多保留 10 分鐘；該語音所需的金鑰以加密方式保存最多 3 分鐘，語音一準備好即刪除。舊版本指向已停用的位址（Notes 與 Ask 至 2.0.2 為透過 Tailscale Funnel 公開的法國個人伺服器，Ask 2.0.3–2.0.7 為美國的 Vercel Inc.）：Vercel 位址已不再回應（404 錯誤），因此這些版本需要更新。Vercel 的技術紀錄為這些版本保留中繼資料（請求路徑、狀態碼、時間、IP 位址），絕不包含音訊、文字或金鑰。",
+      "<strong>代管</strong>：本網站代管於法國的 o2switch。Voxwrist 中繼執行於同一服務商，網址為 https://voxwrist.convertisseur-heures-paie.fr，自 2.0.8 版本起是 Voxwrist Ask 的預設位址。音訊在該處保存在暫時快取中直到轉錄完成，之後刪除（最多 10 分鐘）；語音回答在該處最多保留 10 分鐘；該語音所需的金鑰以加密方式保存最多 3 分鐘，語音一準備好即刪除。舊版本指向已停用的位址（Notes 與 Ask 至 2.0.2 為透過 Tailscale Funnel 公開的法國個人伺服器，Ask 2.0.3–2.0.7 為美國的 Vercel Inc.）：Vercel 位址已不再回應（404 錯誤），因此這些版本需要更新。",
       "<strong>統計</strong>（Voxwrist Ask 2.0.3 及更新版本）：為了瞭解有多少支手錶在使用該應用程式，中繼每天最多記錄一次：某支手錶開啟了應用程式、已設定金鑰，以及某個問題已獲得回答，記錄形式為每月更新的加密指紋。無法識別特定手錶或個人；不保留任何內容、金鑰、IP 位址或精確時間。",
-      "<strong>第三方</strong>，依其自身條款，且僅在你使用時才涉及：o2switch（網站與中繼代管）、Vercel（Ask 2.0.3–2.0.7）、Sentry（網站錯誤回報）、OpenAI、Anthropic、Groq、Google（Gemini API）、Brevo（寄送郵件）、Notion、Todoist、ntfy.sh（若你選擇 ntfy）、Open-Meteo、你自己連結背後的服務，以及你的行事曆或郵件服務供應商。",
+      "<strong>第三方</strong>，依其自身條款，且僅在你使用時才涉及：o2switch（網站與中繼代管）、Sentry（網站錯誤回報）、OpenAI、Anthropic、Groq、Google（Gemini API）、Brevo（寄送郵件）、Notion、Todoist、ntfy.sh（若你選擇 ntfy）、Open-Meteo、你自己連結背後的服務，以及你的行事曆或郵件服務供應商。",
       "<strong>免費方案</strong>：使用免費金鑰時，你的資料會經過你在該供應商開設的帳號，並依其條款處理。Google 表示，傳送到免費版 Gemini API 的內容可能被用來改進其產品，並可能由人工審查人員檢視，歐洲經濟區、瑞士與英國的使用者除外，這些地區適用付費服務的資料條款（<a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API 條款</a>）。Groq：<a href=\"https://groq.com/privacy-policy\">隱私權政策</a>。使用免費金鑰時，請避免口述敏感資訊。"
     ],
     "h2_choices": "你的選擇",
