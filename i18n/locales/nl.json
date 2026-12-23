@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacy",
     "h1": "Privacy",
-    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 22 december 2026",
+    "version_line": "Voxwrist Notes 2.1 en Voxwrist Ask 2.0 · relay 2.5 · 23 december 2026",
     "h2_principles": "Uitgangspunten",
     "principles_p": "Je brengt je eigen AI-sleutels mee. De Voxwrist-relay stuurt alleen door: hij schrijft nooit audio, teksten, sleutels of inloggegevens naar schijf en bewaart geen toegangslogs (alleen kortlevende, anonieme technische regels: duur, grootte, gebruikt model; geen IP-adres, identificatie of inhoud). Geen accounts, advertenties, trackers, analyses of doorverkoop. Dit geldt voor de apps en wijzerplaten, niet voor deze site (zie “Deze site” hieronder).",
     "h2_site": "Deze site",

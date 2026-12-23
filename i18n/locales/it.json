@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privacy",
     "h1": "Privacy",
-    "version_line": "Voxwrist Notes 2.1 e Voxwrist Ask 2.0 · relay 2.5 · 22 dicembre 2026",
+    "version_line": "Voxwrist Notes 2.1 e Voxwrist Ask 2.0 · relay 2.5 · 23 dicembre 2026",
     "h2_principles": "Principi",
     "principles_p": "Porti le tue chiavi IA. Il relay Voxwrist si limita a inoltrare: non scrive mai su disco audio, testi, chiavi o credenziali e non conserva log di accesso (solo righe tecniche anonime e di breve durata: durate, dimensioni, modello usato; nessun IP, identificativo o contenuto). Nessun account, pubblicità, tracker, analisi o rivendita. Questo vale per le app e i quadranti, non per questo sito (vedi «Questo sito» sotto).",
     "h2_site": "Questo sito",

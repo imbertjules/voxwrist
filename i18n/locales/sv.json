@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Integritet",
     "h1": "Integritet",
-    "version_line": "Voxwrist Notes 2.1 och Voxwrist Ask 2.0 · relä 2.5 · 22 december 2026",
+    "version_line": "Voxwrist Notes 2.1 och Voxwrist Ask 2.0 · relä 2.5 · 23 december 2026",
     "h2_principles": "Principer",
     "principles_p": "Du tar med dina egna AI-nycklar. Voxwrist-reläet vidarebefordrar bara: det skriver aldrig ljud, texter, nycklar eller inloggningsuppgifter till disk och för inga åtkomstloggar (bara kortlivade anonyma tekniska rader: varaktighet, storlek, använd modell; ingen IP-adress, identifierare eller något innehåll). Inga konton, annonser, spårare, analysverktyg eller vidareförsäljning. Detta gäller apparna och urtavlorna, inte den här webbplatsen (se ”Den här webbplatsen” nedan).",
     "h2_site": "Den här webbplatsen",

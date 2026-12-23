@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Adatvédelem",
     "h1": "Adatvédelem",
-    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. december 22.",
+    "version_line": "Voxwrist Notes 2.1 és Voxwrist Ask 2.0 · relay 2.5 · 2026. december 23.",
     "h2_principles": "Alapelvek",
     "principles_p": "A saját MI-kulcsaidat te adod meg. A Voxwrist relay csak továbbít: soha nem ír lemezre hangot, szöveget, kulcsot vagy hitelesítő adatot, és nem vezet hozzáférési naplót (csak rövid életű, névtelen technikai sorokat: időtartamok, méretek, használt modell; nincs IP-cím, azonosító vagy tartalom). Nincs fiók, hirdetés, nyomkövető, analitika és újraértékesítés. Ez az alkalmazásokra és a számlapokra vonatkozik, nem erre az oldalra (lásd lent: „Ez az oldal”).",
     "h2_site": "Ez az oldal",

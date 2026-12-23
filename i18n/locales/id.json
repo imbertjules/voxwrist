@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Privasi",
     "h1": "Privasi",
-    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · relay 2.5 · 22 Desember 2026",
+    "version_line": "Voxwrist Notes 2.1 dan Voxwrist Ask 2.0 · relay 2.5 · 23 Desember 2026",
     "h2_principles": "Prinsip",
     "principles_p": "Kamu menyediakan kunci AI sendiri. Relay Voxwrist hanya meneruskan: relay tidak pernah menulis audio, teks, kunci, atau kredensial ke disk dan tidak menyimpan log akses (hanya baris teknis anonim berumur pendek: durasi, ukuran, model yang dipakai; tanpa IP, pengenal, atau isi). Tanpa akun, iklan, pelacak, analitik, atau penjualan kembali. Ini berlaku untuk aplikasi dan tampilan jam, bukan untuk situs ini (lihat “Situs ini” di bawah).",
     "h2_site": "Situs ini",

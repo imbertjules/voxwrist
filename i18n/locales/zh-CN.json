@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — 隐私",
     "h1": "隐私",
-    "version_line": "Voxwrist Notes 2.1 和 Voxwrist Ask 2.0 · 中继 2.5 · 2026 年 12 月 22 日",
+    "version_line": "Voxwrist Notes 2.1 和 Voxwrist Ask 2.0 · 中继 2.5 · 2026 年 12 月 23 日",
     "h2_principles": "原则",
     "principles_p": "AI 密钥由你自带。Voxwrist 中继只负责转发：绝不会将音频、文字、密钥或凭据写入磁盘，也不保留访问日志（只有短期存在的匿名技术记录：时长、大小、所用模型；不含 IP、标识符或内容）。没有账户、广告、跟踪器、统计分析，也不转售数据。 这适用于应用和表盘，不适用于本网站（见下方“本网站”）。",
     "h2_site": "本网站",

@@ -145,7 +145,7 @@
   "privacy": {
     "title": "Voxwrist — Tietosuoja",
     "h1": "Tietosuoja",
-    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 22. joulukuuta 2026",
+    "version_line": "Voxwrist Notes 2.1 ja Voxwrist Ask 2.0 · relay 2.5 · 23. joulukuuta 2026",
     "h2_principles": "Periaatteet",
     "principles_p": "Tuot omat tekoälyavaimesi. Voxwrist-relay vain välittää: se ei koskaan kirjoita ääntä, tekstejä, avaimia tai tunnuksia levylle eikä pidä käyttölokeja (vain lyhytikäisiä anonyymejä teknisiä rivejä: kestot, koot, käytetty malli; ei IP-osoitetta, tunnistetta eikä sisältöä). Ei tilejä, mainoksia, seuraimia, analytiikkaa eikä jälleenmyyntiä. Tämä koskee sovelluksia ja kellotauluja, ei tätä sivustoa (ks. ”Tämä sivusto” alta).",
     "h2_site": "Tämä sivusto",
