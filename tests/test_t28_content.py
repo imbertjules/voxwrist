@@ -28,6 +28,21 @@ def ck(label, cond):
     checks.append((label, bool(cond)))
 
 
+# Un DSN Sentry public (https://<cle>@<hote>.sentry.io/<numero>) n'est pas une adresse e-mail :
+# on retire ces URL avant de chercher une adresse dans le texte publie.
+DSN_SENTRY = re.compile(r'https?://[^\s"\'<>]+@[^\s"\'<>]*\.sentry\.io/[^\s"\'<>]*')
+EMAIL = re.compile(r'[\w.+-]+@[\w-]+\.[a-z]{2,}')
+
+
+def emails_du_texte(texte):
+    return EMAIL.findall(DSN_SENTRY.sub('', texte))
+
+
+# Cas d'essai sur des exemples en dur : un DSN Sentry est ignore, une adresse ordinaire reste attrapee.
+assert emails_du_texte('dsn: "https://5783e5a1b2c3@o4512617199697920.ingest.de.sentry.io/4512630861332560"') == []
+assert emails_du_texte('contact@exemple.fr') == ['contact@exemple.fr']
+
+
 class P(HTMLParser):
     def __init__(s):
         super().__init__(convert_charrefs=True)
@@ -124,7 +139,7 @@ ck('le guide ne nomme pas Vercel', 'vercel' not in g.lower())
 ck('le guide ne dit pas « relais cloud »', 'relais cloud' not in g.lower())
 ck('le guide ne dit jamais « agent »', 'agent' not in g.lower())
 ck('le guide ne contient aucun mailto', 'mailto:' not in g)
-ck('le guide ne contient aucun e-mail', not re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', g))
+ck('le guide ne contient aucun e-mail', not emails_du_texte(g))
 
 # fiche Store
 ck('fiche Store : description FR a jour', 'Trois destinations au choix' in s)
@@ -132,7 +147,7 @@ ck('fiche Store : description EN a jour', 'Three destinations' in s)
 ck('fiche Store : limite des 5 minutes FR', 'jusqu\'à 5 minutes plus tard' in s)
 ck('fiche Store : limite des 5 minutes EN', 'up to 5 minutes late' in s)
 ck('fiche Store : jamais « agent »', ' agent ' not in s.lower())
-ck('fiche Store : aucun e-mail personnel', not re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', s))
+ck('fiche Store : aucun e-mail personnel', not emails_du_texte(s))
 ck('fiche Store : etat = prochaine version', 'prochaine mise à jour' in s)
 ck('fiche Store : ne pretend pas 2.0.6', 'rappels de la 2.0.6' not in s)
 
