@@ -189,7 +189,7 @@
       "<strong>무료 요금제</strong>: 무료 키를 사용하면 데이터는 해당 제공업체에 만든 계정을 거치며 그 업체의 약관을 따릅니다. Google은 무료 Gemini API로 전송된 콘텐츠가 제품 개선에 사용되거나 사람 검토자가 읽을 수 있다고 밝히고 있으나, EEA, 스위스, 영국 이용자에게는 유료 서비스의 데이터 약관이 적용됩니다(<a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API 약관</a>). Groq: <a href=\"https://groq.com/privacy-policy\">개인정보 처리방침</a>. 무료 키로는 민감한 정보는 음성으로 입력하지 마세요."
     ],
     "h2_choices": "이용자의 선택",
-    "choices_p": "설정에서 키를 삭제하거나 앱을 제거하면 모든 처리가 중단되며, 대기 중인 메모와 알림은 앱을 제거할 때 삭제됩니다. 문의: <a href=\"mailto:imbertjules@gmail.com\">imbertjules@gmail.com</a>.",
+    "choices_p": "설정에서 키를 삭제하거나 앱을 제거하면 모든 처리가 중단되며, 대기 중인 메모와 알림은 앱을 제거할 때 삭제됩니다. 문의: <a href=\"mailto:contact@julesimbert.com\">contact@julesimbert.com</a>.",
     "lang_switch": "Français"
   },
   "store": {
