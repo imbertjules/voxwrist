@@ -103,7 +103,7 @@ def build_index(loc, meta, assets="../"):
 <h2>{idx['install_title']}</h2><ol class="steps">{install_li}</ol>
 <p>{idx['compat']}</p>
 <p><a href="privacy.html">{idx['privacy_link']}</a> {idx['privacy_suffix']}</p>
-<p>{idx['contact']} : <a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a></p>
+<p>{idx['contact']} : <a href="mailto:contact@julesimbert.com">contact@julesimbert.com</a></p>
 <footer>{idx['footer']}</footer>
 </main></body></html>
 """
